@@ -439,7 +439,7 @@
                     
                     
                     <li class="nav-item ms-2">
-                        <a class="btn-nav-cta" href="https://wa.me/1234567890" target="_blank">
+                        <a class="btn-nav-cta" href="/contact" target="_blank">
                             <i class="fab fa-whatsapp"></i>
                             <span>Hubungi Kami</span>
                         </a>
@@ -822,7 +822,7 @@ document.addEventListener('DOMContentLoaded', function() {
                         <i class="fas fa-phone-alt fa-3x text-primary-custom mb-3"></i>
                         <h5 class="fw-bold mb-3">Tertarik dengan Layanan Ini?</h5>
                         <p class="mb-4">Hubungi kami untuk informasi lebih lanjut</p>
-                        <a href="https://wa.me/1234567890" 
+                        <a href="/contact"
                            target="_blank" 
                            class="btn btn-primary-custom w-100">
                             <i class="fab fa-whatsapp me-2"></i>Hubungi Kami
@@ -1191,11 +1191,11 @@ function showAlert(type, title, message) {
                         </li>
                         <li>
                             <span class="contact-icon"><i class="fas fa-phone"></i></span>
-                            <a href="tel:+1234567890">1234567890</a>
+                            <span>Nomor telepon tersedia melalui konsultasi</span>
                         </li>
                         <li>
                             <span class="contact-icon"><i class="fab fa-whatsapp"></i></span>
-                            <a href="https://wa.me/1234567890" target="_blank">Chat via WhatsApp</a>
+                            <a href="/contact" target="_blank">Lihat informasi kontak</a>
                         </li>
                         <li>
                             <span class="contact-icon"><i class="fas fa-envelope"></i></span>
@@ -1218,7 +1218,7 @@ function showAlert(type, title, message) {
 </footer>
 
 <!-- Floating WhatsApp Button -->
-<a href="https://wa.me/1234567890" class="whatsapp-float" target="_blank" aria-label="Konsultasi Sekarang">
+<a href="/contact" class="whatsapp-float" aria-label="Konsultasi Sekarang">
     <i class="fab fa-whatsapp"></i>
     <span class="wa-float-label">Konsultasi Sekarang</span>
 </a>
@@ -1425,8 +1425,8 @@ document.addEventListener('DOMContentLoaded', function() {
         });
     });
     </script>
-
-    </body>
+    <link rel="stylesheet" href="/seli/css/cosmic-system.css">
+</body>
 
 <!-- Mirrored from http://selicorp.com/services/web-programming by HTTrack Website Copier/3.x [XR&CO], Mon, 16 Nov 2026 08:12:12 GMT -->
 </html>

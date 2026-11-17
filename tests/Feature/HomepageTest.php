@@ -10,8 +10,15 @@ class HomepageTest extends TestCase
     {
         $this->get('/')
             ->assertOk()
-            ->assertSee('Jasa Pembuatan Website Profesional')
+            ->assertSee('We Build Your')
+            ->assertSee('Digital')
+            ->assertSee('Universe.')
             ->assertSee('href="/about"', false)
+            ->assertSee('href="/contact"', false)
+            ->assertDontSee('5.0 Rating')
+            ->assertDontSee('100% Klien Puas')
+            ->assertDontSee('Proyek Selesai')
+            ->assertDontSee('https://wa.me/1234567890', false)
             ->assertSee('/seli/images/website-hero.png', false);
     }
 
@@ -33,6 +40,56 @@ class HomepageTest extends TestCase
         }
 
         $this->get('/services/detail/not-a-service')->assertNotFound();
+    }
+
+    public function test_public_pages_load_the_shared_seli_visual_system(): void
+    {
+        foreach ([
+            '/',
+            '/about',
+            '/services',
+            '/services/software-development',
+            '/services/web-programming',
+            '/services/detail/company-profile',
+            '/services/detail/landing-page',
+            '/services/detail/custom-development',
+            '/services/detail/redesain-website',
+            '/services/detail/perbaikan-website',
+            '/products',
+            '/products/aplikasi-kasir-pos-berbasis-cloud',
+            '/products/cat-mobile-app',
+            '/projects',
+            '/blogs',
+            '/blogs/pentingnya-website-responsif-di-tahun-ini',
+            '/contact',
+        ] as $path) {
+            $this->get($path)
+                ->assertOk()
+                ->assertSee('/seli/css/cosmic-system.css', false);
+        }
+    }
+
+    public function test_shared_navigation_keeps_the_responsive_menu_and_existing_routes(): void
+    {
+        $this->get('/')
+            ->assertOk()
+            ->assertSee('id="mainHeader"', false)
+            ->assertSee('id="mainNav"', false)
+            ->assertSee('data-bs-toggle="collapse"', false)
+            ->assertSee('aria-expanded="false"', false)
+            ->assertSee('href="/services"', false)
+            ->assertSee('href="/products"', false)
+            ->assertSee('href="/projects"', false)
+            ->assertSee('href="/contact"', false);
+    }
+
+    public function test_contact_page_does_not_present_the_unverified_placeholder_number(): void
+    {
+        $this->get('/contact')
+            ->assertOk()
+            ->assertSee('selicorp@selicorp.com')
+            ->assertDontSee('1234567890')
+            ->assertDontSee('tel:+1234567890');
     }
 
     public function test_service_pages_link_to_each_other_and_load_their_stylesheets(): void

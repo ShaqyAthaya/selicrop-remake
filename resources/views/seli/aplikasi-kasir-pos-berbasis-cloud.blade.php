@@ -439,7 +439,7 @@
                     
                     
                     <li class="nav-item ms-2">
-                        <a class="btn-nav-cta" href="https://wa.me/1234567890" target="_blank">
+                        <a class="btn-nav-cta" href="/contact" target="_blank">
                             <i class="fab fa-whatsapp"></i>
                             <span>Hubungi Kami</span>
                         </a>
@@ -776,10 +776,9 @@ document.addEventListener('DOMContentLoaded', function() {
                     <!-- Action Buttons -->
                     <div class="product-actions">
                         <div class="d-grid gap-3">
-                            <a href="https://wa.me/1234567890?text=Halo,%20saya%20tertarik%20dengan%20produk%20Aplikasi%20Kasir%20(POS)%20Berbasis%20Cloud" 
+                            <a href="/contact"
                                target="_blank" 
-                               class="btn btn-success btn-lg">
-                                <i class="fab fa-whatsapp me-2"></i>Hubungi Kami via WhatsApp
+                               class="btn btn-success btn-lg"><i class="fab fa-whatsapp me-2"></i>Hubungi Kami
                             </a>
                             
                             <div class="row g-2">
@@ -1556,11 +1555,11 @@ window.addEventListener('load', function() {
                         </li>
                         <li>
                             <span class="contact-icon"><i class="fas fa-phone"></i></span>
-                            <a href="tel:+1234567890">1234567890</a>
+                            <span>Nomor telepon tersedia melalui konsultasi</span>
                         </li>
                         <li>
                             <span class="contact-icon"><i class="fab fa-whatsapp"></i></span>
-                            <a href="https://wa.me/1234567890" target="_blank">Chat via WhatsApp</a>
+                            <a href="/contact" target="_blank">Lihat informasi kontak</a>
                         </li>
                         <li>
                             <span class="contact-icon"><i class="fas fa-envelope"></i></span>
@@ -1583,7 +1582,7 @@ window.addEventListener('load', function() {
 </footer>
 
 <!-- Floating WhatsApp Button -->
-<a href="https://wa.me/1234567890" class="whatsapp-float" target="_blank" aria-label="Konsultasi Sekarang">
+<a href="/contact" class="whatsapp-float" aria-label="Konsultasi Sekarang">
     <i class="fab fa-whatsapp"></i>
     <span class="wa-float-label">Konsultasi Sekarang</span>
 </a>
@@ -1790,8 +1789,8 @@ document.addEventListener('DOMContentLoaded', function() {
         });
     });
     </script>
-
-    </body>
+    <link rel="stylesheet" href="/seli/css/cosmic-system.css">
+</body>
 
 <!-- Mirrored from http://selicorp.com/products/aplikasi-kasir-pos-berbasis-cloud by HTTrack Website Copier/3.x [XR&CO], Mon, 16 Nov 2026 08:12:17 GMT -->
 </html>

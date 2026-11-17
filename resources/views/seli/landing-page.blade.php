@@ -439,7 +439,7 @@
                     
                     
                     <li class="nav-item ms-2">
-                        <a class="btn-nav-cta" href="https://wa.me/1234567890" target="_blank">
+                        <a class="btn-nav-cta" href="/contact" target="_blank">
                             <i class="fab fa-whatsapp"></i>
                             <span>Hubungi Kami</span>
                         </a>
@@ -765,7 +765,7 @@ document.addEventListener('DOMContentLoaded', function() {
                                                     <li class="mb-2">Cocok untuk promosi budget terbatas.</li>
                                             </ul>
                     <div class="text-center mt-auto">
-                        <a href="https://wa.me/1234567890" target="_blank" class="btn fw-bold w-100 rounded-pill py-2 text-white" style="background-color: #07966a; border-color: #07966a;">PESAN SEKARANG â†’</a>
+                        <a href="/contact" target="_blank" class="btn fw-bold w-100 rounded-pill py-2 text-white" style="background-color: #07966a; border-color: #07966a;">PESAN SEKARANG â†’</a>
                     </div>
                 </div>
             </div>
@@ -799,7 +799,7 @@ document.addEventListener('DOMContentLoaded', function() {
                                                     <li class="mb-2">Cocok untuk promosi budget terbatas.</li>
                                             </ul>
                     <div class="text-center mt-auto">
-                        <a href="https://wa.me/1234567890" target="_blank" class="btn fw-bold w-100 rounded-pill py-2 text-white" style="background-color: #07966a; border-color: #07966a;">PESAN SEKARANG â†’</a>
+                        <a href="/contact" target="_blank" class="btn fw-bold w-100 rounded-pill py-2 text-white" style="background-color: #07966a; border-color: #07966a;">PESAN SEKARANG â†’</a>
                     </div>
                 </div>
             </div>
@@ -833,7 +833,7 @@ document.addEventListener('DOMContentLoaded', function() {
                                                     <li class="mb-2">Cocok untuk promosi budget terbatas.</li>
                                             </ul>
                     <div class="text-center mt-auto">
-                        <a href="https://wa.me/1234567890" target="_blank" class="btn fw-bold w-100 rounded-pill py-2 text-white" style="background-color: #07966a; border-color: #07966a;">PESAN SEKARANG â†’</a>
+                        <a href="/contact" target="_blank" class="btn fw-bold w-100 rounded-pill py-2 text-white" style="background-color: #07966a; border-color: #07966a;">PESAN SEKARANG â†’</a>
                     </div>
                 </div>
             </div>
@@ -849,7 +849,7 @@ document.addEventListener('DOMContentLoaded', function() {
     <div class="container text-center">
         <h2 class="fw-bold mb-3 text-white">Butuh Konsultasi Lebih Lanjut?</h2>
         <p class="lead mb-4 text-white-50">Tim ahli kami siap membantu menemukan solusi terbaik untuk bisnis Anda!</p>
-        <a href="https://wa.me/1234567890" target="_blank" class="btn btn-light btn-lg px-5 text-success fw-bold rounded-pill"><i class="fab fa-whatsapp"></i> Hubungi Kami Sekarang</a>
+        <a href="/contact" target="_blank" class="btn btn-light btn-lg px-5 text-success fw-bold rounded-pill"><i class="fab fa-whatsapp"></i> Hubungi Kami Sekarang</a>
     </div>
 </section>
 
@@ -955,11 +955,11 @@ document.addEventListener('DOMContentLoaded', function() {
                         </li>
                         <li>
                             <span class="contact-icon"><i class="fas fa-phone"></i></span>
-                            <a href="tel:+1234567890">1234567890</a>
+                            <span>Nomor telepon tersedia melalui konsultasi</span>
                         </li>
                         <li>
                             <span class="contact-icon"><i class="fab fa-whatsapp"></i></span>
-                            <a href="https://wa.me/1234567890" target="_blank">Chat via WhatsApp</a>
+                            <a href="/contact" target="_blank">Lihat informasi kontak</a>
                         </li>
                         <li>
                             <span class="contact-icon"><i class="fas fa-envelope"></i></span>
@@ -982,7 +982,7 @@ document.addEventListener('DOMContentLoaded', function() {
 </footer>
 
 <!-- Floating WhatsApp Button -->
-<a href="https://wa.me/1234567890" class="whatsapp-float" target="_blank" aria-label="Konsultasi Sekarang">
+<a href="/contact" class="whatsapp-float" aria-label="Konsultasi Sekarang">
     <i class="fab fa-whatsapp"></i>
     <span class="wa-float-label">Konsultasi Sekarang</span>
 </a>
@@ -1189,8 +1189,8 @@ document.addEventListener('DOMContentLoaded', function() {
         });
     });
     </script>
-
-    </body>
+    <link rel="stylesheet" href="/seli/css/cosmic-system.css">
+</body>
 
 <!-- Mirrored from http://selicorp.com/services/detail/landing-page by HTTrack Website Copier/3.x [XR&CO], Mon, 16 Nov 2026 08:06:54 GMT -->
 </html>

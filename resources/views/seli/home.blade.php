@@ -439,7 +439,7 @@
                     
                     
                     <li class="nav-item ms-2">
-                        <a class="btn-nav-cta" href="https://wa.me/1234567890" target="_blank">
+                        <a class="btn-nav-cta" href="/contact" target="_blank">
                             <i class="fab fa-whatsapp"></i>
                             <span>Hubungi Kami</span>
                         </a>
@@ -704,6 +704,7 @@ body {
 <script>
 document.addEventListener('DOMContentLoaded', function() {
     const header = document.getElementById('mainHeader');
+    if (!header) return;
     window.addEventListener('scroll', function() {
         if (window.scrollY > 50) {
             header.classList.add('scrolled');
@@ -725,34 +726,18 @@ document.addEventListener('DOMContentLoaded', function() {
             <div class="col-lg-6 hero-text">
                 <div class="section-badge reveal"><i class="fas fa-bolt"></i> Software House Indonesia</div>
                 <h1 class="hero-title reveal">
-                    Jasa Pembuatan <span>Website Profesional</span> di Indonesia
+                    We Build Your <span>Digital</span> Universe.
                 </h1>
                 <p class="hero-sub reveal">
-                    PT Semanggi Lentera Indonesia adalah software house yang menyediakan jasa pembuatan website profesional, aplikasi custom, dan sistem informasi untuk bisnis Anda.
+                    Dari ide menjadi website, aplikasi, dan solusi digital yang membantu bisnis melangkah lebih jauh.
                 </p>
                 <div class="hero-cta reveal">
-                    <a href="https://wa.me/1234567890" class="btn-seli-primary" target="_blank">
-                        <i class="fab fa-whatsapp"></i> Konsultasi Gratis
+                    <a href="/contact" class="btn-seli-primary">
+                        <i class="fas fa-arrow-up-right-from-square"></i> Mulai Proyek
                     </a>
                     <a href="/services" class="btn-seli-outline">
                         Lihat Layanan <i class="fas fa-arrow-right"></i>
                     </a>
-                </div>
-                <div class="hero-stats reveal">
-                    <div class="stat-item">
-                        <span class="stat-num">50+</span>
-                        <span class="stat-lbl">Proyek Selesai</span>
-                    </div>
-                    <div class="stat-divider"></div>
-                    <div class="stat-item">
-                        <span class="stat-num">3+</span>
-                        <span class="stat-lbl">Tahun Pengalaman</span>
-                    </div>
-                    <div class="stat-divider"></div>
-                    <div class="stat-item">
-                        <span class="stat-num">100%</span>
-                        <span class="stat-lbl">Klien Puas</span>
-                    </div>
                 </div>
             </div>
             <div class="col-lg-6 d-flex align-items-center justify-content-center hero-visual-col reveal-right">
@@ -762,23 +747,23 @@ document.addEventListener('DOMContentLoaded', function() {
                     <div class="h-badge h-badge-tl">
                         <div class="h-badge-icon"><i class="fas fa-check-circle"></i></div>
                         <div>
-                            <div class="h-badge-val">50+ Proyek</div>
-                            <div class="h-badge-sub">Berhasil Selesai</div>
+                            <div class="h-badge-val">Web Programming</div>
+                            <div class="h-badge-sub">Website untuk bisnis</div>
                         </div>
                     </div>
 
                     
                     <div class="h-badge h-badge-br">
-                        <div class="h-badge-icon star"><i class="fas fa-star"></i></div>
+                        <div class="h-badge-icon star"><i class="fas fa-layer-group"></i></div>
                         <div>
-                            <div class="h-badge-val">5.0 Rating</div>
-                            <div class="h-badge-sub">Klien Puas</div>
+                            <div class="h-badge-val">Software Development</div>
+                            <div class="h-badge-sub">Solusi digital kustom</div>
                         </div>
                     </div>
 
                     
-                    <div class="hero-main-img reveal-right">
-                        <img src="/seli/images/website-hero.png" alt="Semanggi Lentera Indonesia Hero" class="img-fluid hero-img-anim">
+                <div class="hero-main-img reveal-right">
+                        <img src="/seli/images/website-hero.png" alt="Ilustrasi website dan solusi digital SELICORP" class="img-fluid hero-img-anim" fetchpriority="high">
                         <div class="img-glow"></div>
                     </div>
 
@@ -792,19 +777,14 @@ document.addEventListener('DOMContentLoaded', function() {
             </div>
         </div>
     </div>
-    <div class="hero-wave">
-        <svg viewBox="0 0 1440 80" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
-            <path d="M0,0 C480,80 960,0 1440,60 L1440,80 L0,80 Z" fill="#f4f9f7"/>
-        </svg>
-    </div>
 </section>
 
 
 <section id="layanan" class="section-layanan">
     <div class="container">
         <div class="text-center mb-5">
-            <div class="section-badge reveal"><i class="fas fa-cogs"></i> Solusi Digital Terbaik</div>
-            <h2 class="section-title reveal">Layanan <span>Software House</span> untuk Bisnis Anda</h2>
+                <div class="section-badge reveal"><i class="fas fa-cogs"></i> What We Build</div>
+                <h2 class="section-title reveal">One Partner. Endless <span>Digital Possibilities.</span></h2>
             <p class="section-sub reveal">Kami membantu bisnis berkembang melalui layanan pembuatan website company profile, aplikasi berbasis web, dan sistem custom sesuai kebutuhan.</p>
         </div>
         <div class="row g-4 justify-content-center">
@@ -833,8 +813,8 @@ document.addEventListener('DOMContentLoaded', function() {
 <section class="section-keunggulan">
     <div class="container">
         <div class="text-center mb-5">
-            <div class="section-badge reveal"><i class="fas fa-trophy"></i> Jasa Website SEO Friendly</div>
-            <h2 class="section-title reveal">Keunggulan <span>Web Developer</span> Kami</h2>
+            <div class="section-badge reveal"><i class="fas fa-trophy"></i> Why SELICORP</div>
+            <h2 class="section-title reveal">Dibangun untuk kebutuhan <span>bisnis Anda.</span></h2>
         </div>
         <div class="row g-4">
                                     <div class="col-lg-3 col-md-6 reveal" data-delay="0">
@@ -877,8 +857,8 @@ document.addEventListener('DOMContentLoaded', function() {
 <section class="section-proses">
     <div class="container">
         <div class="text-center mb-5">
-            <div class="section-badge reveal"><i class="fas fa-map-signs"></i> Alur Kerja</div>
-            <h2 class="section-title reveal">Cara Kami <span>Bekerja</span></h2>
+            <div class="section-badge reveal"><i class="fas fa-map-signs"></i> Our Process</div>
+            <h2 class="section-title reveal">Dari konsultasi hingga <span>peluncuran.</span></h2>
         </div>
         <div class="proses-steps">
                                     <div class="proses-step reveal" data-delay="0">
@@ -926,7 +906,7 @@ document.addEventListener('DOMContentLoaded', function() {
     <div class="container">
         <div class="row align-items-center g-5">
             <div class="col-lg-4 reveal-left">
-                <div class="section-badge"><i class="fas fa-question-circle"></i> FAQ & Harga Pembuatan Website</div>
+                <div class="section-badge"><i class="fas fa-question-circle"></i> FAQ</div>
                 <h2 class="section-title mt-2">Pertanyaan Seputar <span>Pembuatan Website</span></h2>
                 <p class="section-sub text-start mt-3">Temukan jawaban atas pertanyaan yang sering diajukan seputar layanan jasa pembuatan website dan aplikasi kami.</p>
                 <a href="/contact" class="btn-seli-primary mt-4 d-inline-flex">
@@ -990,12 +970,12 @@ document.addEventListener('DOMContentLoaded', function() {
             <i class="fas fa-rocket"></i> Mari Mulai
         </div>
         <h2 class="fw-800 text-white reveal" style="font-size:clamp(1.8rem,4vw,2.8rem);font-weight:800;">
-            Siap Memulai Proyek Anda?
+            Ready to Launch Your Next Big Idea?
         </h2>
         <p class="reveal" style="color:rgba(255,255,255,.8);font-size:1.1rem;max-width:500px;margin:0 auto 2rem;">
             Konsultasikan kebutuhan IT Anda sekarang, gratis dan tanpa kewajiban.
         </p>
-        <a href="https://wa.me/1234567890" class="btn-seli-white reveal" target="_blank">
+        <a href="/contact" class="btn-seli-white reveal" target="_blank">
             <i class="fab fa-whatsapp"></i> Hubungi Kami Sekarang
         </a>
     </div>
@@ -1405,11 +1385,11 @@ document.addEventListener('DOMContentLoaded', function() {
                         </li>
                         <li>
                             <span class="contact-icon"><i class="fas fa-phone"></i></span>
-                            <a href="tel:+1234567890">1234567890</a>
+                            <span>Nomor telepon tersedia melalui konsultasi</span>
                         </li>
                         <li>
                             <span class="contact-icon"><i class="fab fa-whatsapp"></i></span>
-                            <a href="https://wa.me/1234567890" target="_blank">Chat via WhatsApp</a>
+                            <a href="/contact" target="_blank">Lihat informasi kontak</a>
                         </li>
                         <li>
                             <span class="contact-icon"><i class="fas fa-envelope"></i></span>
@@ -1432,7 +1412,7 @@ document.addEventListener('DOMContentLoaded', function() {
 </footer>
 
 <!-- Floating WhatsApp Button -->
-<a href="https://wa.me/1234567890" class="whatsapp-float" target="_blank" aria-label="Konsultasi Sekarang">
+<a href="/contact" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Konsultasi Sekarang">
     <i class="fab fa-whatsapp"></i>
     <span class="wa-float-label">Konsultasi Sekarang</span>
 </a>
@@ -1639,15 +1619,8 @@ document.addEventListener('DOMContentLoaded', function() {
         });
     });
     </script>
-
-    </body>
+    <link rel="stylesheet" href="/seli/css/cosmic-system.css">
+</body>
 
 <!-- Mirrored from http://selicorp.com/ by HTTrack Website Copier/3.x [XR&CO], Mon, 16 Nov 2026 08:06:51 GMT -->
 </html>
-
-
-
-
-
-
-

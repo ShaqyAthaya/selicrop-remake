@@ -439,7 +439,7 @@
                     
                     
                     <li class="nav-item ms-2">
-                        <a class="btn-nav-cta" href="https://wa.me/1234567890" target="_blank">
+                        <a class="btn-nav-cta" href="/contact" target="_blank">
                             <i class="fab fa-whatsapp"></i>
                             <span>Hubungi Kami</span>
                         </a>
@@ -781,7 +781,7 @@ document.addEventListener('DOMContentLoaded', function() {
                         <div id="grid-web-cp" class="ref-grid active">
                 <div class="ref-grid-meta">
                     <span class="ref-grid-title"><i class="fas fa-building me-2"></i>Company Profile</span>
-                    <a href="https://wa.me/1234567890" target="_blank" class="ref-btn-wa-sm">
+                    <a href="/contact" target="_blank" class="ref-btn-wa-sm">
                         <i class="fab fa-whatsapp"></i> Konsultasi Gratis
                     </a>
                 </div>
@@ -863,7 +863,7 @@ document.addEventListener('DOMContentLoaded', function() {
                         <div id="grid-web-lp" class="ref-grid ">
                 <div class="ref-grid-meta">
                     <span class="ref-grid-title"><i class="fas fa-bullseye me-2"></i>Landing Page</span>
-                    <a href="https://wa.me/1234567890" target="_blank" class="ref-btn-wa-sm">
+                    <a href="/contact" target="_blank" class="ref-btn-wa-sm">
                         <i class="fab fa-whatsapp"></i> Konsultasi Gratis
                     </a>
                 </div>
@@ -945,7 +945,7 @@ document.addEventListener('DOMContentLoaded', function() {
                         <div id="grid-web-ec" class="ref-grid ">
                 <div class="ref-grid-meta">
                     <span class="ref-grid-title"><i class="fas fa-shopping-cart me-2"></i>E-Commerce</span>
-                    <a href="https://wa.me/1234567890" target="_blank" class="ref-btn-wa-sm">
+                    <a href="/contact" target="_blank" class="ref-btn-wa-sm">
                         <i class="fab fa-whatsapp"></i> Konsultasi Gratis
                     </a>
                 </div>
@@ -1027,7 +1027,7 @@ document.addEventListener('DOMContentLoaded', function() {
                         <div id="grid-web-wa" class="ref-grid ">
                 <div class="ref-grid-meta">
                     <span class="ref-grid-title"><i class="fas fa-cogs me-2"></i>Sistem / Web App</span>
-                    <a href="https://wa.me/1234567890" target="_blank" class="ref-btn-wa-sm">
+                    <a href="/contact" target="_blank" class="ref-btn-wa-sm">
                         <i class="fab fa-whatsapp"></i> Konsultasi Gratis
                     </a>
                 </div>
@@ -1109,7 +1109,7 @@ document.addEventListener('DOMContentLoaded', function() {
                         <div id="grid-web-ed" class="ref-grid ">
                 <div class="ref-grid-meta">
                     <span class="ref-grid-title"><i class="fas fa-graduation-cap me-2"></i>Pendidikan</span>
-                    <a href="https://wa.me/1234567890" target="_blank" class="ref-btn-wa-sm">
+                    <a href="/contact" target="_blank" class="ref-btn-wa-sm">
                         <i class="fab fa-whatsapp"></i> Konsultasi Gratis
                     </a>
                 </div>
@@ -1191,7 +1191,7 @@ document.addEventListener('DOMContentLoaded', function() {
                         <div id="grid-web-gov" class="ref-grid ">
                 <div class="ref-grid-meta">
                     <span class="ref-grid-title"><i class="fas fa-landmark me-2"></i>Pemerintahan</span>
-                    <a href="https://wa.me/1234567890" target="_blank" class="ref-btn-wa-sm">
+                    <a href="/contact" target="_blank" class="ref-btn-wa-sm">
                         <i class="fab fa-whatsapp"></i> Konsultasi Gratis
                     </a>
                 </div>
@@ -1294,7 +1294,7 @@ document.addEventListener('DOMContentLoaded', function() {
                                                         <li><i class="fas fa-check-circle"></i>Rekrutmen Online</li>
                                                         <li><i class="fas fa-check-circle"></i>Manajemen Data SDM</li>
                                                     </ul>
-                        <a href="https://wa.me/1234567890" target="_blank" class="app-card-btn" style="--c:#1ea876">
+                        <a href="/contact" target="_blank" class="app-card-btn" style="--c:#1ea876">
                             <i class="fab fa-whatsapp"></i> Konsultasi
                         </a>
                     </div>
@@ -1316,7 +1316,7 @@ document.addEventListener('DOMContentLoaded', function() {
                                                         <li><i class="fas fa-check-circle"></i>Integrasi QRIS &amp; E-Wallet</li>
                                                         <li><i class="fas fa-check-circle"></i>Cetak Struk Digital</li>
                                                     </ul>
-                        <a href="https://wa.me/1234567890" target="_blank" class="app-card-btn" style="--c:#17936a">
+                        <a href="/contact" target="_blank" class="app-card-btn" style="--c:#17936a">
                             <i class="fab fa-whatsapp"></i> Konsultasi
                         </a>
                     </div>
@@ -1338,7 +1338,7 @@ document.addEventListener('DOMContentLoaded', function() {
                                                         <li><i class="fas fa-check-circle"></i>Sistem Rating &amp; Review</li>
                                                         <li><i class="fas fa-check-circle"></i>Analytics Vendor</li>
                                                     </ul>
-                        <a href="https://wa.me/1234567890" target="_blank" class="app-card-btn" style="--c:#138057">
+                        <a href="/contact" target="_blank" class="app-card-btn" style="--c:#138057">
                             <i class="fab fa-whatsapp"></i> Konsultasi
                         </a>
                     </div>
@@ -1360,7 +1360,7 @@ document.addEventListener('DOMContentLoaded', function() {
                                                         <li><i class="fas fa-check-circle"></i>Progress Tracking Siswa</li>
                                                         <li><i class="fas fa-check-circle"></i>Manajemen Konten</li>
                                                     </ul>
-                        <a href="https://wa.me/1234567890" target="_blank" class="app-card-btn" style="--c:#0f6e4a">
+                        <a href="/contact" target="_blank" class="app-card-btn" style="--c:#0f6e4a">
                             <i class="fab fa-whatsapp"></i> Konsultasi
                         </a>
                     </div>
@@ -1382,7 +1382,7 @@ document.addEventListener('DOMContentLoaded', function() {
                                                         <li><i class="fas fa-check-circle"></i>Reservasi Paket Wisata</li>
                                                         <li><i class="fas fa-check-circle"></i>Booking Meeting Room</li>
                                                     </ul>
-                        <a href="https://wa.me/1234567890" target="_blank" class="app-card-btn" style="--c:#0a5c3c">
+                        <a href="/contact" target="_blank" class="app-card-btn" style="--c:#0a5c3c">
                             <i class="fab fa-whatsapp"></i> Konsultasi
                         </a>
                     </div>
@@ -1404,7 +1404,7 @@ document.addEventListener('DOMContentLoaded', function() {
                                                         <li><i class="fas fa-check-circle"></i>Approval &amp; Workflow</li>
                                                         <li><i class="fas fa-check-circle"></i>Dashboard Progres</li>
                                                     </ul>
-                        <a href="https://wa.me/1234567890" target="_blank" class="app-card-btn" style="--c:#074d31">
+                        <a href="/contact" target="_blank" class="app-card-btn" style="--c:#074d31">
                             <i class="fab fa-whatsapp"></i> Konsultasi
                         </a>
                     </div>
@@ -1577,11 +1577,11 @@ function switchCat(btn,panelId,gridPrefix){
                         </li>
                         <li>
                             <span class="contact-icon"><i class="fas fa-phone"></i></span>
-                            <a href="tel:+1234567890">1234567890</a>
+                            <span>Nomor telepon tersedia melalui konsultasi</span>
                         </li>
                         <li>
                             <span class="contact-icon"><i class="fab fa-whatsapp"></i></span>
-                            <a href="https://wa.me/1234567890" target="_blank">Chat via WhatsApp</a>
+                            <a href="/contact" target="_blank">Lihat informasi kontak</a>
                         </li>
                         <li>
                             <span class="contact-icon"><i class="fas fa-envelope"></i></span>
@@ -1604,7 +1604,7 @@ function switchCat(btn,panelId,gridPrefix){
 </footer>
 
 <!-- Floating WhatsApp Button -->
-<a href="https://wa.me/1234567890" class="whatsapp-float" target="_blank" aria-label="Konsultasi Sekarang">
+<a href="/contact" class="whatsapp-float" aria-label="Konsultasi Sekarang">
     <i class="fab fa-whatsapp"></i>
     <span class="wa-float-label">Konsultasi Sekarang</span>
 </a>
@@ -1811,8 +1811,8 @@ document.addEventListener('DOMContentLoaded', function() {
         });
     });
     </script>
-
-    </body>
+    <link rel="stylesheet" href="/seli/css/cosmic-system.css">
+</body>
 
 <!-- Mirrored from http://selicorp.com/projects by HTTrack Website Copier/3.x [XR&CO], Mon, 16 Nov 2026 08:12:09 GMT -->
 </html>

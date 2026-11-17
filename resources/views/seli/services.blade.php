@@ -439,7 +439,7 @@
                     
                     
                     <li class="nav-item ms-2">
-                        <a class="btn-nav-cta" href="https://wa.me/1234567890" target="_blank">
+                        <a class="btn-nav-cta" href="/contact" target="_blank">
                             <i class="fab fa-whatsapp"></i>
                             <span>Hubungi Kami</span>
                         </a>
@@ -774,7 +774,7 @@ document.addEventListener('DOMContentLoaded', function() {
                 <div class="col-lg-4 col-md-6 reveal">
             <div class="service-card-list h-100">
                 <div class="service-image-list">
-                                            <img src="/seli/storage/services/software-dev.html" alt="Software Development" >
+                                            <div class="service-image-art service-image-art-software" role="img" aria-label="Ilustrasi Software Development"><i class="fas fa-laptop-code" aria-hidden="true"></i><span>SOFTWARE SYSTEMS</span></div>
                                         <div class="service-overlay">
                                                 <a href="/services/software-development" class="btn btn-light rounded-pill px-4 "><i class="fas fa-eye me-2"></i>Detail</a>
                     </div>
@@ -788,7 +788,7 @@ document.addEventListener('DOMContentLoaded', function() {
                 <div class="col-lg-4 col-md-6 reveal">
             <div class="service-card-list h-100">
                 <div class="service-image-list">
-                                            <img src="/seli/storage/services/web-programming.html" alt="Web Programming" >
+                                            <div class="service-image-art service-image-art-web" role="img" aria-label="Ilustrasi Web Programming"><i class="fas fa-globe" aria-hidden="true"></i><span>WEB EXPERIENCES</span></div>
                                         <div class="service-overlay">
                                                 <a href="/services/web-programming" class="btn btn-light rounded-pill px-4 "><i class="fas fa-eye me-2"></i>Detail</a>
                     </div>
@@ -810,7 +810,7 @@ document.addEventListener('DOMContentLoaded', function() {
     <div class="container text-center">
         <h2 class="fw-bold mb-3 text-white">Butuh Konsultasi Layanan?</h2>
         <p class="lead mb-4 text-white-50">Tim ahli kami siap membantu menemukan solusi terbaik untuk bisnis Anda!</p>
-        <a href="https://wa.me/1234567890" target="_blank" class="btn-seli-white btn-lg px-5"><i class="fab fa-whatsapp"></i> Hubungi Kami Sekarang</a>
+        <a href="/contact" target="_blank" class="btn-seli-white btn-lg px-5"><i class="fab fa-whatsapp"></i> Hubungi Kami Sekarang</a>
     </div>
 </section>
 
@@ -835,6 +835,12 @@ document.addEventListener('DOMContentLoaded', function() {
 .service-card-list:hover{transform:translateY(-6px);box-shadow:0 12px 35px rgba(17,66,43,.14);}
 .service-image-list{position:relative;padding-top:56%;overflow:hidden;background:#f4f9f7;}
 .service-image-list img{position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;transition:transform .5s ease;}
+.service-image-art{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;overflow:hidden;color:#f7f8ff;background:radial-gradient(circle at 75% 30%,rgba(39,216,245,.26),transparent 34%),radial-gradient(circle at 20% 90%,rgba(118,87,255,.35),transparent 45%),#111832;}
+.service-image-art::before,.service-image-art::after{position:absolute;width:62%;aspect-ratio:1;border:1px solid rgba(39,216,245,.28);border-radius:50%;content:"";transform:scaleY(.42) rotate(-25deg);}
+.service-image-art::after{width:44%;border-color:rgba(200,255,88,.34);transform:scaleY(.5) rotate(35deg);}
+.service-image-art i{z-index:1;display:grid;width:72px;aspect-ratio:1;place-items:center;border:1px solid rgba(39,216,245,.35);border-radius:22px;color:#c8ff58;background:rgba(23,29,60,.9);font-size:1.8rem;box-shadow:0 12px 40px rgba(5,8,22,.3);}
+.service-image-art span{z-index:1;color:rgba(247,248,255,.82);font-size:.68rem;font-weight:800;letter-spacing:.18em;}
+.service-image-art-web{background:radial-gradient(circle at 75% 30%,rgba(118,87,255,.35),transparent 36%),radial-gradient(circle at 20% 90%,rgba(39,216,245,.2),transparent 45%),#111832;}
 .service-card-list:hover .service-image-list img{transform:scale(1.1);}
 .service-overlay{position:absolute;inset:0;background:rgba(17,66,43,.7);display:flex;align-items:center;justify-content:center;opacity:0;transition:opacity .3s;}
 .service-card-list:hover .service-overlay{opacity:1;}
@@ -976,11 +982,11 @@ document.addEventListener('DOMContentLoaded', function() {
                         </li>
                         <li>
                             <span class="contact-icon"><i class="fas fa-phone"></i></span>
-                            <a href="tel:+1234567890">1234567890</a>
+                            <span>Nomor telepon tersedia melalui konsultasi</span>
                         </li>
                         <li>
                             <span class="contact-icon"><i class="fab fa-whatsapp"></i></span>
-                            <a href="https://wa.me/1234567890" target="_blank">Chat via WhatsApp</a>
+                            <a href="/contact" target="_blank">Lihat informasi kontak</a>
                         </li>
                         <li>
                             <span class="contact-icon"><i class="fas fa-envelope"></i></span>
@@ -1003,7 +1009,7 @@ document.addEventListener('DOMContentLoaded', function() {
 </footer>
 
 <!-- Floating WhatsApp Button -->
-<a href="https://wa.me/1234567890" class="whatsapp-float" target="_blank" aria-label="Konsultasi Sekarang">
+<a href="/contact" class="whatsapp-float" aria-label="Konsultasi Sekarang">
     <i class="fab fa-whatsapp"></i>
     <span class="wa-float-label">Konsultasi Sekarang</span>
 </a>
@@ -1219,13 +1225,11 @@ document.querySelectorAll('a[href^="#section-"]').forEach(a => {
     });
 });
 </script>
+    <link rel="stylesheet" href="/seli/css/cosmic-system.css">
 </body>
 
 <!-- Mirrored from http://selicorp.com/services by HTTrack Website Copier/3.x [XR&CO], Mon, 16 Nov 2026 08:06:54 GMT -->
 </html>
-
-
-
 
 
 

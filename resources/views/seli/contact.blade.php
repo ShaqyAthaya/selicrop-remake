@@ -439,7 +439,7 @@
                     
                     
                     <li class="nav-item ms-2">
-                        <a class="btn-nav-cta" href="https://wa.me/1234567890" target="_blank">
+                        <a class="btn-nav-cta" href="/contact" target="_blank">
                             <i class="fab fa-whatsapp"></i>
                             <span>Hubungi Kami</span>
                         </a>
@@ -743,7 +743,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
         <div class="row justify-content-center g-4 mb-5">
             <div class="col-md-5">
-                <a href="https://wa.me/1234567890" target="_blank" class="btn btn-contact-big btn-whatsapp w-100">
+                <a href="/contact" target="_blank" class="btn btn-contact-big btn-whatsapp w-100">
                     <div class="d-flex align-items-center justify-content-center gap-3">
                         <span class="icon-wrapper">
                             <i class="fab fa-whatsapp"></i>
@@ -785,15 +785,11 @@ document.addEventListener('DOMContentLoaded', function() {
                         </li>
                         <li class="mb-3 d-flex align-items-center">
                             <i class="fas fa-phone text-primary-custom me-3"></i>
-                            <a href="tel:+1234567890" class="text-decoration-none text-dark">
-                                1234567890
-                            </a>
+                            <span class="text-dark">Nomor telepon tersedia melalui konsultasi</span>
                         </li>
                         <li class="mb-3 d-flex align-items-center">
                             <i class="fab fa-whatsapp text-success me-3"></i>
-                            <a href="https://wa.me/1234567890" target="_blank" class="text-decoration-none text-dark">
-                                1234567890
-                            </a>
+                            <a href="/contact" class="text-decoration-none text-dark">Hubungi kami melalui halaman kontak</a>
                         </li>
                         <li class="mb-0 d-flex align-items-center">
                             <i class="fas fa-envelope text-primary-custom me-3"></i>
@@ -993,11 +989,11 @@ document.addEventListener('DOMContentLoaded', function() {
                         </li>
                         <li>
                             <span class="contact-icon"><i class="fas fa-phone"></i></span>
-                            <a href="tel:+1234567890">1234567890</a>
+                            <span>Nomor telepon tersedia melalui konsultasi</span>
                         </li>
                         <li>
                             <span class="contact-icon"><i class="fab fa-whatsapp"></i></span>
-                            <a href="https://wa.me/1234567890" target="_blank">Chat via WhatsApp</a>
+                            <a href="/contact">Lihat informasi kontak</a>
                         </li>
                         <li>
                             <span class="contact-icon"><i class="fas fa-envelope"></i></span>
@@ -1020,7 +1016,7 @@ document.addEventListener('DOMContentLoaded', function() {
 </footer>
 
 <!-- Floating WhatsApp Button -->
-<a href="https://wa.me/1234567890" class="whatsapp-float" target="_blank" aria-label="Konsultasi Sekarang">
+<a href="/contact" class="whatsapp-float" aria-label="Konsultasi Sekarang">
     <i class="fab fa-whatsapp"></i>
     <span class="wa-float-label">Konsultasi Sekarang</span>
 </a>
@@ -1227,8 +1223,8 @@ document.addEventListener('DOMContentLoaded', function() {
         });
     });
     </script>
-
-    </body>
+    <link rel="stylesheet" href="/seli/css/cosmic-system.css">
+</body>
 
 <!-- Mirrored from http://selicorp.com/contact by HTTrack Website Copier/3.x [XR&CO], Mon, 16 Nov 2026 08:12:11 GMT -->
 </html>

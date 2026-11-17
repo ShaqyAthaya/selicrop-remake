@@ -35,25 +35,25 @@
            DESIGN SYSTEM â€” SELI Global Variables
         ============================================= */
         :root {
-            --clr-primary:     #07966a;
-            --clr-primary-dk:  #11422b;
-            --clr-primary-lt:  #badfd3;
-            --clr-accent:      #00e5a0;
-            --clr-text:        #1e2d27;
-            --clr-text-muted:  #6b7c74;
+            --clr-primary:     #7657ff;
+            --clr-primary-dk:  #171d3c;
+            --clr-primary-lt:  #c6b5ff;
+            --clr-accent:      #00bfe5;
+            --clr-text:        #161a30;
+            --clr-text-muted:  #62677d;
             --clr-bg:          #ffffff;
-            --clr-bg-soft:     #f4f9f7;
-            --clr-border:      rgba(7,150,106,.12);
+            --clr-bg-soft:     #f7f8ff;
+            --clr-border:      rgba(118,87,255,.12);
 
-            --bs-primary:            #07966a;
-            --bs-primary-rgb:        7, 150, 106;
+            --bs-primary:            #7657ff;
+            --bs-primary-rgb:        118, 87, 255;
             --bs-body-font-family:   'Inter', sans-serif;
-            --bs-body-color:         #1e2d27;
+            --bs-body-color:         #161a30;
             --bs-body-bg:            #ffffff;
 
-            --shadow-sm:  0 2px 12px rgba(7,150,106,.08);
-            --shadow-md:  0 6px 30px rgba(7,150,106,.13);
-            --shadow-lg:  0 16px 60px rgba(7,150,106,.18);
+            --shadow-sm:  0 2px 12px rgba(118,87,255,.08);
+            --shadow-md:  0 6px 30px rgba(118,87,255,.13);
+            --shadow-lg:  0 16px 60px rgba(118,87,255,.18);
 
             --radius-sm:  8px;
             --radius-md:  16px;
@@ -115,7 +115,7 @@
             gap: 6px;
             padding: 6px 16px;
             border-radius: 99px;
-            background: rgba(7,150,106,.1);
+            background: rgba(118,87,255,.1);
             color: var(--clr-primary);
             font-size: .8rem;
             font-weight: 600;
@@ -155,14 +155,14 @@
             font-size: .95rem;
             text-decoration: none;
             transition: all var(--transition);
-            box-shadow: 0 4px 16px rgba(7,150,106,.25);
+            box-shadow: 0 4px 16px rgba(118,87,255,.25);
         }
         .btn-seli-primary:hover {
             background: var(--clr-primary-dk);
             border-color: var(--clr-primary-dk);
             color: #fff;
             transform: translateY(-2px);
-            box-shadow: 0 8px 24px rgba(7,150,106,.35);
+            box-shadow: 0 8px 24px rgba(118,87,255,.35);
         }
 
         .btn-seli-outline {
@@ -220,7 +220,7 @@
         .card-seli:hover {
             transform: translateY(-6px);
             box-shadow: var(--shadow-md);
-            border-color: rgba(7,150,106,.25);
+            border-color: rgba(118,87,255,.25);
         }
 
         /* =============================================
@@ -295,7 +295,7 @@
             padding: 0 22px 0 16px;
             height: 54px;
             font-size: 24px;
-            box-shadow: 0 6px 24px rgba(7,150,106,.4);
+            box-shadow: 0 6px 24px rgba(118,87,255,.4);
             z-index: 9999;
             transition: all var(--transition);
             text-decoration: none;
@@ -306,13 +306,13 @@
             position: absolute;
             inset: -4px;
             border-radius: 99px;
-            border: 2px solid rgba(7,150,106,.3);
+            border: 2px solid rgba(118,87,255,.3);
             animation: pulse-ring 2s ease-out infinite;
         }
         .whatsapp-float:hover {
             transform: scale(1.05) translateY(-2px);
             color: #fff;
-            box-shadow: 0 10px 32px rgba(7,150,106,.55);
+            box-shadow: 0 10px 32px rgba(118,87,255,.55);
         }
         .wa-float-label {
             font-size: 14px;
@@ -467,14 +467,14 @@
     background: rgba(255,255,255,.95);
     backdrop-filter: blur(16px);
     -webkit-backdrop-filter: blur(16px);
-    border-bottom: 1px solid rgba(7,150,106,.1);
-    box-shadow: 0 2px 20px rgba(7,150,106,.08);
+    border-bottom: 1px solid rgba(118,87,255,.1);
+    box-shadow: 0 2px 20px rgba(118,87,255,.08);
     transition: all .35s ease;
 }
 
 #mainHeader.scrolled #mainNav {
     padding: .4rem 0;
-    box-shadow: 0 4px 30px rgba(7,150,106,.14);
+    box-shadow: 0 4px 30px rgba(118,87,255,.14);
 }
 
 body {
@@ -511,7 +511,7 @@ body {
 .navbar-nav .nav-link:hover,
 .navbar-nav .nav-link.active {
     color: var(--clr-primary) !important;
-    background: rgba(7,150,106,.07);
+    background: rgba(118,87,255,.07);
 }
 .navbar-nav .nav-link:hover::after,
 .navbar-nav .nav-link.active::after {
@@ -532,12 +532,12 @@ body {
     font-size: .88rem;
     text-decoration: none;
     transition: all .3s ease;
-    box-shadow: 0 4px 16px rgba(7,150,106,.3);
+    box-shadow: 0 4px 16px rgba(118,87,255,.3);
 }
 .btn-nav-cta:hover {
     background: var(--clr-primary-dk);
     transform: translateY(-2px);
-    box-shadow: 0 8px 24px rgba(7,150,106,.4);
+    box-shadow: 0 8px 24px rgba(118,87,255,.4);
     color: #fff !important;
 }
 .btn-nav-cta .fab.fa-whatsapp { font-size: 1.1rem; }
@@ -562,7 +562,7 @@ body {
     background: #fff;
     border-radius: 16px;
     border: 1px solid var(--clr-border);
-    box-shadow: 0 12px 40px rgba(17,66,43,.15);
+    box-shadow: 0 12px 40px rgba(23,29,60,.15);
     list-style: none;
     animation: dropIn .2s ease;
 }
@@ -592,7 +592,7 @@ body {
     background: #fff;
     border-radius: 16px;
     border: 1px solid var(--clr-border);
-    box-shadow: 0 12px 40px rgba(17,66,43,.15);
+    box-shadow: 0 12px 40px rgba(23,29,60,.15);
     list-style: none;
     margin-top: -10px;
     margin-left: -5px;
@@ -622,12 +622,12 @@ body {
     border: 0;
 }
 .dropdown-item-seli:hover {
-    background: rgba(7,150,106,.08);
+    background: rgba(118,87,255,.08);
     color: var(--clr-primary);
     padding-left: 1.5rem;
 }
 .dropdown-item-seli.active-item {
-    background: rgba(7,150,106,.12);
+    background: rgba(118,87,255,.12);
     color: var(--clr-primary);
     font-weight: 600;
 }
@@ -683,7 +683,7 @@ body {
         position: static;
         box-shadow: none;
         border: none;
-        background: rgba(7,150,106,.05);
+        background: rgba(118,87,255,.05);
         border-radius: 12px;
         margin-top: .4rem;
         display: none;
@@ -827,34 +827,34 @@ document.addEventListener('DOMContentLoaded', function() {
 <style>
 /* Breadcrumb */
 .breadcrumb-section {
-    box-shadow: 0 2px 5px rgba(17, 66, 43, 0.05);
+    box-shadow: 0 2px 5px rgba(23,29,60,0.05);
 }
 
 .breadcrumb-item a {
-    color: #07966a;
+    color: #7657ff;
     text-decoration: none;
 }
 
 .breadcrumb-item a:hover {
-    color: #11422b;
+    color: #171d3c;
     text-decoration: underline;
 }
 
 .breadcrumb-item.active {
-    color: #07966a;
+    color: #7657ff;
 }
 
 /* Custom Button Styles */
 .btn-outline-custom {
-    border: 2px solid #07966a;
-    color: #07966a;
+    border: 2px solid #7657ff;
+    color: #7657ff;
     background-color: transparent;
     transition: all 0.3s ease;
 }
 
 .btn-outline-custom:hover {
-    background-color: #07966a;
-    border-color: #07966a;
+    background-color: #7657ff;
+    border-color: #7657ff;
     color: #FFFFFF;
 }
 
@@ -895,7 +895,7 @@ document.addEventListener('DOMContentLoaded', function() {
 }
 
 .badge-category {
-    background: #07966a;
+    background: #7657ff;
     color: white;
     padding: 8px 20px;
     border-radius: 25px;
@@ -904,7 +904,7 @@ document.addEventListener('DOMContentLoaded', function() {
 }
 
 .badge-discount {
-    background: #07966a;
+    background: #7657ff;
     color: white;
     padding: 8px 15px;
     border-radius: 25px;
@@ -913,7 +913,7 @@ document.addEventListener('DOMContentLoaded', function() {
 }
 
 .badge-featured {
-    background: #07966a;
+    background: #7657ff;
     color: #FFFFFF;
     padding: 8px 15px;
     border-radius: 25px;
@@ -949,7 +949,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
 .thumbnail-item:hover,
 .thumbnail-item.active {
-    border-color: #07966a;
+    border-color: #7657ff;
     transform: scale(1.05);
 }
 
@@ -964,11 +964,11 @@ document.addEventListener('DOMContentLoaded', function() {
     padding: 20px;
     background: white;
     border-radius: 15px;
-    box-shadow: 0 5px 15px rgba(17, 66, 43, 0.08);
+    box-shadow: 0 5px 15px rgba(23,29,60,0.08);
 }
 
 .product-title {
-    color: #11422b;
+    color: #171d3c;
     font-size: 2rem;
     font-weight: 700;
     line-height: 1.3;
@@ -981,29 +981,29 @@ document.addEventListener('DOMContentLoaded', function() {
 
 /* Price Section */
 .product-price-section {
-    border: 2px solid #07966a;
+    border: 2px solid #7657ff;
 }
 
 .original-price {
     font-size: 1.25rem;
-    color: #07966a;
+    color: #7657ff;
     text-decoration: line-through;
 }
 
 .sale-price {
     font-size: 2rem;
     font-weight: 700;
-    color: #07966a;
+    color: #7657ff;
 }
 
 .current-price {
     font-size: 2rem;
     font-weight: 700;
-    color: #07966a;
+    color: #7657ff;
 }
 
 .discount-badge {
-    background: #07966a;
+    background: #7657ff;
     color: white;
     padding: 5px 15px;
     border-radius: 20px;
@@ -1015,25 +1015,25 @@ document.addEventListener('DOMContentLoaded', function() {
 .category-link {
     display: inline-block;
     background: #FFFFFF;
-    color: #07966a;
+    color: #7657ff;
     padding: 8px 20px;
     border-radius: 20px;
     text-decoration: none;
     font-weight: 600;
     transition: all 0.3s ease;
-    border: 2px solid #07966a;
+    border: 2px solid #7657ff;
 }
 
 .category-link:hover {
-    background: #07966a;
+    background: #7657ff;
     color: #FFFFFF;
-    border-color: #07966a;
+    border-color: #7657ff;
 }
 
 .tag-badge {
     display: inline-block;
     background: #FFFFFF;
-    color: #11422b;
+    color: #171d3c;
     padding: 6px 15px;
     border-radius: 15px;
     font-size: 0.85rem;
@@ -1043,7 +1043,7 @@ document.addEventListener('DOMContentLoaded', function() {
 /* Description */
 .description-content {
     line-height: 1.8;
-    color: #11422b;
+    color: #171d3c;
     font-size: 1rem;
 }
 
@@ -1052,7 +1052,7 @@ document.addEventListener('DOMContentLoaded', function() {
     background: #FFFFFF;
     padding: 20px;
     border-radius: 12px;
-    border: 2px solid #07966a;
+    border: 2px solid #7657ff;
 }
 
 .specs-list {
@@ -1073,11 +1073,11 @@ document.addEventListener('DOMContentLoaded', function() {
 
 .spec-item:hover {
     transform: translateX(5px);
-    box-shadow: 0 2px 8px rgba(7, 150, 106, 0.1);
+    box-shadow: 0 2px 8px rgba(118,87,255,0.1);
 }
 
 .spec-label {
-    color: #11422b;
+    color: #171d3c;
     font-weight: 600;
     font-size: 0.95rem;
     display: flex;
@@ -1085,12 +1085,12 @@ document.addEventListener('DOMContentLoaded', function() {
 }
 
 .spec-label i {
-    color: #07966a;
+    color: #7657ff;
     width: 20px;
 }
 
 .spec-value {
-    color: #11422b;
+    color: #171d3c;
     font-weight: 500;
     text-align: right;
     font-size: 0.95rem;
@@ -1098,11 +1098,11 @@ document.addEventListener('DOMContentLoaded', function() {
 
 /* Product Tabs */
 .product-tabs {
-    border-bottom: 3px solid #07966a;
+    border-bottom: 3px solid #7657ff;
 }
 
 .product-tabs .nav-link {
-    color: #11422b;
+    color: #171d3c;
     font-weight: 600;
     padding: 15px 25px;
     border: none;
@@ -1112,14 +1112,14 @@ document.addEventListener('DOMContentLoaded', function() {
 }
 
 .product-tabs .nav-link:hover {
-    color: #07966a;
-    border-bottom-color: #07966a;
+    color: #7657ff;
+    border-bottom-color: #7657ff;
 }
 
 .product-tabs .nav-link.active {
-    color: #07966a;
+    color: #7657ff;
     background: transparent;
-    border-bottom-color: #07966a;
+    border-bottom-color: #7657ff;
 }
 
 .tab-content {
@@ -1143,7 +1143,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
 .feature-item:hover {
     transform: translateX(5px);
-    box-shadow: 0 2px 8px rgba(17, 66, 43, 0.08);
+    box-shadow: 0 2px 8px rgba(23,29,60,0.08);
 }
 
 .feature-item i {
@@ -1152,7 +1152,7 @@ document.addEventListener('DOMContentLoaded', function() {
 }
 
 .feature-item span {
-    color: #11422b;
+    color: #171d3c;
     line-height: 1.6;
 }
 
@@ -1161,11 +1161,11 @@ document.addEventListener('DOMContentLoaded', function() {
     padding: 20px;
     background: #FFFFFF;
     border-radius: 12px;
-    border-left: 4px solid #07966a;
+    border-left: 4px solid #7657ff;
 }
 
 .info-box h6 {
-    color: #11422b;
+    color: #171d3c;
 }
 
 /* Payment Methods */
@@ -1180,7 +1180,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
 .payment-method:hover {
     transform: translateY(-5px);
-    box-shadow: 0 5px 15px rgba(17, 66, 43, 0.1);
+    box-shadow: 0 5px 15px rgba(23,29,60,0.1);
     background: white;
 }
 
@@ -1189,13 +1189,13 @@ document.addEventListener('DOMContentLoaded', function() {
     background: white;
     border-radius: 15px;
     overflow: hidden;
-    box-shadow: 0 3px 10px rgba(17, 66, 43, 0.1);
+    box-shadow: 0 3px 10px rgba(23,29,60,0.1);
     transition: all 0.3s ease;
 }
 
 .product-card-home:hover {
     transform: translateY(-10px);
-    box-shadow: 0 10px 30px rgba(17, 66, 43, 0.15);
+    box-shadow: 0 10px 30px rgba(23,29,60,0.15);
 }
 
 .product-image-home {
@@ -1223,7 +1223,7 @@ document.addEventListener('DOMContentLoaded', function() {
     position: absolute;
     top: 15px;
     left: 15px;
-    background: #07966a;
+    background: #7657ff;
     color: white;
     padding: 5px 15px;
     border-radius: 20px;
@@ -1236,7 +1236,7 @@ document.addEventListener('DOMContentLoaded', function() {
     position: absolute;
     top: 15px;
     right: 15px;
-    background: #07966a;
+    background: #7657ff;
     color: white;
     padding: 5px 12px;
     border-radius: 20px;
@@ -1252,13 +1252,13 @@ document.addEventListener('DOMContentLoaded', function() {
 .product-title-home {
     font-size: 1.1rem;
     font-weight: 600;
-    color: #11422b;
+    color: #171d3c;
     margin-bottom: 12px;
 }
 
 .product-desc-home {
     font-size: 0.9rem;
-    color: #11422b;
+    color: #171d3c;
     line-height: 1.6;
     margin-bottom: 15px;
     display: -webkit-box;
@@ -1278,19 +1278,19 @@ document.addEventListener('DOMContentLoaded', function() {
 .sale-price-home {
     font-size: 1.15rem;
     font-weight: 700;
-    color: #07966a;
+    color: #7657ff;
 }
 
 .original-price-home {
     font-size: 0.9rem;
-    color: #07966a;
+    color: #7657ff;
     text-decoration: line-through;
 }
 
 .btn-detail-home {
     width: 100%;
-    background: #07966a;
-    color: #07966a;
+    background: #7657ff;
+    color: #7657ff;
     border: none;
     padding: 10px;
     border-radius: 8px;
@@ -1302,7 +1302,7 @@ document.addEventListener('DOMContentLoaded', function() {
 }
 
 .btn-detail-home:hover {
-    background: #07966a;
+    background: #7657ff;
     color: #FFFFFF;
     transform: scale(1.05);
 }
@@ -1497,7 +1497,7 @@ window.addEventListener('load', function() {
     <!-- Top Wave -->
     <div class="footer-wave">
         <svg viewBox="0 0 1440 80" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
-            <path d="M0,40 C360,80 1080,0 1440,40 L1440,80 L0,80 Z" fill="#11422b"/>
+            <path d="M0,40 C360,80 1080,0 1440,40 L1440,80 L0,80 Z" fill="#171d3c"/>
         </svg>
     </div>
 
@@ -1607,7 +1607,7 @@ window.addEventListener('load', function() {
 }
 
 .footer-body {
-    background-color: #11422b;
+    background-color: #171d3c;
     padding: 60px 0 0;
 }
 
@@ -1643,7 +1643,7 @@ window.addEventListener('load', function() {
     bottom: 0; left: 0;
     width: 28px;
     height: 2px;
-    background: var(--clr-primary-lt, #badfd3);
+    background: var(--clr-primary-lt, #c6b5ff);
     border-radius: 99px;
 }
 
@@ -1668,7 +1668,7 @@ window.addEventListener('load', function() {
     opacity: 0;
     transform: translateX(-5px);
     transition: all .25s ease;
-    color: #badfd3;
+    color: #c6b5ff;
 }
 .footer-links a:hover {
     color: #fff;
@@ -1696,11 +1696,11 @@ window.addEventListener('load', function() {
     background: rgba(255,255,255,.06);
 }
 .social-btn:hover {
-    background: var(--clr-primary, #07966a);
-    border-color: var(--clr-primary, #07966a);
+    background: var(--clr-primary, #7657ff);
+    border-color: var(--clr-primary, #7657ff);
     color: #fff;
     transform: translateY(-3px);
-    box-shadow: 0 6px 20px rgba(7,150,106,.4);
+    box-shadow: 0 6px 20px rgba(118,87,255,.4);
 }
 
 /* Contact List */
@@ -1721,12 +1721,12 @@ window.addEventListener('load', function() {
     width: 32px;
     height: 32px;
     border-radius: 8px;
-    background: rgba(7,150,106,.3);
+    background: rgba(118,87,255,.3);
     display: flex;
     align-items: center;
     justify-content: center;
     flex-shrink: 0;
-    color: #badfd3;
+    color: #c6b5ff;
     font-size: .85rem;
     margin-top: 1px;
 }

@@ -35,25 +35,25 @@
            DESIGN SYSTEM â€” SELI Global Variables
         ============================================= */
         :root {
-            --clr-primary:     #07966a;
-            --clr-primary-dk:  #11422b;
-            --clr-primary-lt:  #badfd3;
-            --clr-accent:      #00e5a0;
-            --clr-text:        #1e2d27;
-            --clr-text-muted:  #6b7c74;
+            --clr-primary:     #7657ff;
+            --clr-primary-dk:  #171d3c;
+            --clr-primary-lt:  #c6b5ff;
+            --clr-accent:      #00bfe5;
+            --clr-text:        #161a30;
+            --clr-text-muted:  #62677d;
             --clr-bg:          #ffffff;
-            --clr-bg-soft:     #f4f9f7;
-            --clr-border:      rgba(7,150,106,.12);
+            --clr-bg-soft:     #f7f8ff;
+            --clr-border:      rgba(118,87,255,.12);
 
-            --bs-primary:            #07966a;
-            --bs-primary-rgb:        7, 150, 106;
+            --bs-primary:            #7657ff;
+            --bs-primary-rgb:        118, 87, 255;
             --bs-body-font-family:   'Inter', sans-serif;
-            --bs-body-color:         #1e2d27;
+            --bs-body-color:         #161a30;
             --bs-body-bg:            #ffffff;
 
-            --shadow-sm:  0 2px 12px rgba(7,150,106,.08);
-            --shadow-md:  0 6px 30px rgba(7,150,106,.13);
-            --shadow-lg:  0 16px 60px rgba(7,150,106,.18);
+            --shadow-sm:  0 2px 12px rgba(118,87,255,.08);
+            --shadow-md:  0 6px 30px rgba(118,87,255,.13);
+            --shadow-lg:  0 16px 60px rgba(118,87,255,.18);
 
             --radius-sm:  8px;
             --radius-md:  16px;
@@ -115,7 +115,7 @@
             gap: 6px;
             padding: 6px 16px;
             border-radius: 99px;
-            background: rgba(7,150,106,.1);
+            background: rgba(118,87,255,.1);
             color: var(--clr-primary);
             font-size: .8rem;
             font-weight: 600;
@@ -155,14 +155,14 @@
             font-size: .95rem;
             text-decoration: none;
             transition: all var(--transition);
-            box-shadow: 0 4px 16px rgba(7,150,106,.25);
+            box-shadow: 0 4px 16px rgba(118,87,255,.25);
         }
         .btn-seli-primary:hover {
             background: var(--clr-primary-dk);
             border-color: var(--clr-primary-dk);
             color: #fff;
             transform: translateY(-2px);
-            box-shadow: 0 8px 24px rgba(7,150,106,.35);
+            box-shadow: 0 8px 24px rgba(118,87,255,.35);
         }
 
         .btn-seli-outline {
@@ -220,7 +220,7 @@
         .card-seli:hover {
             transform: translateY(-6px);
             box-shadow: var(--shadow-md);
-            border-color: rgba(7,150,106,.25);
+            border-color: rgba(118,87,255,.25);
         }
 
         /* =============================================
@@ -295,7 +295,7 @@
             padding: 0 22px 0 16px;
             height: 54px;
             font-size: 24px;
-            box-shadow: 0 6px 24px rgba(7,150,106,.4);
+            box-shadow: 0 6px 24px rgba(118,87,255,.4);
             z-index: 9999;
             transition: all var(--transition);
             text-decoration: none;
@@ -306,13 +306,13 @@
             position: absolute;
             inset: -4px;
             border-radius: 99px;
-            border: 2px solid rgba(7,150,106,.3);
+            border: 2px solid rgba(118,87,255,.3);
             animation: pulse-ring 2s ease-out infinite;
         }
         .whatsapp-float:hover {
             transform: scale(1.05) translateY(-2px);
             color: #fff;
-            box-shadow: 0 10px 32px rgba(7,150,106,.55);
+            box-shadow: 0 10px 32px rgba(118,87,255,.55);
         }
         .wa-float-label {
             font-size: 14px;
@@ -467,14 +467,14 @@
     background: rgba(255,255,255,.95);
     backdrop-filter: blur(16px);
     -webkit-backdrop-filter: blur(16px);
-    border-bottom: 1px solid rgba(7,150,106,.1);
-    box-shadow: 0 2px 20px rgba(7,150,106,.08);
+    border-bottom: 1px solid rgba(118,87,255,.1);
+    box-shadow: 0 2px 20px rgba(118,87,255,.08);
     transition: all .35s ease;
 }
 
 #mainHeader.scrolled #mainNav {
     padding: .4rem 0;
-    box-shadow: 0 4px 30px rgba(7,150,106,.14);
+    box-shadow: 0 4px 30px rgba(118,87,255,.14);
 }
 
 body {
@@ -511,7 +511,7 @@ body {
 .navbar-nav .nav-link:hover,
 .navbar-nav .nav-link.active {
     color: var(--clr-primary) !important;
-    background: rgba(7,150,106,.07);
+    background: rgba(118,87,255,.07);
 }
 .navbar-nav .nav-link:hover::after,
 .navbar-nav .nav-link.active::after {
@@ -532,12 +532,12 @@ body {
     font-size: .88rem;
     text-decoration: none;
     transition: all .3s ease;
-    box-shadow: 0 4px 16px rgba(7,150,106,.3);
+    box-shadow: 0 4px 16px rgba(118,87,255,.3);
 }
 .btn-nav-cta:hover {
     background: var(--clr-primary-dk);
     transform: translateY(-2px);
-    box-shadow: 0 8px 24px rgba(7,150,106,.4);
+    box-shadow: 0 8px 24px rgba(118,87,255,.4);
     color: #fff !important;
 }
 .btn-nav-cta .fab.fa-whatsapp { font-size: 1.1rem; }
@@ -562,7 +562,7 @@ body {
     background: #fff;
     border-radius: 16px;
     border: 1px solid var(--clr-border);
-    box-shadow: 0 12px 40px rgba(17,66,43,.15);
+    box-shadow: 0 12px 40px rgba(23,29,60,.15);
     list-style: none;
     animation: dropIn .2s ease;
 }
@@ -592,7 +592,7 @@ body {
     background: #fff;
     border-radius: 16px;
     border: 1px solid var(--clr-border);
-    box-shadow: 0 12px 40px rgba(17,66,43,.15);
+    box-shadow: 0 12px 40px rgba(23,29,60,.15);
     list-style: none;
     margin-top: -10px;
     margin-left: -5px;
@@ -622,12 +622,12 @@ body {
     border: 0;
 }
 .dropdown-item-seli:hover {
-    background: rgba(7,150,106,.08);
+    background: rgba(118,87,255,.08);
     color: var(--clr-primary);
     padding-left: 1.5rem;
 }
 .dropdown-item-seli.active-item {
-    background: rgba(7,150,106,.12);
+    background: rgba(118,87,255,.12);
     color: var(--clr-primary);
     font-weight: 600;
 }
@@ -683,7 +683,7 @@ body {
         position: static;
         box-shadow: none;
         border: none;
-        background: rgba(7,150,106,.05);
+        background: rgba(118,87,255,.05);
         border-radius: 12px;
         margin-top: .4rem;
         display: none;
@@ -701,26 +701,11 @@ body {
 }
 </style>
 
-<script>
-document.addEventListener('DOMContentLoaded', function() {
-    const header = document.getElementById('mainHeader');
-    if (!header) return;
-    window.addEventListener('scroll', function() {
-        if (window.scrollY > 50) {
-            header.classList.add('scrolled');
-        } else {
-            header.classList.remove('scrolled');
-        }
-    });
-});
-</script>
     <main>
         
 
 <section class="hero-section">
     <div class="hero-bg-mesh"></div>
-    <div class="hero-orb hero-orb-1"></div>
-    <div class="hero-orb hero-orb-2"></div>
     <div class="container hero-container">
         <div class="row align-items-center min-vh-hero">
             <div class="col-lg-6 hero-text">
@@ -762,9 +747,8 @@ document.addEventListener('DOMContentLoaded', function() {
                     </div>
 
                     
-                <div class="hero-main-img reveal-right">
+                    <div class="hero-main-img reveal-right">
                         <img src="/seli/images/website-hero.png" alt="Ilustrasi website dan solusi digital SELICORP" class="img-fluid hero-img-anim" fetchpriority="high">
-                        <div class="img-glow"></div>
                     </div>
 
                     
@@ -784,7 +768,7 @@ document.addEventListener('DOMContentLoaded', function() {
     <div class="container">
         <div class="text-center mb-5">
                 <div class="section-badge reveal"><i class="fas fa-cogs"></i> What We Build</div>
-                <h2 class="section-title reveal">One Partner. Endless <span>Digital Possibilities.</span></h2>
+                <h2 class="section-title reveal text-center">One Partner. Endless <span>Digital Possibilities.</span></h2>
             <p class="section-sub reveal">Kami membantu bisnis berkembang melalui layanan pembuatan website company profile, aplikasi berbasis web, dan sistem custom sesuai kebutuhan.</p>
         </div>
         <div class="row g-4 justify-content-center">
@@ -963,7 +947,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
 
 <section class="cta-section">
-    <div class="glowing-orb" style="width:350px;height:350px;background:rgba(186,223,211,.15);top:-100px;left:-80px;"></div>
+    <div class="glowing-orb" style="width:350px;height:350px;background:rgba(198,181,255,.15);top:-100px;left:-80px;"></div>
     <div class="glowing-orb" style="width:250px;height:250px;background:rgba(255,255,255,.08);bottom:-60px;right:-60px;"></div>
     <div class="container text-center" style="position:relative;z-index:1;">
         <div class="section-badge reveal" style="background:rgba(255,255,255,.15);color:#fff;">
@@ -985,7 +969,7 @@ document.addEventListener('DOMContentLoaded', function() {
 /* ====== HERO ====== */
 .hero-section {
     position: relative;
-    background: linear-gradient(135deg, #e8f5f0 0%, #f4f9f7 50%, #ffffff 100%);
+    background: linear-gradient(135deg, #f0edff 0%, #f7f8ff 50%, #ffffff 100%);
     overflow: hidden;
     min-height: 100vh;
     display: flex;
@@ -993,7 +977,7 @@ document.addEventListener('DOMContentLoaded', function() {
 }
 .hero-bg-mesh {
     position: absolute; inset: 0;
-    background-image: radial-gradient(rgba(7,150,106,.07) 1px, transparent 1px);
+    background-image: radial-gradient(rgba(118,87,255,.07) 1px, transparent 1px);
     background-size: 32px 32px;
     pointer-events: none;
 }
@@ -1001,8 +985,8 @@ document.addEventListener('DOMContentLoaded', function() {
     position: absolute; border-radius: 50%;
     pointer-events: none; filter: blur(80px);
 }
-.hero-orb-1 { width:500px;height:500px;background:rgba(7,150,106,.12);top:-100px;right:-80px; }
-.hero-orb-2 { width:300px;height:300px;background:rgba(186,223,211,.25);bottom:0;left:-50px; }
+.hero-orb-1 { width:500px;height:500px;background:rgba(118,87,255,.12);top:-100px;right:-80px; }
+.hero-orb-2 { width:300px;height:300px;background:rgba(198,181,255,.25);bottom:0;left:-50px; }
 .hero-container { flex: 1; }
 .min-vh-hero { min-height: calc(100vh - 88px); padding: 80px 0 60px; }
 .hero-text { padding-right: 2rem; }
@@ -1039,7 +1023,7 @@ document.addEventListener('DOMContentLoaded', function() {
     display: flex;
     align-items: center;
     gap: 12px;
-    box-shadow: 0 8px 30px rgba(7,150,106,.18);
+    box-shadow: 0 8px 30px rgba(118,87,255,.18);
     animation: floatBadge 3.5s ease-in-out infinite;
     white-space: nowrap;
 }
@@ -1048,7 +1032,7 @@ document.addEventListener('DOMContentLoaded', function() {
 .h-badge-icon {
     width: 34px; height: 34px;
     border-radius: 50%;
-    background: rgba(7,150,106,.12);
+    background: rgba(118,87,255,.12);
     color: var(--clr-primary);
     display: flex; align-items: center; justify-content: center;
     font-size: .9rem; flex-shrink: 0;
@@ -1065,7 +1049,7 @@ document.addEventListener('DOMContentLoaded', function() {
 .hero-main-img {
     position: relative;
     z-index: 1;
-    filter: drop-shadow(0 20px 50px rgba(7,150,106,.15));
+    filter: drop-shadow(0 20px 50px rgba(118,87,255,.15));
 }
 .hero-img-anim {
     border-radius: 24px;
@@ -1078,7 +1062,7 @@ document.addEventListener('DOMContentLoaded', function() {
     top: 50%; left: 50%;
     transform: translate(-50%, -50%);
     width: 120%; height: 120%;
-    background: radial-gradient(circle, rgba(7,150,106,0.15) 0%, transparent 70%);
+    background: radial-gradient(circle, rgba(118,87,255,0.15) 0%, transparent 70%);
     z-index: 0;
     pointer-events: none;
     animation: glowPulse 4s ease-in-out infinite;
@@ -1130,7 +1114,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
 /* ====== LAYANAN ====== */
 .section-layanan {
-    background: #f4f9f7;
+    background: #f7f8ff;
     padding: 90px 0;
 }
 .service-card {
@@ -1146,11 +1130,11 @@ document.addEventListener('DOMContentLoaded', function() {
 .service-card::before {
     content: '';
     position: absolute; inset: 0;
-    background: linear-gradient(135deg, rgba(7,150,106,.03), transparent);
+    background: linear-gradient(135deg, rgba(118,87,255,.03), transparent);
     transition: opacity .35s ease;
     opacity: 0;
 }
-.service-card:hover { transform: translateY(-8px); box-shadow: var(--shadow-lg); border-color: rgba(7,150,106,.25); }
+.service-card:hover { transform: translateY(-8px); box-shadow: var(--shadow-lg); border-color: rgba(118,87,255,.25); }
 .service-card:hover::before { opacity: 1; }
 .service-card-featured {
     background: linear-gradient(135deg, var(--clr-primary) 0%, var(--clr-primary-dk) 100%);
@@ -1160,7 +1144,7 @@ document.addEventListener('DOMContentLoaded', function() {
 .service-card-featured .service-icon-wrap { background: rgba(255,255,255,.15); color: #fff; }
 .service-card-featured .service-title { color: #fff; }
 .service-card-featured .service-desc { color: rgba(255,255,255,.8); }
-.service-card-featured .service-link { color: #badfd3; }
+.service-card-featured .service-link { color: #c6b5ff; }
 .service-card-featured .service-link:hover { color: #fff; }
 .service-badge-top {
     position: absolute; top: 20px; right: 20px;
@@ -1173,7 +1157,7 @@ document.addEventListener('DOMContentLoaded', function() {
 .service-icon-wrap {
     width: 64px; height: 64px;
     border-radius: 16px;
-    background: rgba(7,150,106,.1);
+    background: rgba(118,87,255,.1);
     display: flex; align-items: center; justify-content: center;
     color: var(--clr-primary);
     font-size: 1.6rem;
@@ -1204,18 +1188,18 @@ document.addEventListener('DOMContentLoaded', function() {
     overflow: hidden;
     transition: all .35s ease;
 }
-.advantage-card:hover { transform: translateY(-6px); box-shadow: var(--shadow-md); border-color: rgba(7,150,106,.3); }
+.advantage-card:hover { transform: translateY(-6px); box-shadow: var(--shadow-md); border-color: rgba(118,87,255,.3); }
 .advantage-card:hover .advantage-icon { transform: scale(1.1) rotate(-8deg); background: var(--clr-primary); color: #fff; }
 .advantage-number {
     position: absolute; top: 20px; right: 20px;
     font-size: 2.5rem; font-weight: 900;
-    color: rgba(7,150,106,.07);
+    color: rgba(118,87,255,.07);
     line-height: 1;
 }
 .advantage-icon {
     width: 56px; height: 56px;
     border-radius: 14px;
-    background: rgba(7,150,106,.1);
+    background: rgba(118,87,255,.1);
     color: var(--clr-primary);
     display: flex; align-items: center; justify-content: center;
     font-size: 1.4rem;
@@ -1226,7 +1210,7 @@ document.addEventListener('DOMContentLoaded', function() {
 .advantage-desc { font-size: .88rem; color: var(--clr-text-muted); line-height: 1.65; margin: 0; }
 
 /* ====== PROSES ====== */
-.section-proses { padding: 90px 0; background: #f4f9f7; }
+.section-proses { padding: 90px 0; background: #f7f8ff; }
 .proses-steps {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
@@ -1258,10 +1242,10 @@ document.addEventListener('DOMContentLoaded', function() {
     font-size: 1.6rem;
     margin: 0 auto 1rem;
     position: relative; z-index: 1;
-    box-shadow: 0 8px 24px rgba(7,150,106,.3);
+    box-shadow: 0 8px 24px rgba(118,87,255,.3);
     transition: all .3s ease;
 }
-.proses-step:hover .step-circle { transform: scale(1.1); box-shadow: 0 12px 32px rgba(7,150,106,.45); }
+.proses-step:hover .step-circle { transform: scale(1.1); box-shadow: 0 12px 32px rgba(118,87,255,.45); }
 .step-num {
     font-size: .72rem; font-weight: 700;
     letter-spacing: 1px; text-transform: uppercase;
@@ -1296,7 +1280,7 @@ document.addEventListener('DOMContentLoaded', function() {
 .faq-icon {
     width: 28px; height: 28px; flex-shrink: 0;
     border-radius: 50%;
-    background: rgba(7,150,106,.1);
+    background: rgba(118,87,255,.1);
     color: var(--clr-primary);
     display: flex; align-items: center; justify-content: center;
     font-size: .75rem;
@@ -1327,7 +1311,7 @@ document.addEventListener('DOMContentLoaded', function() {
     <!-- Top Wave -->
     <div class="footer-wave">
         <svg viewBox="0 0 1440 80" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
-            <path d="M0,40 C360,80 1080,0 1440,40 L1440,80 L0,80 Z" fill="#11422b"/>
+            <path d="M0,40 C360,80 1080,0 1440,40 L1440,80 L0,80 Z" fill="#171d3c"/>
         </svg>
     </div>
 
@@ -1339,7 +1323,7 @@ document.addEventListener('DOMContentLoaded', function() {
                 <div class="col-lg-4 col-md-6">
                     <a href="/" class="footer-logo-link">
                         <img src="/seli/images/logo.png" alt="SELI"
-                             height="70" class="footer-brand-logo mb-4"
+                         height="70" class="footer-brand-logo mb-4"
                              
                              style="filter:brightness(0) invert(1); max-height:70px; object-fit:contain;">
                     </a>
@@ -1437,7 +1421,7 @@ document.addEventListener('DOMContentLoaded', function() {
 }
 
 .footer-body {
-    background-color: #11422b;
+    background-color: #171d3c;
     padding: 60px 0 0;
 }
 
@@ -1473,7 +1457,7 @@ document.addEventListener('DOMContentLoaded', function() {
     bottom: 0; left: 0;
     width: 28px;
     height: 2px;
-    background: var(--clr-primary-lt, #badfd3);
+    background: var(--clr-primary-lt, #c6b5ff);
     border-radius: 99px;
 }
 
@@ -1498,7 +1482,7 @@ document.addEventListener('DOMContentLoaded', function() {
     opacity: 0;
     transform: translateX(-5px);
     transition: all .25s ease;
-    color: #badfd3;
+    color: #c6b5ff;
 }
 .footer-links a:hover {
     color: #fff;
@@ -1526,11 +1510,11 @@ document.addEventListener('DOMContentLoaded', function() {
     background: rgba(255,255,255,.06);
 }
 .social-btn:hover {
-    background: var(--clr-primary, #07966a);
-    border-color: var(--clr-primary, #07966a);
+    background: var(--clr-primary, #7657ff);
+    border-color: var(--clr-primary, #7657ff);
     color: #fff;
     transform: translateY(-3px);
-    box-shadow: 0 6px 20px rgba(7,150,106,.4);
+    box-shadow: 0 6px 20px rgba(118,87,255,.4);
 }
 
 /* Contact List */
@@ -1551,12 +1535,12 @@ document.addEventListener('DOMContentLoaded', function() {
     width: 32px;
     height: 32px;
     border-radius: 8px;
-    background: rgba(7,150,106,.3);
+    background: rgba(118,87,255,.3);
     display: flex;
     align-items: center;
     justify-content: center;
     flex-shrink: 0;
-    color: #badfd3;
+    color: #c6b5ff;
     font-size: .85rem;
     margin-top: 1px;
 }
@@ -1583,43 +1567,27 @@ document.addEventListener('DOMContentLoaded', function() {
 }
 </style>
 
-<script>
-document.addEventListener('DOMContentLoaded', function() {
-    // Footer submenu toggle (legacy)
-    const footerToggle = document.querySelector('.footer-toggle');
-    const footerSubmenu = document.querySelector('.footer-submenu');
-    if (footerToggle && footerSubmenu) {
-        footerToggle.addEventListener('click', function() {
-            footerSubmenu.style.display = footerSubmenu.style.display === 'block' ? 'none' : 'block';
-        });
-    }
-});
-</script>
     <!-- Bootstrap 5 JS -->
     <script src="/seli/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
 
-    <!-- Scroll Reveal Script -->
     <script>
-    document.addEventListener('DOMContentLoaded', function () {
-        const observer = new IntersectionObserver((entries) => {
-            entries.forEach((entry, i) => {
-                if (entry.isIntersecting) {
-                    const delay = entry.target.dataset.delay || 0;
-                    setTimeout(() => {
+        document.addEventListener('DOMContentLoaded', function () {
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach((entry) => {
+                    if (entry.isIntersecting) {
                         entry.target.classList.add('visible');
-                    }, delay);
-                    observer.unobserve(entry.target);
-                }
-            });
-        }, { threshold: 0.12 });
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.12 });
 
-        document.querySelectorAll('.reveal, .reveal-left, .reveal-right').forEach((el, i) => {
-            if (!el.dataset.delay) el.dataset.delay = (i % 4) * 80;
-            observer.observe(el);
+            document.querySelectorAll('.reveal, .reveal-left, .reveal-right').forEach((element) => {
+                observer.observe(element);
+            });
         });
-    });
     </script>
     <link rel="stylesheet" href="/seli/css/cosmic-system.css">
+
 </body>
 
 <!-- Mirrored from http://selicorp.com/ by HTTrack Website Copier/3.x [XR&CO], Mon, 16 Nov 2026 08:06:51 GMT -->

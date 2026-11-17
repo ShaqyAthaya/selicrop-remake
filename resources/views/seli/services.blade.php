@@ -35,25 +35,25 @@
            DESIGN SYSTEM â€” SELI Global Variables
         ============================================= */
         :root {
-            --clr-primary:     #07966a;
-            --clr-primary-dk:  #11422b;
-            --clr-primary-lt:  #badfd3;
-            --clr-accent:      #00e5a0;
-            --clr-text:        #1e2d27;
-            --clr-text-muted:  #6b7c74;
+            --clr-primary:     #7657ff;
+            --clr-primary-dk:  #171d3c;
+            --clr-primary-lt:  #c6b5ff;
+            --clr-accent:      #00bfe5;
+            --clr-text:        #161a30;
+            --clr-text-muted:  #62677d;
             --clr-bg:          #ffffff;
-            --clr-bg-soft:     #f4f9f7;
-            --clr-border:      rgba(7,150,106,.12);
+            --clr-bg-soft:     #f7f8ff;
+            --clr-border:      rgba(118,87,255,.12);
 
-            --bs-primary:            #07966a;
-            --bs-primary-rgb:        7, 150, 106;
+            --bs-primary:            #7657ff;
+            --bs-primary-rgb:        118, 87, 255;
             --bs-body-font-family:   'Inter', sans-serif;
-            --bs-body-color:         #1e2d27;
+            --bs-body-color:         #161a30;
             --bs-body-bg:            #ffffff;
 
-            --shadow-sm:  0 2px 12px rgba(7,150,106,.08);
-            --shadow-md:  0 6px 30px rgba(7,150,106,.13);
-            --shadow-lg:  0 16px 60px rgba(7,150,106,.18);
+            --shadow-sm:  0 2px 12px rgba(118,87,255,.08);
+            --shadow-md:  0 6px 30px rgba(118,87,255,.13);
+            --shadow-lg:  0 16px 60px rgba(118,87,255,.18);
 
             --radius-sm:  8px;
             --radius-md:  16px;
@@ -115,7 +115,7 @@
             gap: 6px;
             padding: 6px 16px;
             border-radius: 99px;
-            background: rgba(7,150,106,.1);
+            background: rgba(118,87,255,.1);
             color: var(--clr-primary);
             font-size: .8rem;
             font-weight: 600;
@@ -155,14 +155,14 @@
             font-size: .95rem;
             text-decoration: none;
             transition: all var(--transition);
-            box-shadow: 0 4px 16px rgba(7,150,106,.25);
+            box-shadow: 0 4px 16px rgba(118,87,255,.25);
         }
         .btn-seli-primary:hover {
             background: var(--clr-primary-dk);
             border-color: var(--clr-primary-dk);
             color: #fff;
             transform: translateY(-2px);
-            box-shadow: 0 8px 24px rgba(7,150,106,.35);
+            box-shadow: 0 8px 24px rgba(118,87,255,.35);
         }
 
         .btn-seli-outline {
@@ -220,7 +220,7 @@
         .card-seli:hover {
             transform: translateY(-6px);
             box-shadow: var(--shadow-md);
-            border-color: rgba(7,150,106,.25);
+            border-color: rgba(118,87,255,.25);
         }
 
         /* =============================================
@@ -295,7 +295,7 @@
             padding: 0 22px 0 16px;
             height: 54px;
             font-size: 24px;
-            box-shadow: 0 6px 24px rgba(7,150,106,.4);
+            box-shadow: 0 6px 24px rgba(118,87,255,.4);
             z-index: 9999;
             transition: all var(--transition);
             text-decoration: none;
@@ -306,13 +306,13 @@
             position: absolute;
             inset: -4px;
             border-radius: 99px;
-            border: 2px solid rgba(7,150,106,.3);
+            border: 2px solid rgba(118,87,255,.3);
             animation: pulse-ring 2s ease-out infinite;
         }
         .whatsapp-float:hover {
             transform: scale(1.05) translateY(-2px);
             color: #fff;
-            box-shadow: 0 10px 32px rgba(7,150,106,.55);
+            box-shadow: 0 10px 32px rgba(118,87,255,.55);
         }
         .wa-float-label {
             font-size: 14px;
@@ -467,14 +467,14 @@
     background: rgba(255,255,255,.95);
     backdrop-filter: blur(16px);
     -webkit-backdrop-filter: blur(16px);
-    border-bottom: 1px solid rgba(7,150,106,.1);
-    box-shadow: 0 2px 20px rgba(7,150,106,.08);
+    border-bottom: 1px solid rgba(118,87,255,.1);
+    box-shadow: 0 2px 20px rgba(118,87,255,.08);
     transition: all .35s ease;
 }
 
 #mainHeader.scrolled #mainNav {
     padding: .4rem 0;
-    box-shadow: 0 4px 30px rgba(7,150,106,.14);
+    box-shadow: 0 4px 30px rgba(118,87,255,.14);
 }
 
 body {
@@ -511,7 +511,7 @@ body {
 .navbar-nav .nav-link:hover,
 .navbar-nav .nav-link.active {
     color: var(--clr-primary) !important;
-    background: rgba(7,150,106,.07);
+    background: rgba(118,87,255,.07);
 }
 .navbar-nav .nav-link:hover::after,
 .navbar-nav .nav-link.active::after {
@@ -532,12 +532,12 @@ body {
     font-size: .88rem;
     text-decoration: none;
     transition: all .3s ease;
-    box-shadow: 0 4px 16px rgba(7,150,106,.3);
+    box-shadow: 0 4px 16px rgba(118,87,255,.3);
 }
 .btn-nav-cta:hover {
     background: var(--clr-primary-dk);
     transform: translateY(-2px);
-    box-shadow: 0 8px 24px rgba(7,150,106,.4);
+    box-shadow: 0 8px 24px rgba(118,87,255,.4);
     color: #fff !important;
 }
 .btn-nav-cta .fab.fa-whatsapp { font-size: 1.1rem; }
@@ -562,7 +562,7 @@ body {
     background: #fff;
     border-radius: 16px;
     border: 1px solid var(--clr-border);
-    box-shadow: 0 12px 40px rgba(17,66,43,.15);
+    box-shadow: 0 12px 40px rgba(23,29,60,.15);
     list-style: none;
     animation: dropIn .2s ease;
 }
@@ -592,7 +592,7 @@ body {
     background: #fff;
     border-radius: 16px;
     border: 1px solid var(--clr-border);
-    box-shadow: 0 12px 40px rgba(17,66,43,.15);
+    box-shadow: 0 12px 40px rgba(23,29,60,.15);
     list-style: none;
     margin-top: -10px;
     margin-left: -5px;
@@ -622,12 +622,12 @@ body {
     border: 0;
 }
 .dropdown-item-seli:hover {
-    background: rgba(7,150,106,.08);
+    background: rgba(118,87,255,.08);
     color: var(--clr-primary);
     padding-left: 1.5rem;
 }
 .dropdown-item-seli.active-item {
-    background: rgba(7,150,106,.12);
+    background: rgba(118,87,255,.12);
     color: var(--clr-primary);
     font-weight: 600;
 }
@@ -683,7 +683,7 @@ body {
         position: static;
         box-shadow: none;
         border: none;
-        background: rgba(7,150,106,.05);
+        background: rgba(118,87,255,.05);
         border-radius: 12px;
         margin-top: .4rem;
         display: none;
@@ -719,20 +719,20 @@ document.addEventListener('DOMContentLoaded', function() {
 <section class="svc-hero">
     <div class="container text-center">
         <div class="section-badge mb-3"><i class="fas fa-concierge-bell"></i> Layanan Kami</div>
-        <h1 class="section-title text-white mb-3">Solusi Digital <span style="color:#badfd3;">Terpercaya</span></h1>
+        <h1 class="section-title text-white mb-3">Solusi Digital <span style="color:#c6b5ff;">Terpercaya</span></h1>
         <p class="lead text-white-50 mb-0">Dua pilar keahlian kami sebagai software house: jasa pembuatan website SEO friendly dan jasa pembuatan aplikasi custom untuk bisnis Anda.</p>
     </div>
-    <div class="svc-hero-wave"><svg viewBox="0 0 1440 60" preserveAspectRatio="none"><path d="M0,60 C360,0 1080,0 1440,60 L1440,60 L0,60 Z" fill="#f4f9f7"/></svg></div>
+    <div class="svc-hero-wave"><svg viewBox="0 0 1440 60" preserveAspectRatio="none"><path d="M0,60 C360,0 1080,0 1440,60 L1440,60 L0,60 Z" fill="#f7f8ff"/></svg></div>
 </section>
 
 
-<section class="py-5" style="background:#f4f9f7;">
+<section class="py-5" style="background:#f7f8ff;">
 <div class="container">
     <div class="row g-4 mb-5">
         
         <div class="col-lg-6 reveal">
             <div class="pillar-card h-100" id="pillar-softdev">
-                <div class="pillar-icon" style="background:linear-gradient(135deg,#0ea872,#065c3e);"><i class="fas fa-laptop-code"></i></div>
+                <div class="pillar-icon" style="background:linear-gradient(135deg,#27d8f5,#326bff);"><i class="fas fa-laptop-code"></i></div>
                 <h3 class="pillar-title">Software Development</h3>
                 <p class="pillar-desc">Pembuatan aplikasi custom untuk memecahkan masalah bisnis â€” dari sistem HR, payroll, POS, hingga marketplace & edutech.</p>
                 <ul class="pillar-features">
@@ -747,7 +747,7 @@ document.addEventListener('DOMContentLoaded', function() {
         
         <div class="col-lg-6 reveal" data-delay="100">
             <div class="pillar-card h-100" id="pillar-webprog">
-                <div class="pillar-icon" style="background:linear-gradient(135deg,#07966a,#11422b);"><i class="fas fa-globe"></i></div>
+                <div class="pillar-icon" style="background:linear-gradient(135deg,#7657ff,#171d3c);"><i class="fas fa-globe"></i></div>
                 <h3 class="pillar-title">Web Programming</h3>
                 <p class="pillar-desc">Pembuatan website company profile, landing page, e-commerce, hingga custom web system dengan berbagai pilihan paket harga.</p>
                 <ul class="pillar-features">
@@ -764,7 +764,7 @@ document.addEventListener('DOMContentLoaded', function() {
 </section>
 
 
-<section class="py-5">
+<section class="py-5 services-listing">
 <div class="container">
     <div class="text-center mb-5">
         <div class="section-badge"><i class="fas fa-briefcase"></i> Detail Layanan</div>
@@ -780,7 +780,7 @@ document.addEventListener('DOMContentLoaded', function() {
                     </div>
                 </div>
                 <div class="p-4">
-                    <h5 class="fw-bold mb-2"><a href="/services/software-development" style="color:#11422b;text-decoration:none;">Software Development</a></h5>
+                    <h5 class="fw-bold mb-2"><a href="/services/software-development" style="color:#171d3c;text-decoration:none;">Software Development</a></h5>
                     <p class="text-muted mb-3" style="font-size:.9rem;">Sistem aplikasi kustom untuk mendukung dan meningkatkan efisiensi proses bisnis Anda secara menyelur...</p>                    <a href="/services/software-development" class="btn-read-more">Selengkapnya <i class="fas fa-arrow-right ms-2"></i></a>
                 </div>
             </div>
@@ -794,7 +794,7 @@ document.addEventListener('DOMContentLoaded', function() {
                     </div>
                 </div>
                 <div class="p-4">
-                    <h5 class="fw-bold mb-2"><a href="/services/web-programming" style="color:#11422b;text-decoration:none;">Web Programming</a></h5>
+                    <h5 class="fw-bold mb-2"><a href="/services/web-programming" style="color:#171d3c;text-decoration:none;">Web Programming</a></h5>
                     <p class="text-muted mb-3" style="font-size:.9rem;">Pembuatan website responsif dan modern untuk memperkuat eksistensi online perusahaan Anda.</p>                    <a href="/services/web-programming" class="btn-read-more">Selengkapnya <i class="fas fa-arrow-right ms-2"></i></a>
                 </div>
             </div>
@@ -816,67 +816,69 @@ document.addEventListener('DOMContentLoaded', function() {
 
 <style>
 /* Hero */
-.svc-hero{background:linear-gradient(135deg,#07966a,#11422b);padding:110px 0 80px;position:relative;overflow:hidden;}
+.svc-hero{background:linear-gradient(135deg,#7657ff,#171d3c);padding:110px 0 80px;position:relative;overflow:hidden;}
 .svc-hero-wave{position:absolute;bottom:0;left:0;right:0;}
 .svc-hero-wave svg{display:block;width:100%;height:60px;}
 
 /* Pillar Cards */
-.pillar-card{background:#fff;border-radius:20px;padding:40px 32px;border:1px solid rgba(7,150,106,.12);display:flex;flex-direction:column;align-items:flex-start;transition:all .3s ease;}
-.pillar-card:hover{transform:translateY(-8px);box-shadow:0 20px 50px rgba(7,150,106,.16);border-color:rgba(7,150,106,.3);}
+.pillar-card{background:#fff;border-radius:20px;padding:40px 32px;border:1px solid rgba(118,87,255,.12);display:flex;flex-direction:column;align-items:flex-start;transition:all .3s ease;}
+.pillar-card:hover{transform:translateY(-8px);box-shadow:0 20px 50px rgba(118,87,255,.16);border-color:rgba(118,87,255,.3);}
 .pillar-icon{width:70px;height:70px;border-radius:18px;display:flex;align-items:center;justify-content:center;font-size:1.8rem;color:#fff;margin-bottom:24px;box-shadow:0 8px 24px rgba(0,0,0,.15);}
-.pillar-title{font-size:1.4rem;font-weight:800;color:#11422b;margin-bottom:12px;}
-.pillar-desc{color:#6b7c74;font-size:.95rem;line-height:1.7;margin-bottom:20px;}
+.pillar-title{font-size:1.4rem;font-weight:800;color:#171d3c;margin-bottom:12px;}
+.pillar-desc{color:#62677d;font-size:.95rem;line-height:1.7;margin-bottom:20px;}
 .pillar-features{list-style:none;padding:0;margin:0 0 24px;width:100%;}
-.pillar-features li{padding:8px 0;color:#11422b;font-size:.9rem;font-weight:500;display:flex;align-items:center;gap:10px;}
-.pillar-features li i{color:#07966a;font-size:.85rem;}
+.pillar-features li{padding:8px 0;color:#171d3c;font-size:.9rem;font-weight:500;display:flex;align-items:center;gap:10px;}
+.pillar-features li i{color:#7657ff;font-size:.85rem;}
 
 /* Service Cards */
-.service-card-list{background:#fff;border-radius:16px;overflow:hidden;border:1px solid rgba(7,150,106,.12);transition:all .3s ease;}
-.service-card-list:hover{transform:translateY(-6px);box-shadow:0 12px 35px rgba(17,66,43,.14);}
-.service-image-list{position:relative;padding-top:56%;overflow:hidden;background:#f4f9f7;}
+.service-card-list{background:#fff;border-radius:16px;overflow:hidden;border:1px solid rgba(118,87,255,.12);transition:all .3s ease;}
+.service-card-list:hover{transform:translateY(-6px);box-shadow:0 12px 35px rgba(23,29,60,.14);}
+.service-image-list{position:relative;padding-top:56%;overflow:hidden;background:#f7f8ff;}
 .service-image-list img{position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;transition:transform .5s ease;}
 .service-image-art{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;overflow:hidden;color:#f7f8ff;background:radial-gradient(circle at 75% 30%,rgba(39,216,245,.26),transparent 34%),radial-gradient(circle at 20% 90%,rgba(118,87,255,.35),transparent 45%),#111832;}
 .service-image-art::before,.service-image-art::after{position:absolute;width:62%;aspect-ratio:1;border:1px solid rgba(39,216,245,.28);border-radius:50%;content:"";transform:scaleY(.42) rotate(-25deg);}
-.service-image-art::after{width:44%;border-color:rgba(200,255,88,.34);transform:scaleY(.5) rotate(35deg);}
+.service-image-art::after{width:44%;border-color:rgba(158, 88, 255,.34);transform:scaleY(.5) rotate(35deg);}
 .service-image-art i{z-index:1;display:grid;width:72px;aspect-ratio:1;place-items:center;border:1px solid rgba(39,216,245,.35);border-radius:22px;color:#c8ff58;background:rgba(23,29,60,.9);font-size:1.8rem;box-shadow:0 12px 40px rgba(5,8,22,.3);}
 .service-image-art span{z-index:1;color:rgba(247,248,255,.82);font-size:.68rem;font-weight:800;letter-spacing:.18em;}
 .service-image-art-web{background:radial-gradient(circle at 75% 30%,rgba(118,87,255,.35),transparent 36%),radial-gradient(circle at 20% 90%,rgba(39,216,245,.2),transparent 45%),#111832;}
 .service-card-list:hover .service-image-list img{transform:scale(1.1);}
-.service-overlay{position:absolute;inset:0;background:rgba(17,66,43,.7);display:flex;align-items:center;justify-content:center;opacity:0;transition:opacity .3s;}
-.service-card-list:hover .service-overlay{opacity:1;}
-.btn-read-more{color:#07966a;font-weight:600;text-decoration:none;display:inline-flex;align-items:center;transition:all .3s;}
-.btn-read-more:hover{color:#07966a;transform:translateX(4px);}
+.service-overlay{position:absolute;z-index:4;inset:0;background:rgba(11,16,38,.96);display:flex;align-items:center;justify-content:center;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .3s,visibility .3s;}
+.service-overlay .btn{position:relative;z-index:5;pointer-events:auto;}
+.service-card-list:hover .service-overlay,.service-card-list:focus-within .service-overlay{opacity:1;visibility:visible;pointer-events:auto;}
+.service-image-art{z-index:0;pointer-events:none;}
+.btn-read-more{color:#7657ff;font-weight:600;text-decoration:none;display:inline-flex;align-items:center;transition:all .3s;}
+.btn-read-more:hover{color:#7657ff;transform:translateX(4px);}
 
 /* Ref Cards (reused from portfolio) */
-.ref-card{background:#fff;border-radius:16px;border:1px solid rgba(7,150,106,.12);overflow:hidden;transition:all .3s ease;}
-.ref-card:hover{transform:translateY(-6px);box-shadow:0 14px 36px rgba(7,150,106,.14);border-color:rgba(7,150,106,.25);}
+.ref-card{background:#fff;border-radius:16px;border:1px solid rgba(118,87,255,.12);overflow:hidden;transition:all .3s ease;}
+.ref-card:hover{transform:translateY(-6px);box-shadow:0 14px 36px rgba(118,87,255,.14);border-color:rgba(118,87,255,.25);}
 .ref-card-thumb{padding:32px 24px;display:flex;align-items:center;justify-content:center;min-height:120px;}
 .ref-card-icon{width:64px;height:64px;border-radius:16px;display:flex;align-items:center;justify-content:center;font-size:1.6rem;box-shadow:0 6px 18px rgba(0,0,0,.12);}
 .ref-card-body{padding:18px 22px 24px;}
-.ref-card-title{font-size:1rem;font-weight:700;color:#11422b;margin-bottom:8px;}
-.ref-card-desc{font-size:.85rem;color:#6b7c74;line-height:1.6;margin:0;}
+.ref-card-title{font-size:1rem;font-weight:700;color:#171d3c;margin-bottom:8px;}
+.ref-card-desc{font-size:.85rem;color:#62677d;line-height:1.6;margin:0;}
 
 /* Accordion */
-.svc-acc-item{border:1px solid rgba(7,150,106,.12) !important;border-radius:16px !important;margin-bottom:16px;overflow:hidden;}
-.svc-acc-btn{background:#fff !important;color:#11422b !important;font-size:1rem;padding:20px 24px;box-shadow:none !important;display:flex;align-items:center;}
-.svc-acc-btn:not(.collapsed){background:rgba(7,150,106,.04) !important;}
+.svc-acc-item{border:1px solid rgba(118,87,255,.12) !important;border-radius:16px !important;margin-bottom:16px;overflow:hidden;}
+.svc-acc-btn{background:#fff !important;color:#171d3c !important;font-size:1rem;padding:20px 24px;box-shadow:none !important;display:flex;align-items:center;}
+.svc-acc-btn:not(.collapsed){background:rgba(118,87,255,.04) !important;}
 .svc-acc-btn::after{filter:hue-rotate(140deg);}
 .accordion-body{padding:24px;}
 
 /* Price Cards */
-.price-card{background:#fff;border:1px solid rgba(7,150,106,.12);border-radius:14px;padding:24px 20px;text-align:center;transition:all .3s;height:100%;}
-.price-card:hover{border-color:rgba(7,150,106,.3);box-shadow:0 8px 24px rgba(7,150,106,.1);transform:translateY(-4px);}
-.price-card-featured{border-color:#07966a;background:linear-gradient(135deg,rgba(7,150,106,.04),rgba(7,150,106,.08));position:relative;}
-.price-badge{position:absolute;top:-1px;right:20px;background:#07966a;color:#fff;font-size:.7rem;font-weight:700;padding:4px 14px;border-radius:0 0 10px 10px;text-transform:uppercase;letter-spacing:.5px;}
-.price-name{font-size:.85rem;font-weight:700;color:#07966a;text-transform:uppercase;letter-spacing:.5px;margin-bottom:8px;}
-.price-amount{font-size:1.25rem;font-weight:800;color:#11422b;margin-bottom:10px;}
-.price-desc{font-size:.82rem;color:#6b7c74;margin:0;line-height:1.5;}
+.price-card{background:#fff;border:1px solid rgba(118,87,255,.12);border-radius:14px;padding:24px 20px;text-align:center;transition:all .3s;height:100%;}
+.price-card:hover{border-color:rgba(118,87,255,.3);box-shadow:0 8px 24px rgba(118,87,255,.1);transform:translateY(-4px);}
+.price-card-featured{border-color:#7657ff;background:linear-gradient(135deg,rgba(118,87,255,.04),rgba(118,87,255,.08));position:relative;}
+.price-badge{position:absolute;top:-1px;right:20px;background:#7657ff;color:#fff;font-size:.7rem;font-weight:700;padding:4px 14px;border-radius:0 0 10px 10px;text-transform:uppercase;letter-spacing:.5px;}
+.price-name{font-size:.85rem;font-weight:700;color:#7657ff;text-transform:uppercase;letter-spacing:.5px;margin-bottom:8px;}
+.price-amount{font-size:1.25rem;font-weight:800;color:#171d3c;margin-bottom:10px;}
+.price-desc{font-size:.82rem;color:#62677d;margin:0;line-height:1.5;}
 
 /* Price Mini */
-.price-mini{background:rgba(7,150,106,.04);border-radius:12px;padding:16px;text-align:center;transition:all .3s;height:100%;}
-.price-mini:hover{background:rgba(7,150,106,.08);transform:translateY(-2px);}
-.price-mini-name{font-size:.8rem;font-weight:700;color:#11422b;margin-bottom:4px;}
-.price-mini-amount{font-size:.95rem;font-weight:800;color:#07966a;}
+.price-mini{background:rgba(118,87,255,.04);border-radius:12px;padding:16px;text-align:center;transition:all .3s;height:100%;}
+.price-mini:hover{background:rgba(118,87,255,.08);transform:translateY(-2px);}
+.price-mini-name{font-size:.8rem;font-weight:700;color:#171d3c;margin-bottom:4px;}
+.price-mini-amount{font-size:.95rem;font-weight:800;color:#7657ff;}
 
 /* Custom Landing Page Pricing Cards */
 .pricing-card-custom {
@@ -924,7 +926,7 @@ document.addEventListener('DOMContentLoaded', function() {
     <!-- Top Wave -->
     <div class="footer-wave">
         <svg viewBox="0 0 1440 80" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
-            <path d="M0,40 C360,80 1080,0 1440,40 L1440,80 L0,80 Z" fill="#11422b"/>
+            <path d="M0,40 C360,80 1080,0 1440,40 L1440,80 L0,80 Z" fill="#171d3c"/>
         </svg>
     </div>
 
@@ -1034,7 +1036,7 @@ document.addEventListener('DOMContentLoaded', function() {
 }
 
 .footer-body {
-    background-color: #11422b;
+    background-color: #171d3c;
     padding: 60px 0 0;
 }
 
@@ -1070,7 +1072,7 @@ document.addEventListener('DOMContentLoaded', function() {
     bottom: 0; left: 0;
     width: 28px;
     height: 2px;
-    background: var(--clr-primary-lt, #badfd3);
+    background: var(--clr-primary-lt, #c6b5ff);
     border-radius: 99px;
 }
 
@@ -1095,7 +1097,7 @@ document.addEventListener('DOMContentLoaded', function() {
     opacity: 0;
     transform: translateX(-5px);
     transition: all .25s ease;
-    color: #badfd3;
+    color: #c6b5ff;
 }
 .footer-links a:hover {
     color: #fff;
@@ -1123,11 +1125,11 @@ document.addEventListener('DOMContentLoaded', function() {
     background: rgba(255,255,255,.06);
 }
 .social-btn:hover {
-    background: var(--clr-primary, #07966a);
-    border-color: var(--clr-primary, #07966a);
+    background: var(--clr-primary, #7657ff);
+    border-color: var(--clr-primary, #7657ff);
     color: #fff;
     transform: translateY(-3px);
-    box-shadow: 0 6px 20px rgba(7,150,106,.4);
+    box-shadow: 0 6px 20px rgba(118,87,255,.4);
 }
 
 /* Contact List */
@@ -1148,12 +1150,12 @@ document.addEventListener('DOMContentLoaded', function() {
     width: 32px;
     height: 32px;
     border-radius: 8px;
-    background: rgba(7,150,106,.3);
+    background: rgba(118,87,255,.3);
     display: flex;
     align-items: center;
     justify-content: center;
     flex-shrink: 0;
-    color: #badfd3;
+    color: #c6b5ff;
     font-size: .85rem;
     margin-top: 1px;
 }
@@ -1230,7 +1232,5 @@ document.querySelectorAll('a[href^="#section-"]').forEach(a => {
 
 <!-- Mirrored from http://selicorp.com/services by HTTrack Website Copier/3.x [XR&CO], Mon, 16 Nov 2026 08:06:54 GMT -->
 </html>
-
-
 
 

@@ -35,25 +35,25 @@
            DESIGN SYSTEM â€” SELI Global Variables
         ============================================= */
         :root {
-            --clr-primary:     #07966a;
-            --clr-primary-dk:  #11422b;
-            --clr-primary-lt:  #badfd3;
-            --clr-accent:      #00e5a0;
-            --clr-text:        #1e2d27;
-            --clr-text-muted:  #6b7c74;
+            --clr-primary:     #7657ff;
+            --clr-primary-dk:  #171d3c;
+            --clr-primary-lt:  #c6b5ff;
+            --clr-accent:      #00bfe5;
+            --clr-text:        #161a30;
+            --clr-text-muted:  #62677d;
             --clr-bg:          #ffffff;
-            --clr-bg-soft:     #f4f9f7;
-            --clr-border:      rgba(7,150,106,.12);
+            --clr-bg-soft:     #f7f8ff;
+            --clr-border:      rgba(118,87,255,.12);
 
-            --bs-primary:            #07966a;
-            --bs-primary-rgb:        7, 150, 106;
+            --bs-primary:            #7657ff;
+            --bs-primary-rgb:        118, 87, 255;
             --bs-body-font-family:   'Inter', sans-serif;
-            --bs-body-color:         #1e2d27;
+            --bs-body-color:         #161a30;
             --bs-body-bg:            #ffffff;
 
-            --shadow-sm:  0 2px 12px rgba(7,150,106,.08);
-            --shadow-md:  0 6px 30px rgba(7,150,106,.13);
-            --shadow-lg:  0 16px 60px rgba(7,150,106,.18);
+            --shadow-sm:  0 2px 12px rgba(118,87,255,.08);
+            --shadow-md:  0 6px 30px rgba(118,87,255,.13);
+            --shadow-lg:  0 16px 60px rgba(118,87,255,.18);
 
             --radius-sm:  8px;
             --radius-md:  16px;
@@ -115,7 +115,7 @@
             gap: 6px;
             padding: 6px 16px;
             border-radius: 99px;
-            background: rgba(7,150,106,.1);
+            background: rgba(118,87,255,.1);
             color: var(--clr-primary);
             font-size: .8rem;
             font-weight: 600;
@@ -155,14 +155,14 @@
             font-size: .95rem;
             text-decoration: none;
             transition: all var(--transition);
-            box-shadow: 0 4px 16px rgba(7,150,106,.25);
+            box-shadow: 0 4px 16px rgba(118,87,255,.25);
         }
         .btn-seli-primary:hover {
             background: var(--clr-primary-dk);
             border-color: var(--clr-primary-dk);
             color: #fff;
             transform: translateY(-2px);
-            box-shadow: 0 8px 24px rgba(7,150,106,.35);
+            box-shadow: 0 8px 24px rgba(118,87,255,.35);
         }
 
         .btn-seli-outline {
@@ -220,7 +220,7 @@
         .card-seli:hover {
             transform: translateY(-6px);
             box-shadow: var(--shadow-md);
-            border-color: rgba(7,150,106,.25);
+            border-color: rgba(118,87,255,.25);
         }
 
         /* =============================================
@@ -295,7 +295,7 @@
             padding: 0 22px 0 16px;
             height: 54px;
             font-size: 24px;
-            box-shadow: 0 6px 24px rgba(7,150,106,.4);
+            box-shadow: 0 6px 24px rgba(118,87,255,.4);
             z-index: 9999;
             transition: all var(--transition);
             text-decoration: none;
@@ -306,13 +306,13 @@
             position: absolute;
             inset: -4px;
             border-radius: 99px;
-            border: 2px solid rgba(7,150,106,.3);
+            border: 2px solid rgba(118,87,255,.3);
             animation: pulse-ring 2s ease-out infinite;
         }
         .whatsapp-float:hover {
             transform: scale(1.05) translateY(-2px);
             color: #fff;
-            box-shadow: 0 10px 32px rgba(7,150,106,.55);
+            box-shadow: 0 10px 32px rgba(118,87,255,.55);
         }
         .wa-float-label {
             font-size: 14px;
@@ -467,14 +467,14 @@
     background: rgba(255,255,255,.95);
     backdrop-filter: blur(16px);
     -webkit-backdrop-filter: blur(16px);
-    border-bottom: 1px solid rgba(7,150,106,.1);
-    box-shadow: 0 2px 20px rgba(7,150,106,.08);
+    border-bottom: 1px solid rgba(118,87,255,.1);
+    box-shadow: 0 2px 20px rgba(118,87,255,.08);
     transition: all .35s ease;
 }
 
 #mainHeader.scrolled #mainNav {
     padding: .4rem 0;
-    box-shadow: 0 4px 30px rgba(7,150,106,.14);
+    box-shadow: 0 4px 30px rgba(118,87,255,.14);
 }
 
 body {
@@ -511,7 +511,7 @@ body {
 .navbar-nav .nav-link:hover,
 .navbar-nav .nav-link.active {
     color: var(--clr-primary) !important;
-    background: rgba(7,150,106,.07);
+    background: rgba(118,87,255,.07);
 }
 .navbar-nav .nav-link:hover::after,
 .navbar-nav .nav-link.active::after {
@@ -532,12 +532,12 @@ body {
     font-size: .88rem;
     text-decoration: none;
     transition: all .3s ease;
-    box-shadow: 0 4px 16px rgba(7,150,106,.3);
+    box-shadow: 0 4px 16px rgba(118,87,255,.3);
 }
 .btn-nav-cta:hover {
     background: var(--clr-primary-dk);
     transform: translateY(-2px);
-    box-shadow: 0 8px 24px rgba(7,150,106,.4);
+    box-shadow: 0 8px 24px rgba(118,87,255,.4);
     color: #fff !important;
 }
 .btn-nav-cta .fab.fa-whatsapp { font-size: 1.1rem; }
@@ -562,7 +562,7 @@ body {
     background: #fff;
     border-radius: 16px;
     border: 1px solid var(--clr-border);
-    box-shadow: 0 12px 40px rgba(17,66,43,.15);
+    box-shadow: 0 12px 40px rgba(23,29,60,.15);
     list-style: none;
     animation: dropIn .2s ease;
 }
@@ -592,7 +592,7 @@ body {
     background: #fff;
     border-radius: 16px;
     border: 1px solid var(--clr-border);
-    box-shadow: 0 12px 40px rgba(17,66,43,.15);
+    box-shadow: 0 12px 40px rgba(23,29,60,.15);
     list-style: none;
     margin-top: -10px;
     margin-left: -5px;
@@ -622,12 +622,12 @@ body {
     border: 0;
 }
 .dropdown-item-seli:hover {
-    background: rgba(7,150,106,.08);
+    background: rgba(118,87,255,.08);
     color: var(--clr-primary);
     padding-left: 1.5rem;
 }
 .dropdown-item-seli.active-item {
-    background: rgba(7,150,106,.12);
+    background: rgba(118,87,255,.12);
     color: var(--clr-primary);
     font-weight: 600;
 }
@@ -683,7 +683,7 @@ body {
         position: static;
         box-shadow: none;
         border: none;
-        background: rgba(7,150,106,.05);
+        background: rgba(118,87,255,.05);
         border-radius: 12px;
         margin-top: .4rem;
         display: none;
@@ -750,18 +750,18 @@ document.addEventListener('DOMContentLoaded', function() {
                     <div class="post-meta d-flex flex-wrap align-items-center gap-3 pb-3 mb-4 border-bottom">
                                                 <div class="author-info d-flex align-items-center">
                             <div class="author-avatar me-2">
-                                <i class="fas fa-user-circle" style="color: #07966a;"></i>
+                                <i class="fas fa-user-circle" style="color: #7657ff;"></i>
                             </div>
                             <strong>Super Admin</strong>
                         </div>
                                                 
                                                 <div class="post-date">
-                            <i class="fas fa-calendar-alt me-1" style="color: #07966a;"></i>
+                            <i class="fas fa-calendar-alt me-1" style="color: #7657ff;"></i>
                             <span>30 Apr 2026</span>
                         </div>
                                                 
                         <div class="read-time">
-                            <i class="fas fa-clock me-1" style="color: #07966a;"></i>
+                            <i class="fas fa-clock me-1" style="color: #7657ff;"></i>
                             <span>1 min read</span>
                         </div>
                     </div>
@@ -793,7 +793,7 @@ document.addEventListener('DOMContentLoaded', function() {
                     <!-- Share Section -->
                     <div class="post-share mb-5 p-4 bg-light rounded">
                         <h6 class="fw-bold mb-3">
-                            <i class="fas fa-share-alt me-2" style="color: #07966a;"></i>Bagikan Artikel:
+                            <i class="fas fa-share-alt me-2" style="color: #7657ff;"></i>Bagikan Artikel:
                         </h6>
                         <div class="d-flex gap-2 flex-wrap">
                             <a href="https://www.facebook.com/sharer/sharer.php?u=http%3A%2F%2Fselicorp.com%2Fblogs%2Fpentingnya-website-responsif-di-tahun-ini" 
@@ -818,7 +818,7 @@ document.addEventListener('DOMContentLoaded', function() {
                                         <div class="author-box p-4 bg-light rounded mb-5">
                         <div class="d-flex align-items-start">
                             <div class="author-avatar me-3">
-                                <i class="fas fa-user-circle fa-4x" style="color: #07966a;"></i>
+                                <i class="fas fa-user-circle fa-4x" style="color: #7657ff;"></i>
                             </div>
                             <div class="flex-grow-1">
                                 <h5 class="fw-bold mb-2">Super Admin</h5>
@@ -839,7 +839,7 @@ document.addEventListener('DOMContentLoaded', function() {
                     <!-- Comments Section -->
                     <div class="comments-section">
                         <h4 class="fw-bold mb-4">
-                            <i class="fas fa-comments me-2" style="color: #07966a;"></i>
+                            <i class="fas fa-comments me-2" style="color: #7657ff;"></i>
                             Komentar (0)
                         </h4>
 
@@ -915,7 +915,7 @@ document.addEventListener('DOMContentLoaded', function() {
                     <!-- Categories Widget -->
                                         <div class="sidebar-widget mb-4">
                         <h5 class="widget-title fw-bold mb-4">
-                            <i class="fas fa-folder me-2" style="color: #07966a;"></i>Kategori
+                            <i class="fas fa-folder me-2" style="color: #7657ff;"></i>Kategori
                         </h5>
                         <div class="categories-list">
                                                         <a href="category/teknologi" class="category-item d-flex justify-content-between align-items-center mb-2">
@@ -927,7 +927,7 @@ document.addEventListener('DOMContentLoaded', function() {
                     
                     <!-- CTA Widget -->
                     <div class="sidebar-widget cta-widget p-4 text-center">
-                        <i class="fas fa-phone-alt fa-3x mb-3" style="color: #07966a;"></i>
+                        <i class="fas fa-phone-alt fa-3x mb-3" style="color: #7657ff;"></i>
                         <h5 class="fw-bold mb-3">Butuh Bantuan?</h5>
                         <p class="mb-4">Hubungi kami untuk konsultasi IT dan sistem informasi</p>
                         <a href="/contact" target="_blank" class="btn btn-custom w-100">
@@ -945,55 +945,55 @@ document.addEventListener('DOMContentLoaded', function() {
 <style>
 /* Breadcrumb */
 .breadcrumb-section {
-    box-shadow: 0 2px 5px rgba(17, 66, 43, 0.05);
+    box-shadow: 0 2px 5px rgba(23,29,60,0.05);
 }
 
 .breadcrumb-item a {
-    color: #07966a;
+    color: #7657ff;
     text-decoration: none;
 }
 
 .breadcrumb-item a:hover {
-    color: #11422b;
+    color: #171d3c;
     text-decoration: underline;
 }
 
 /* Custom Button Styles */
 .btn-custom {
-    background-color: #07966a;
-    border-color: #07966a;
+    background-color: #7657ff;
+    border-color: #7657ff;
     color: #FFFFFF;
     transition: all 0.3s ease;
 }
 
 .btn-custom:hover {
-    background-color: #11422b;
-    border-color: #11422b;
+    background-color: #171d3c;
+    border-color: #171d3c;
     color: #FFFFFF;
 }
 
 .btn-custom:focus {
-    background-color: #07966a;
-    border-color: #07966a;
+    background-color: #7657ff;
+    border-color: #7657ff;
     color: #FFFFFF;
-    box-shadow: 0 0 0 0.2rem rgba(7, 150, 106, 0.25);
+    box-shadow: 0 0 0 0.2rem rgba(118,87,255,0.25);
 }
 
 .btn-outline-custom {
-    border: 2px solid #07966a;
-    color: #07966a;
+    border: 2px solid #7657ff;
+    color: #7657ff;
     background-color: transparent;
     transition: all 0.3s ease;
 }
 
 .btn-outline-custom:hover {
-    background-color: #07966a;
-    border-color: #07966a;
+    background-color: #7657ff;
+    border-color: #7657ff;
     color: #FFFFFF;
 }
 
 .badge-custom {
-    background-color: #07966a;
+    background-color: #7657ff;
     color: #FFFFFF;
 }
 
@@ -1002,7 +1002,7 @@ document.addEventListener('DOMContentLoaded', function() {
     background: white;
     padding: 35px;
     border-radius: 15px;
-    box-shadow: 0 5px 15px rgba(17, 66, 43, 0.08);
+    box-shadow: 0 5px 15px rgba(23,29,60,0.08);
 }
 
 .post-header {
@@ -1017,40 +1017,40 @@ document.addEventListener('DOMContentLoaded', function() {
 
 .category-badge {
     background: #FFFFFF;
-    color: #07966a;
+    color: #7657ff;
     padding: 5px 14px;
     border-radius: 20px;
     font-size: 0.8rem;
     font-weight: 600;
-    border: 2px solid #07966a;
+    border: 2px solid #7657ff;
     display: inline-block;
 }
 
 .category-badge-small {
     background: #FFFFFF;
-    color: #07966a;
+    color: #7657ff;
     padding: 5px 14px;
     border-radius: 20px;
     font-size: 0.8rem;
     font-weight: 600;
-    border: 2px solid #07966a;
+    border: 2px solid #7657ff;
     display: inline-block;
 }
 
 .post-title {
     font-size: 1.95rem;
     font-weight: 700;
-    color: #11422b;
+    color: #171d3c;
     line-height: 1.3;
 }
 
 .post-meta {
-    color: #11422b;
+    color: #171d3c;
     font-size: 0.85rem;
 }
 
 .author-info {
-    color: #11422b;
+    color: #171d3c;
 }
 
 .author-avatar i {
@@ -1058,7 +1058,7 @@ document.addEventListener('DOMContentLoaded', function() {
 }
 
 .author-info strong {
-    color: #11422b;
+    color: #171d3c;
     font-size: 0.9rem;
 }
 
@@ -1066,7 +1066,7 @@ document.addEventListener('DOMContentLoaded', function() {
 .featured-image {
     border-radius: 15px;
     overflow: hidden;
-    box-shadow: 0 5px 20px rgba(17, 66, 43, 0.1);
+    box-shadow: 0 5px 20px rgba(23,29,60,0.1);
     position: relative;
     width: 100%;
     padding-top: 56.25%; /* 16:9 Aspect Ratio */
@@ -1086,7 +1086,7 @@ document.addEventListener('DOMContentLoaded', function() {
 .post-content {
     font-size: 1.1rem;
     line-height: 1.8;
-    color: #11422b;
+    color: #171d3c;
 }
 
 .post-content p {
@@ -1098,7 +1098,7 @@ document.addEventListener('DOMContentLoaded', function() {
 .post-content h4 {
     margin-top: 2rem;
     margin-bottom: 1rem;
-    color: #11422b;
+    color: #171d3c;
     font-weight: 700;
 }
 
@@ -1106,7 +1106,7 @@ document.addEventListener('DOMContentLoaded', function() {
 .tag-badge {
     display: inline-block;
     background: #FFFFFF;
-    color: #11422b;
+    color: #171d3c;
     padding: 6px 15px;
     border-radius: 15px;
     font-size: 0.9rem;
@@ -1115,7 +1115,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
 /* Author Box */
 .author-box {
-    border-left: 4px solid #07966a;
+    border-left: 4px solid #7657ff;
 }
 
 /* Comments Section */
@@ -1126,12 +1126,12 @@ document.addEventListener('DOMContentLoaded', function() {
 }
 
 .comment-form-wrapper {
-    border: 2px solid #07966a;
+    border: 2px solid #7657ff;
 }
 
 .comment-form-wrapper .form-control:focus {
-    border-color: #07966a;
-    box-shadow: 0 0 0 0.2rem rgba(7, 150, 106, 0.25);
+    border-color: #7657ff;
+    box-shadow: 0 0 0 0.2rem rgba(118,87,255,0.25);
 }
 
 .comment-item {
@@ -1139,7 +1139,7 @@ document.addEventListener('DOMContentLoaded', function() {
 }
 
 .comment-item:hover {
-    box-shadow: 0 3px 10px rgba(17, 66, 43, 0.1);
+    box-shadow: 0 3px 10px rgba(23,29,60,0.1);
     transform: translateX(5px);
 }
 
@@ -1156,13 +1156,13 @@ document.addEventListener('DOMContentLoaded', function() {
     background: white;
     padding: 25px;
     border-radius: 15px;
-    box-shadow: 0 3px 10px rgba(17, 66, 43, 0.08);
+    box-shadow: 0 3px 10px rgba(23,29,60,0.08);
 }
 
 .widget-title {
-    color: #11422b;
+    color: #171d3c;
     padding-bottom: 15px;
-    border-bottom: 2px solid #07966a;
+    border-bottom: 2px solid #7657ff;
     font-size: 1.1rem;
 }
 
@@ -1174,14 +1174,14 @@ document.addEventListener('DOMContentLoaded', function() {
 }
 
 .recent-post-title a {
-    color: #11422b;
+    color: #171d3c;
     text-decoration: none;
     font-size: 0.95rem;
     line-height: 1.4;
 }
 
 .recent-post-title a:hover {
-    color: #07966a;
+    color: #7657ff;
 }
 
 .category-item {
@@ -1189,19 +1189,19 @@ document.addEventListener('DOMContentLoaded', function() {
     background: #FFFFFF;
     border-radius: 8px;
     text-decoration: none;
-    color: #11422b;
+    color: #171d3c;
     transition: all 0.3s ease;
 }
 
 .category-item:hover {
     background: #FFFFFF;
-    color: #07966a;
+    color: #7657ff;
     transform: translateX(5px);
 }
 
 .cta-widget {
     background: linear-gradient(135deg, #FFFFFF 0%, #FFFFFF 100%);
-    border: 2px solid #07966a;
+    border: 2px solid #7657ff;
 }
 
 /* Related Posts */
@@ -1209,13 +1209,13 @@ document.addEventListener('DOMContentLoaded', function() {
     background: white;
     border-radius: 15px;
     overflow: hidden;
-    box-shadow: 0 3px 10px rgba(17, 66, 43, 0.1);
+    box-shadow: 0 3px 10px rgba(23,29,60,0.1);
     transition: all 0.3s ease;
 }
 
 .blog-card:hover {
     transform: translateY(-10px);
-    box-shadow: 0 10px 30px rgba(17, 66, 43, 0.15);
+    box-shadow: 0 10px 30px rgba(23,29,60,0.15);
 }
 
 .blog-image {
@@ -1243,7 +1243,7 @@ document.addEventListener('DOMContentLoaded', function() {
     position: absolute;
     top: 15px;
     right: 15px;
-    background: rgba(7, 150, 106, 0.95);
+    background: rgba(118,87,255,0.95);
     color: white;
     padding: 8px 15px;
     border-radius: 8px;
@@ -1252,24 +1252,24 @@ document.addEventListener('DOMContentLoaded', function() {
 }
 
 .blog-title a {
-    color: #11422b;
+    color: #171d3c;
     text-decoration: none;
     font-weight: 600;
     line-height: 1.4;
 }
 
 .blog-title a:hover {
-    color: #07966a;
+    color: #7657ff;
 }
 
 .blog-excerpt {
     font-size: 0.95rem;
-    color: #11422b;
+    color: #171d3c;
     line-height: 1.6;
 }
 
 .btn-read-article {
-    color: #07966a;
+    color: #7657ff;
     font-weight: 600;
     text-decoration: none;
     display: inline-flex;
@@ -1278,7 +1278,7 @@ document.addEventListener('DOMContentLoaded', function() {
 }
 
 .btn-read-article:hover {
-    color: #07966a;
+    color: #7657ff;
     transform: translateX(5px);
 }
 
@@ -1436,7 +1436,7 @@ document.addEventListener('DOMContentLoaded', function() {
     <!-- Top Wave -->
     <div class="footer-wave">
         <svg viewBox="0 0 1440 80" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
-            <path d="M0,40 C360,80 1080,0 1440,40 L1440,80 L0,80 Z" fill="#11422b"/>
+            <path d="M0,40 C360,80 1080,0 1440,40 L1440,80 L0,80 Z" fill="#171d3c"/>
         </svg>
     </div>
 
@@ -1546,7 +1546,7 @@ document.addEventListener('DOMContentLoaded', function() {
 }
 
 .footer-body {
-    background-color: #11422b;
+    background-color: #171d3c;
     padding: 60px 0 0;
 }
 
@@ -1582,7 +1582,7 @@ document.addEventListener('DOMContentLoaded', function() {
     bottom: 0; left: 0;
     width: 28px;
     height: 2px;
-    background: var(--clr-primary-lt, #badfd3);
+    background: var(--clr-primary-lt, #c6b5ff);
     border-radius: 99px;
 }
 
@@ -1607,7 +1607,7 @@ document.addEventListener('DOMContentLoaded', function() {
     opacity: 0;
     transform: translateX(-5px);
     transition: all .25s ease;
-    color: #badfd3;
+    color: #c6b5ff;
 }
 .footer-links a:hover {
     color: #fff;
@@ -1635,11 +1635,11 @@ document.addEventListener('DOMContentLoaded', function() {
     background: rgba(255,255,255,.06);
 }
 .social-btn:hover {
-    background: var(--clr-primary, #07966a);
-    border-color: var(--clr-primary, #07966a);
+    background: var(--clr-primary, #7657ff);
+    border-color: var(--clr-primary, #7657ff);
     color: #fff;
     transform: translateY(-3px);
-    box-shadow: 0 6px 20px rgba(7,150,106,.4);
+    box-shadow: 0 6px 20px rgba(118,87,255,.4);
 }
 
 /* Contact List */
@@ -1660,12 +1660,12 @@ document.addEventListener('DOMContentLoaded', function() {
     width: 32px;
     height: 32px;
     border-radius: 8px;
-    background: rgba(7,150,106,.3);
+    background: rgba(118,87,255,.3);
     display: flex;
     align-items: center;
     justify-content: center;
     flex-shrink: 0;
-    color: #badfd3;
+    color: #c6b5ff;
     font-size: .85rem;
     margin-top: 1px;
 }

@@ -35,25 +35,25 @@
            DESIGN SYSTEM â€” SELI Global Variables
         ============================================= */
         :root {
-            --clr-primary:     #07966a;
-            --clr-primary-dk:  #11422b;
-            --clr-primary-lt:  #badfd3;
-            --clr-accent:      #00e5a0;
-            --clr-text:        #1e2d27;
-            --clr-text-muted:  #6b7c74;
+            --clr-primary:     #7657ff;
+            --clr-primary-dk:  #171d3c;
+            --clr-primary-lt:  #c6b5ff;
+            --clr-accent:      #00bfe5;
+            --clr-text:        #161a30;
+            --clr-text-muted:  #62677d;
             --clr-bg:          #ffffff;
-            --clr-bg-soft:     #f4f9f7;
-            --clr-border:      rgba(7,150,106,.12);
+            --clr-bg-soft:     #f7f8ff;
+            --clr-border:      rgba(118,87,255,.12);
 
-            --bs-primary:            #07966a;
-            --bs-primary-rgb:        7, 150, 106;
+            --bs-primary:            #7657ff;
+            --bs-primary-rgb:        118, 87, 255;
             --bs-body-font-family:   'Inter', sans-serif;
-            --bs-body-color:         #1e2d27;
+            --bs-body-color:         #161a30;
             --bs-body-bg:            #ffffff;
 
-            --shadow-sm:  0 2px 12px rgba(7,150,106,.08);
-            --shadow-md:  0 6px 30px rgba(7,150,106,.13);
-            --shadow-lg:  0 16px 60px rgba(7,150,106,.18);
+            --shadow-sm:  0 2px 12px rgba(118,87,255,.08);
+            --shadow-md:  0 6px 30px rgba(118,87,255,.13);
+            --shadow-lg:  0 16px 60px rgba(118,87,255,.18);
 
             --radius-sm:  8px;
             --radius-md:  16px;
@@ -115,7 +115,7 @@
             gap: 6px;
             padding: 6px 16px;
             border-radius: 99px;
-            background: rgba(7,150,106,.1);
+            background: rgba(118,87,255,.1);
             color: var(--clr-primary);
             font-size: .8rem;
             font-weight: 600;
@@ -155,14 +155,14 @@
             font-size: .95rem;
             text-decoration: none;
             transition: all var(--transition);
-            box-shadow: 0 4px 16px rgba(7,150,106,.25);
+            box-shadow: 0 4px 16px rgba(118,87,255,.25);
         }
         .btn-seli-primary:hover {
             background: var(--clr-primary-dk);
             border-color: var(--clr-primary-dk);
             color: #fff;
             transform: translateY(-2px);
-            box-shadow: 0 8px 24px rgba(7,150,106,.35);
+            box-shadow: 0 8px 24px rgba(118,87,255,.35);
         }
 
         .btn-seli-outline {
@@ -220,7 +220,7 @@
         .card-seli:hover {
             transform: translateY(-6px);
             box-shadow: var(--shadow-md);
-            border-color: rgba(7,150,106,.25);
+            border-color: rgba(118,87,255,.25);
         }
 
         /* =============================================
@@ -295,7 +295,7 @@
             padding: 0 22px 0 16px;
             height: 54px;
             font-size: 24px;
-            box-shadow: 0 6px 24px rgba(7,150,106,.4);
+            box-shadow: 0 6px 24px rgba(118,87,255,.4);
             z-index: 9999;
             transition: all var(--transition);
             text-decoration: none;
@@ -306,13 +306,13 @@
             position: absolute;
             inset: -4px;
             border-radius: 99px;
-            border: 2px solid rgba(7,150,106,.3);
+            border: 2px solid rgba(118,87,255,.3);
             animation: pulse-ring 2s ease-out infinite;
         }
         .whatsapp-float:hover {
             transform: scale(1.05) translateY(-2px);
             color: #fff;
-            box-shadow: 0 10px 32px rgba(7,150,106,.55);
+            box-shadow: 0 10px 32px rgba(118,87,255,.55);
         }
         .wa-float-label {
             font-size: 14px;
@@ -467,14 +467,14 @@
     background: rgba(255,255,255,.95);
     backdrop-filter: blur(16px);
     -webkit-backdrop-filter: blur(16px);
-    border-bottom: 1px solid rgba(7,150,106,.1);
-    box-shadow: 0 2px 20px rgba(7,150,106,.08);
+    border-bottom: 1px solid rgba(118,87,255,.1);
+    box-shadow: 0 2px 20px rgba(118,87,255,.08);
     transition: all .35s ease;
 }
 
 #mainHeader.scrolled #mainNav {
     padding: .4rem 0;
-    box-shadow: 0 4px 30px rgba(7,150,106,.14);
+    box-shadow: 0 4px 30px rgba(118,87,255,.14);
 }
 
 body {
@@ -511,7 +511,7 @@ body {
 .navbar-nav .nav-link:hover,
 .navbar-nav .nav-link.active {
     color: var(--clr-primary) !important;
-    background: rgba(7,150,106,.07);
+    background: rgba(118,87,255,.07);
 }
 .navbar-nav .nav-link:hover::after,
 .navbar-nav .nav-link.active::after {
@@ -532,12 +532,12 @@ body {
     font-size: .88rem;
     text-decoration: none;
     transition: all .3s ease;
-    box-shadow: 0 4px 16px rgba(7,150,106,.3);
+    box-shadow: 0 4px 16px rgba(118,87,255,.3);
 }
 .btn-nav-cta:hover {
     background: var(--clr-primary-dk);
     transform: translateY(-2px);
-    box-shadow: 0 8px 24px rgba(7,150,106,.4);
+    box-shadow: 0 8px 24px rgba(118,87,255,.4);
     color: #fff !important;
 }
 .btn-nav-cta .fab.fa-whatsapp { font-size: 1.1rem; }
@@ -562,7 +562,7 @@ body {
     background: #fff;
     border-radius: 16px;
     border: 1px solid var(--clr-border);
-    box-shadow: 0 12px 40px rgba(17,66,43,.15);
+    box-shadow: 0 12px 40px rgba(23,29,60,.15);
     list-style: none;
     animation: dropIn .2s ease;
 }
@@ -592,7 +592,7 @@ body {
     background: #fff;
     border-radius: 16px;
     border: 1px solid var(--clr-border);
-    box-shadow: 0 12px 40px rgba(17,66,43,.15);
+    box-shadow: 0 12px 40px rgba(23,29,60,.15);
     list-style: none;
     margin-top: -10px;
     margin-left: -5px;
@@ -622,12 +622,12 @@ body {
     border: 0;
 }
 .dropdown-item-seli:hover {
-    background: rgba(7,150,106,.08);
+    background: rgba(118,87,255,.08);
     color: var(--clr-primary);
     padding-left: 1.5rem;
 }
 .dropdown-item-seli.active-item {
-    background: rgba(7,150,106,.12);
+    background: rgba(118,87,255,.12);
     color: var(--clr-primary);
     font-weight: 600;
 }
@@ -683,7 +683,7 @@ body {
         position: static;
         box-shadow: none;
         border: none;
-        background: rgba(7,150,106,.05);
+        background: rgba(118,87,255,.05);
         border-radius: 12px;
         margin-top: .4rem;
         display: none;
@@ -718,10 +718,10 @@ document.addEventListener('DOMContentLoaded', function() {
 <section class="ref-hero">
     <div class="container text-center">
         <div class="section-badge mb-3"><i class="fas fa-th-large"></i> Referensi</div>
-        <h1 class="section-title text-white mb-3">Pilih <span style="color:#badfd3;">Tema Website</span> Anda</h1>
+        <h1 class="section-title text-white mb-3">Pilih <span style="color:#c6b5ff;">Tema Website</span> Anda</h1>
         <p class="text-white-50 mb-0" style="font-size:1rem;">Klik kategori untuk melihat contoh tampilan â€” konsultasi gratis dengan tim kami.</p>
     </div>
-    <div class="ref-hero-wave"><svg viewBox="0 0 1440 60" preserveAspectRatio="none"><path d="M0,60 C360,0 1080,0 1440,60 L1440,60 L0,60 Z" fill="#f4f9f7"/></svg></div>
+    <div class="ref-hero-wave"><svg viewBox="0 0 1440 60" preserveAspectRatio="none"><path d="M0,60 C360,0 1080,0 1440,60 L1440,60 L0,60 Z" fill="#f7f8ff"/></svg></div>
 </section>
 
 <div class="ref-main">
@@ -1281,7 +1281,7 @@ document.addEventListener('DOMContentLoaded', function() {
                     <div class="app-card-img">
                         <img src="/seli/images/projects/gadjianku.webp" alt="HR &amp; Payroll System" >
                         <div class="app-card-overlay"></div>
-                        <div class="app-card-icon-wrap" style="background:#1ea876;"><i class="fas fa-user-clock"></i></div>
+                        <div class="app-card-icon-wrap" style="background:#1e91a8;"><i class="fas fa-user-clock"></i></div>
                     </div>
                     <div class="app-card-body">
                         <h5 class="app-card-title">HR &amp; Payroll System</h5>
@@ -1294,7 +1294,7 @@ document.addEventListener('DOMContentLoaded', function() {
                                                         <li><i class="fas fa-check-circle"></i>Rekrutmen Online</li>
                                                         <li><i class="fas fa-check-circle"></i>Manajemen Data SDM</li>
                                                     </ul>
-                        <a href="/contact" target="_blank" class="app-card-btn" style="--c:#1ea876">
+                        <a href="/contact" target="_blank" class="app-card-btn" style="--c:#1e91a8">
                             <i class="fab fa-whatsapp"></i> Konsultasi
                         </a>
                     </div>
@@ -1303,7 +1303,7 @@ document.addEventListener('DOMContentLoaded', function() {
                     <div class="app-card-img">
                         <img src="/seli/images/projects/ruparupa.webp" alt="POS &amp; Kasir System" >
                         <div class="app-card-overlay"></div>
-                        <div class="app-card-icon-wrap" style="background:#17936a;"><i class="fas fa-cash-register"></i></div>
+                        <div class="app-card-icon-wrap" style="background:#177e93;"><i class="fas fa-cash-register"></i></div>
                     </div>
                     <div class="app-card-body">
                         <h5 class="app-card-title">POS &amp; Kasir System</h5>
@@ -1316,7 +1316,7 @@ document.addEventListener('DOMContentLoaded', function() {
                                                         <li><i class="fas fa-check-circle"></i>Integrasi QRIS &amp; E-Wallet</li>
                                                         <li><i class="fas fa-check-circle"></i>Cetak Struk Digital</li>
                                                     </ul>
-                        <a href="/contact" target="_blank" class="app-card-btn" style="--c:#17936a">
+                        <a href="/contact" target="_blank" class="app-card-btn" style="--c:#177e93">
                             <i class="fab fa-whatsapp"></i> Konsultasi
                         </a>
                     </div>
@@ -1325,7 +1325,7 @@ document.addEventListener('DOMContentLoaded', function() {
                     <div class="app-card-img">
                         <img src="/seli/images/projects/padiumkm.webp" alt="Marketplace &amp; Platform" >
                         <div class="app-card-overlay"></div>
-                        <div class="app-card-icon-wrap" style="background:#138057;"><i class="fas fa-store-alt"></i></div>
+                        <div class="app-card-icon-wrap" style="background:#136e80;"><i class="fas fa-store-alt"></i></div>
                     </div>
                     <div class="app-card-body">
                         <h5 class="app-card-title">Marketplace &amp; Platform</h5>
@@ -1338,7 +1338,7 @@ document.addEventListener('DOMContentLoaded', function() {
                                                         <li><i class="fas fa-check-circle"></i>Sistem Rating &amp; Review</li>
                                                         <li><i class="fas fa-check-circle"></i>Analytics Vendor</li>
                                                     </ul>
-                        <a href="/contact" target="_blank" class="app-card-btn" style="--c:#138057">
+                        <a href="/contact" target="_blank" class="app-card-btn" style="--c:#136e80">
                             <i class="fab fa-whatsapp"></i> Konsultasi
                         </a>
                     </div>
@@ -1347,7 +1347,7 @@ document.addEventListener('DOMContentLoaded', function() {
                     <div class="app-card-img">
                         <img src="/seli/images/projects/pahamify.webp" alt="Edutech &amp; LMS" >
                         <div class="app-card-overlay"></div>
-                        <div class="app-card-icon-wrap" style="background:#0f6e4a;"><i class="fas fa-graduation-cap"></i></div>
+                        <div class="app-card-icon-wrap" style="background:#0f5e6e;"><i class="fas fa-graduation-cap"></i></div>
                     </div>
                     <div class="app-card-body">
                         <h5 class="app-card-title">Edutech &amp; LMS</h5>
@@ -1360,7 +1360,7 @@ document.addEventListener('DOMContentLoaded', function() {
                                                         <li><i class="fas fa-check-circle"></i>Progress Tracking Siswa</li>
                                                         <li><i class="fas fa-check-circle"></i>Manajemen Konten</li>
                                                     </ul>
-                        <a href="/contact" target="_blank" class="app-card-btn" style="--c:#0f6e4a">
+                        <a href="/contact" target="_blank" class="app-card-btn" style="--c:#0f5e6e">
                             <i class="fab fa-whatsapp"></i> Konsultasi
                         </a>
                     </div>
@@ -1369,7 +1369,7 @@ document.addEventListener('DOMContentLoaded', function() {
                     <div class="app-card-img">
                         <img src="/seli/images/projects/reddorz.webp" alt="Booking &amp; Reservasi" >
                         <div class="app-card-overlay"></div>
-                        <div class="app-card-icon-wrap" style="background:#0a5c3c;"><i class="fas fa-calendar-check"></i></div>
+                        <div class="app-card-icon-wrap" style="background:#0a4e5c;"><i class="fas fa-calendar-check"></i></div>
                     </div>
                     <div class="app-card-body">
                         <h5 class="app-card-title">Booking &amp; Reservasi</h5>
@@ -1382,7 +1382,7 @@ document.addEventListener('DOMContentLoaded', function() {
                                                         <li><i class="fas fa-check-circle"></i>Reservasi Paket Wisata</li>
                                                         <li><i class="fas fa-check-circle"></i>Booking Meeting Room</li>
                                                     </ul>
-                        <a href="/contact" target="_blank" class="app-card-btn" style="--c:#0a5c3c">
+                        <a href="/contact" target="_blank" class="app-card-btn" style="--c:#0a4e5c">
                             <i class="fab fa-whatsapp"></i> Konsultasi
                         </a>
                     </div>
@@ -1391,7 +1391,7 @@ document.addEventListener('DOMContentLoaded', function() {
                     <div class="app-card-img">
                         <img src="/seli/images/projects/urvesmartoffice.webp" alt="Project Management" >
                         <div class="app-card-overlay"></div>
-                        <div class="app-card-icon-wrap" style="background:#074d31;"><i class="fas fa-tasks"></i></div>
+                        <div class="app-card-icon-wrap" style="background:#07414d;"><i class="fas fa-tasks"></i></div>
                     </div>
                     <div class="app-card-body">
                         <h5 class="app-card-title">Project Management</h5>
@@ -1404,7 +1404,7 @@ document.addEventListener('DOMContentLoaded', function() {
                                                         <li><i class="fas fa-check-circle"></i>Approval &amp; Workflow</li>
                                                         <li><i class="fas fa-check-circle"></i>Dashboard Progres</li>
                                                     </ul>
-                        <a href="/contact" target="_blank" class="app-card-btn" style="--c:#074d31">
+                        <a href="/contact" target="_blank" class="app-card-btn" style="--c:#07414d">
                             <i class="fab fa-whatsapp"></i> Konsultasi
                         </a>
                     </div>
@@ -1419,69 +1419,69 @@ document.addEventListener('DOMContentLoaded', function() {
 
 <style>
 /* HERO */
-.ref-hero{background:linear-gradient(135deg,#07966a 0%,#0a3d22 100%);padding:110px 0 60px;position:relative;overflow:hidden;}
+.ref-hero{background:linear-gradient(135deg,#7657ff 0%,#171d3c 100%);padding:110px 0 60px;position:relative;overflow:hidden;}
 .ref-hero-wave{position:absolute;bottom:0;left:0;right:0;}
 .ref-hero-wave svg{display:block;width:100%;height:60px;}
 
 /* MAIN */
-.ref-main{background:#f4f9f7;padding-bottom:60px;}
+.ref-main{background:#f7f8ff;padding-bottom:60px;}
 
 /* PILLAR BAR */
-.ref-pillar-bar{display:flex;justify-content:center;gap:0;border-bottom:2px solid #e0ede8;padding:0 24px;background:#fff;}
-.ref-pillar-btn{padding:16px 40px;border:none;background:transparent;color:#6b7c74;font-weight:700;font-size:.95rem;cursor:pointer;display:inline-flex;align-items:center;gap:9px;border-bottom:3px solid transparent;margin-bottom:-2px;transition:all .25s;}
-.ref-pillar-btn:hover{color:#07966a;}
-.ref-pillar-btn.active{color:#07966a;border-bottom-color:#07966a;}
+.ref-pillar-bar{display:flex;justify-content:center;gap:0;border-bottom:2px solid #d9ddf0;padding:0 24px;background:#fff;}
+.ref-pillar-btn{padding:16px 40px;border:none;background:transparent;color:#62677d;font-weight:700;font-size:.95rem;cursor:pointer;display:inline-flex;align-items:center;gap:9px;border-bottom:3px solid transparent;margin-bottom:-2px;transition:all .25s;}
+.ref-pillar-btn:hover{color:#7657ff;}
+.ref-pillar-btn.active{color:#7657ff;border-bottom-color:#7657ff;}
 
 /* PANEL */
 .ref-panel{padding:32px 0 0;}
 
 /* FILTER */
 .ref-filter-wrap{display:flex;align-items:flex-start;gap:16px;margin-bottom:28px;padding:20px 0 0;}
-.ref-filter-label{font-size:.78rem;font-weight:700;color:#07966a;text-transform:uppercase;letter-spacing:.8px;padding-top:10px;white-space:nowrap;flex-shrink:0;}
+.ref-filter-label{font-size:.78rem;font-weight:700;color:#7657ff;text-transform:uppercase;letter-spacing:.8px;padding-top:10px;white-space:nowrap;flex-shrink:0;}
 .ref-filter-pills{display:flex;flex-wrap:wrap;gap:8px;}
-.ref-pill{display:inline-flex;align-items:center;gap:6px;padding:7px 14px;border-radius:99px;border:1.5px solid #d0e8df;background:#fff;color:#4a6b5a;font-size:.8rem;font-weight:600;cursor:pointer;transition:all .2s;white-space:nowrap;}
+.ref-pill{display:inline-flex;align-items:center;gap:6px;padding:7px 14px;border-radius:99px;border:1.5px solid #c6b5ff;background:#fff;color:#454960;font-size:.8rem;font-weight:600;cursor:pointer;transition:all .2s;white-space:nowrap;}
 .ref-pill i{font-size:.78rem;}
-.ref-pill:hover{border-color:#07966a;color:#07966a;background:#f0faf5;}
-.ref-pill.active{background:#07966a;color:#fff;border-color:#07966a;box-shadow:0 3px 12px rgba(7,150,106,.3);}
+.ref-pill:hover{border-color:#7657ff;color:#7657ff;background:#f0edff;}
+.ref-pill.active{background:#7657ff;color:#fff;border-color:#7657ff;box-shadow:0 3px 12px rgba(118,87,255,.3);}
 
 /* GRID META */
 .ref-grid{display:none;}
 .ref-grid.active{display:block;animation:fadeUp .3s ease both;}
 @keyframes fadeUp{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
-.ref-grid-meta{display:flex;align-items:center;justify-content:space-between;margin-bottom:20px;padding-bottom:16px;border-bottom:1.5px solid #e0ede8;}
-.ref-grid-title{font-size:1.1rem;font-weight:800;color:#11422b;}
-.ref-btn-wa-sm{display:inline-flex;align-items:center;gap:7px;padding:9px 20px;border-radius:99px;background:#25d366;color:#fff;font-weight:700;font-size:.82rem;text-decoration:none;transition:all .25s;}
-.ref-btn-wa-sm:hover{background:#1da851;color:#fff;transform:translateY(-2px);}
+.ref-grid-meta{display:flex;align-items:center;justify-content:space-between;margin-bottom:20px;padding-bottom:16px;border-bottom:1.5px solid #d9ddf0;}
+.ref-grid-title{font-size:1.1rem;font-weight:800;color:#171d3c;}
+.ref-btn-wa-sm{display:inline-flex;align-items:center;gap:7px;padding:9px 20px;border-radius:99px;background:#c8ff58;color:#fff;font-weight:700;font-size:.82rem;text-decoration:none;transition:all .25s;}
+.ref-btn-wa-sm:hover{background:#7657ff;color:#fff;transform:translateY(-2px);}
 
 /* REF CARDS â€” like buatwebsite-ku.com style */
-.ref-card{background:#fff;border-radius:12px;overflow:hidden;border:1.5px solid #e8f2ed;transition:all .28s;cursor:default;}
-.ref-card:hover{transform:translateY(-5px);box-shadow:0 14px 40px rgba(17,66,43,.12);border-color:rgba(7,150,106,.35);}
-.ref-card-img{overflow:hidden;height:210px;background:#f0f7f4;}
+.ref-card{background:#fff;border-radius:12px;overflow:hidden;border:1.5px solid #e8f0f2;transition:all .28s;cursor:default;}
+.ref-card:hover{transform:translateY(-5px);box-shadow:0 14px 40px rgba(23,29,60,.12);border-color:rgba(118,87,255,.35);}
+.ref-card-img{overflow:hidden;height:210px;background:#f0edff;}
 .ref-card-img img{width:100%;height:100%;object-fit:contain;display:block;transition:transform .5s ease;pointer-events:none;padding:10px;}
 .ref-card:hover .ref-card-img img{transform:scale(1.04);}
-.ref-card-foot{padding:14px 16px;border-top:1px solid #f0f7f4;}
-.ref-card-name{font-size:.9rem;font-weight:700;color:#07966a;line-height:1.3;}
+.ref-card-foot{padding:14px 16px;border-top:1px solid #f0edff;}
+.ref-card-name{font-size:.9rem;font-weight:700;color:#7657ff;line-height:1.3;}
 
 /* APP CARDS */
 .ref-app-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;padding-top:32px;}
-.app-card{background:#fff;border-radius:16px;overflow:hidden;border:1.5px solid #e0ede8;transition:all .3s;display:flex;flex-direction:column;}
-.app-card:hover{transform:translateY(-6px);box-shadow:0 16px 45px rgba(17,66,43,.13);border-color:rgba(7,150,106,.35);}
-.app-card-img{position:relative;height:260px;overflow:hidden;background:#f0f7f4;}
+.app-card{background:#fff;border-radius:16px;overflow:hidden;border:1.5px solid #d9ddf0;transition:all .3s;display:flex;flex-direction:column;}
+.app-card:hover{transform:translateY(-6px);box-shadow:0 16px 45px rgba(23,29,60,.13);border-color:rgba(118,87,255,.35);}
+.app-card-img{position:relative;height:260px;overflow:hidden;background:#f0edff;}
 .app-card-img img{width:100%;height:100%;object-fit:contain;display:block;transition:transform .45s;padding:15px;}
 .app-card:hover .app-card-img img{transform:scale(1.04);}
 .app-card-overlay{display:none;}
 .app-card-icon-wrap{position:absolute;bottom:14px;left:16px;width:40px;height:40px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:1rem;color:#fff;box-shadow:0 4px 12px rgba(0,0,0,.25);}
 .app-card-body{padding:18px 20px;flex:1;display:flex;flex-direction:column;}
-.app-card-title{font-size:1rem;font-weight:800;color:#11422b;margin-bottom:6px;}
-.app-card-desc{font-size:.8rem;color:#6b7c74;line-height:1.6;margin-bottom:14px;}
+.app-card-title{font-size:1rem;font-weight:800;color:#171d3c;margin-bottom:6px;}
+.app-card-desc{font-size:.8rem;color:#62677d;line-height:1.6;margin-bottom:14px;}
 .app-card-list{list-style:none;padding:0;margin:0 0 16px;display:flex;flex-direction:column;gap:5px;flex:1;}
-.app-card-list li{display:flex;align-items:center;gap:8px;font-size:.78rem;color:#4a6b5a;}
-.app-card-list li i{color:#07966a;font-size:.65rem;flex-shrink:0;}
-.app-card-btn{display:inline-flex;align-items:center;gap:7px;padding:10px 18px;border-radius:99px;background:var(--c,#07966a);color:#fff;font-weight:700;font-size:.82rem;text-decoration:none;transition:all .25s;align-self:flex-start;}
+.app-card-list li{display:flex;align-items:center;gap:8px;font-size:.78rem;color:#454960;}
+.app-card-list li i{color:#7657ff;font-size:.65rem;flex-shrink:0;}
+.app-card-btn{display:inline-flex;align-items:center;gap:7px;padding:10px 18px;border-radius:99px;background:var(--c,#7657ff);color:#fff;font-weight:700;font-size:.82rem;text-decoration:none;transition:all .25s;align-self:flex-start;}
 .app-card-btn:hover{filter:brightness(1.12);color:#fff;transform:translateY(-2px);}
 
 /* CTA */
-.cta-section{background:linear-gradient(135deg,#07966a,#0a3d22);}
+.cta-section{background:linear-gradient(135deg,#7657ff,#171d3c);}
 
 /* RESPONSIVE */
 @media(max-width:991px){
@@ -1519,7 +1519,7 @@ function switchCat(btn,panelId,gridPrefix){
     <!-- Top Wave -->
     <div class="footer-wave">
         <svg viewBox="0 0 1440 80" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
-            <path d="M0,40 C360,80 1080,0 1440,40 L1440,80 L0,80 Z" fill="#11422b"/>
+            <path d="M0,40 C360,80 1080,0 1440,40 L1440,80 L0,80 Z" fill="#171d3c"/>
         </svg>
     </div>
 
@@ -1629,7 +1629,7 @@ function switchCat(btn,panelId,gridPrefix){
 }
 
 .footer-body {
-    background-color: #11422b;
+    background-color: #171d3c;
     padding: 60px 0 0;
 }
 
@@ -1665,7 +1665,7 @@ function switchCat(btn,panelId,gridPrefix){
     bottom: 0; left: 0;
     width: 28px;
     height: 2px;
-    background: var(--clr-primary-lt, #badfd3);
+    background: var(--clr-primary-lt, #c6b5ff);
     border-radius: 99px;
 }
 
@@ -1690,7 +1690,7 @@ function switchCat(btn,panelId,gridPrefix){
     opacity: 0;
     transform: translateX(-5px);
     transition: all .25s ease;
-    color: #badfd3;
+    color: #c6b5ff;
 }
 .footer-links a:hover {
     color: #fff;
@@ -1718,11 +1718,11 @@ function switchCat(btn,panelId,gridPrefix){
     background: rgba(255,255,255,.06);
 }
 .social-btn:hover {
-    background: var(--clr-primary, #07966a);
-    border-color: var(--clr-primary, #07966a);
+    background: var(--clr-primary, #7657ff);
+    border-color: var(--clr-primary, #7657ff);
     color: #fff;
     transform: translateY(-3px);
-    box-shadow: 0 6px 20px rgba(7,150,106,.4);
+    box-shadow: 0 6px 20px rgba(118,87,255,.4);
 }
 
 /* Contact List */
@@ -1743,12 +1743,12 @@ function switchCat(btn,panelId,gridPrefix){
     width: 32px;
     height: 32px;
     border-radius: 8px;
-    background: rgba(7,150,106,.3);
+    background: rgba(118,87,255,.3);
     display: flex;
     align-items: center;
     justify-content: center;
     flex-shrink: 0;
-    color: #badfd3;
+    color: #c6b5ff;
     font-size: .85rem;
     margin-top: 1px;
 }

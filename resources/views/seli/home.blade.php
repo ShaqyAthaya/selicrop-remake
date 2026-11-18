@@ -714,7 +714,7 @@ body {
                     We Build Your <span>Digital</span> Universe.
                 </h1>
                 <p class="hero-sub reveal">
-                    Dari ide menjadi website, aplikasi, dan solusi digital yang membantu bisnis melangkah lebih jauh.
+                    PT Semanggi Lentera Indonesia menyediakan pengembangan website, aplikasi, dan sistem enterprise untuk kebutuhan bisnis.
                 </p>
                 <div class="hero-cta reveal">
                     <a href="/contact" class="btn-seli-primary">
@@ -728,33 +728,25 @@ body {
             <div class="col-lg-6 d-flex align-items-center justify-content-center hero-visual-col reveal-right">
                 <div class="hero-visual-wrap">
 
-                    
-                    <div class="h-badge h-badge-tl">
-                        <div class="h-badge-icon"><i class="fas fa-check-circle"></i></div>
-                        <div>
-                            <div class="h-badge-val">Web Programming</div>
-                            <div class="h-badge-sub">Website untuk bisnis</div>
+                    <div class="hero-orbit-scene" role="img" aria-label="Layanan SELICORP: pengembangan website, aplikasi mobile, dan sistem enterprise">
+                        <div class="hero-orbit hero-orbit-one"></div>
+                        <div class="hero-orbit hero-orbit-two"></div>
+                        <div class="hero-scene-core">
+                            <span class="hero-scene-mark"><i class="fas fa-code"></i></span>
+                            <span class="hero-scene-label">SELICORP</span>
+                            <strong>Solusi digital<br>untuk bisnis</strong>
                         </div>
-                    </div>
-
-                    
-                    <div class="h-badge h-badge-br">
-                        <div class="h-badge-icon star"><i class="fas fa-layer-group"></i></div>
-                        <div>
-                            <div class="h-badge-val">Software Development</div>
-                            <div class="h-badge-sub">Solusi digital kustom</div>
+                        <div class="hero-scene-card hero-scene-web">
+                            <i class="fas fa-globe"></i><span>Website</span>
                         </div>
-                    </div>
-
-                    
-                    <div class="hero-main-img reveal-right">
-                        <img src="/seli/images/website-hero.png" alt="Ilustrasi website dan solusi digital SELICORP" class="img-fluid hero-img-anim" fetchpriority="high">
-                    </div>
-
-                    
-                    <div class="hero-chips">
-                        <div class="hero-chip"><i class="fas fa-laptop-code"></i> Software Dev</div>
-                        <div class="hero-chip"><i class="fas fa-globe"></i> Web Programming</div>
+                        <div class="hero-scene-card hero-scene-app">
+                            <i class="fas fa-mobile-alt"></i><span>Aplikasi</span>
+                        </div>
+                        <div class="hero-scene-card hero-scene-system">
+                            <i class="fas fa-layer-group"></i><span>Sistem enterprise</span>
+                        </div>
+                        <span class="hero-scene-spark hero-scene-spark-one"></span>
+                        <span class="hero-scene-spark hero-scene-spark-two"></span>
                     </div>
 
                 </div>
@@ -1328,7 +1320,7 @@ body {
                              style="filter:brightness(0) invert(1); max-height:70px; object-fit:contain;">
                     </a>
                     <p class="footer-desc">
-                        PT Semanggi Lentera Indonesia adalah partner transformasi digital terpercaya yang menghadirkan solusi IT inovatif, dari pengembangan website hingga sistem enterprise kompleks.
+                        PT Semanggi Lentera Indonesia menyediakan pengembangan website, aplikasi, dan sistem enterprise untuk kebutuhan bisnis.
                     </p>
                 </div>
 

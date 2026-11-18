@@ -13,13 +13,18 @@ class HomepageTest extends TestCase
             ->assertSee('We Build Your')
             ->assertSee('Digital')
             ->assertSee('Universe.')
+            ->assertSee('hero-orbit-scene', false)
+            ->assertSee('PT Semanggi Lentera Indonesia menyediakan pengembangan website')
+            ->assertSee('aria-label="Layanan SELICORP: pengembangan website, aplikasi mobile, dan sistem enterprise"', false)
             ->assertSee('href="/about"', false)
             ->assertSee('href="/contact"', false)
             ->assertDontSee('5.0 Rating')
             ->assertDontSee('100% Klien Puas')
             ->assertDontSee('Proyek Selesai')
             ->assertDontSee('https://wa.me/1234567890', false)
-            ->assertSee('/seli/images/website-hero.png', false);
+            ->assertDontSee('/seli/images/website-hero.png', false)
+            ->assertSee('Mulai Proyek')
+            ->assertSee('Lihat Layanan');
     }
 
     public function test_main_pages_are_available(): void

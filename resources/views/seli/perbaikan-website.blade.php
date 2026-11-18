@@ -756,14 +756,14 @@ document.addEventListener('DOMContentLoaded', function() {
                                                     <li class="mb-2">Perbaiki error CMS</li>
                                             </ul>
                     <div class="text-center mt-auto">
-                        <a href="/contact" target="_blank" class="btn fw-bold w-100 rounded-pill py-2 text-white" style="background-color: #7657ff; border-color: #7657ff;">KONSULTASI â†’</a>
+                        <a href="/contact" target="_blank" class="btn fw-bold w-100 rounded-pill py-2 text-white" style="background-color: #7657ff; border-color: #7657ff;">KONSULTASI</a>
                     </div>
                 </div>
             </div>
         </div>
                 <div class="col-lg-4">
             <div class="pricing-card-custom h-100 d-flex flex-column">
-                <div class="pricing-header-blue" style="background-color: #27d8f5;">
+                <div class="pricing-header-blue">
                     <i class="fab fa-html5 me-2"></i> Perbaikan Sistem
                 </div>
                 <div class="pricing-body flex-grow-1 d-flex flex-column">
@@ -781,14 +781,14 @@ document.addEventListener('DOMContentLoaded', function() {
                                                     <li class="mb-2">Upload ulang ke hosting</li>
                                             </ul>
                     <div class="text-center mt-auto">
-                        <a href="/contact" target="_blank" class="btn fw-bold w-100 rounded-pill py-2 text-white" style="background-color: #7657ff; border-color: #7657ff;">KONSULTASI â†’</a>
+                        <a href="/contact" target="_blank" class="btn fw-bold w-100 rounded-pill py-2 text-white" style="background-color: #7657ff; border-color: #7657ff;">KONSULTASI</a>
                     </div>
                 </div>
             </div>
         </div>
                 <div class="col-lg-4">
             <div class="pricing-card-custom h-100 d-flex flex-column">
-                <div class="pricing-header-blue" style="background-color: #326bff;">
+                <div class="pricing-header-blue">
                     <i class="fab fa-laravel me-2"></i> Perbaikan Sistem
                 </div>
                 <div class="pricing-body flex-grow-1 d-flex flex-column">
@@ -807,7 +807,7 @@ document.addEventListener('DOMContentLoaded', function() {
                                                     <li class="mb-2">Perbaikan kendala database</li>
                                             </ul>
                     <div class="text-center mt-auto">
-                        <a href="/contact" target="_blank" class="btn fw-bold w-100 rounded-pill py-2 text-white" style="background-color: #7657ff; border-color: #7657ff;">KONSULTASI â†’</a>
+                        <a href="/contact" target="_blank" class="btn fw-bold w-100 rounded-pill py-2 text-white" style="background-color: #7657ff; border-color: #7657ff;">KONSULTASI</a>
                     </div>
                 </div>
             </div>
@@ -1168,7 +1168,6 @@ document.addEventListener('DOMContentLoaded', function() {
 
 <!-- Mirrored from http://selicorp.com/services/detail/perbaikan-website by HTTrack Website Copier/3.x [XR&CO], Mon, 16 Nov 2026 08:06:55 GMT -->
 </html>
-
 
 
 

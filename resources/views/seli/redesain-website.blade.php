@@ -738,7 +738,7 @@ document.addEventListener('DOMContentLoaded', function() {
     <div class="row g-4 justify-content-center">
                         <div class="col-lg-4 col-md-6">
             <div class="pricing-card-custom h-100 d-flex flex-column">
-                <div class="pricing-header-blue" style="background-color: #326bff;">
+                <div class="pricing-header-blue">
                     Paket Redesain
                 </div>
                 <div class="pricing-body flex-grow-1 d-flex flex-column">
@@ -754,14 +754,14 @@ document.addEventListener('DOMContentLoaded', function() {
                                                     <li class="mb-2">Desain lebih modern &amp; fresh</li>
                                             </ul>
                     <div class="text-center mt-auto">
-                        <a href="/contact" target="_blank" class="btn fw-bold w-100 rounded-pill py-2 text-white" style="background-color: #326bff; border-color: #326bff;">PESAN SEKARANG â†’</a>
+                        <a href="/contact" target="_blank" class="btn fw-bold w-100 rounded-pill py-2 text-white" style="background-color: #326bff; border-color: #326bff;">PESAN SEKARANG</a>
                     </div>
                 </div>
             </div>
         </div>
                 <div class="col-lg-4 col-md-6">
             <div class="pricing-card-custom h-100 d-flex flex-column">
-                <div class="pricing-header-blue" style="background-color: #326bff;">
+                <div class="pricing-header-blue">
                     Paket Redesain
                 </div>
                 <div class="pricing-body flex-grow-1 d-flex flex-column">
@@ -777,14 +777,14 @@ document.addEventListener('DOMContentLoaded', function() {
                                                     <li class="mb-2">Desain lebih modern &amp; fresh</li>
                                             </ul>
                     <div class="text-center mt-auto">
-                        <a href="/contact" target="_blank" class="btn fw-bold w-100 rounded-pill py-2 text-white" style="background-color: #326bff; border-color: #326bff;">PESAN SEKARANG â†’</a>
+                        <a href="/contact" target="_blank" class="btn fw-bold w-100 rounded-pill py-2 text-white" style="background-color: #326bff; border-color: #326bff;">PESAN SEKARANG</a>
                     </div>
                 </div>
             </div>
         </div>
                 <div class="col-lg-4 col-md-6">
             <div class="pricing-card-custom h-100 d-flex flex-column">
-                <div class="pricing-header-blue" style="background-color: #326bff;">
+                <div class="pricing-header-blue">
                     Paket Redesain
                 </div>
                 <div class="pricing-body flex-grow-1 d-flex flex-column">
@@ -800,14 +800,14 @@ document.addEventListener('DOMContentLoaded', function() {
                                                     <li class="mb-2">Desain lebih modern &amp; fresh</li>
                                             </ul>
                     <div class="text-center mt-auto">
-                        <a href="/contact" target="_blank" class="btn fw-bold w-100 rounded-pill py-2 text-white" style="background-color: #326bff; border-color: #326bff;">PESAN SEKARANG â†’</a>
+                        <a href="/contact" target="_blank" class="btn fw-bold w-100 rounded-pill py-2 text-white" style="background-color: #326bff; border-color: #326bff;">PESAN SEKARANG</a>
                     </div>
                 </div>
             </div>
         </div>
                 <div class="col-lg-4 col-md-6">
             <div class="pricing-card-custom h-100 d-flex flex-column">
-                <div class="pricing-header-blue" style="background-color: #326bff;">
+                <div class="pricing-header-blue">
                     Paket Redesain
                 </div>
                 <div class="pricing-body flex-grow-1 d-flex flex-column">
@@ -823,14 +823,14 @@ document.addEventListener('DOMContentLoaded', function() {
                                                     <li class="mb-2">Desain lebih modern &amp; fresh</li>
                                             </ul>
                     <div class="text-center mt-auto">
-                        <a href="/contact" target="_blank" class="btn fw-bold w-100 rounded-pill py-2 text-white" style="background-color: #326bff; border-color: #326bff;">PESAN SEKARANG â†’</a>
+                        <a href="/contact" target="_blank" class="btn fw-bold w-100 rounded-pill py-2 text-white" style="background-color: #326bff; border-color: #326bff;">PESAN SEKARANG</a>
                     </div>
                 </div>
             </div>
         </div>
                 <div class="col-lg-4 col-md-6">
             <div class="pricing-card-custom h-100 d-flex flex-column">
-                <div class="pricing-header-blue" style="background-color: #326bff;">
+                <div class="pricing-header-blue">
                     Paket Redesain
                 </div>
                 <div class="pricing-body flex-grow-1 d-flex flex-column">
@@ -846,14 +846,14 @@ document.addEventListener('DOMContentLoaded', function() {
                                                     <li class="mb-2">Desain lebih modern &amp; fresh</li>
                                             </ul>
                     <div class="text-center mt-auto">
-                        <a href="/contact" target="_blank" class="btn fw-bold w-100 rounded-pill py-2 text-white" style="background-color: #326bff; border-color: #326bff;">PESAN SEKARANG â†’</a>
+                        <a href="/contact" target="_blank" class="btn fw-bold w-100 rounded-pill py-2 text-white" style="background-color: #326bff; border-color: #326bff;">PESAN SEKARANG</a>
                     </div>
                 </div>
             </div>
         </div>
                 <div class="col-lg-4 col-md-6">
             <div class="pricing-card-custom h-100 d-flex flex-column">
-                <div class="pricing-header-blue" style="background-color: #326bff;">
+                <div class="pricing-header-blue">
                     Paket Redesain
                 </div>
                 <div class="pricing-body flex-grow-1 d-flex flex-column">
@@ -869,14 +869,14 @@ document.addEventListener('DOMContentLoaded', function() {
                                                     <li class="mb-2">Desain lebih modern &amp; fresh</li>
                                             </ul>
                     <div class="text-center mt-auto">
-                        <a href="/contact" target="_blank" class="btn fw-bold w-100 rounded-pill py-2 text-white" style="background-color: #326bff; border-color: #326bff;">PESAN SEKARANG â†’</a>
+                        <a href="/contact" target="_blank" class="btn fw-bold w-100 rounded-pill py-2 text-white" style="background-color: #326bff; border-color: #326bff;">PESAN SEKARANG</a>
                     </div>
                 </div>
             </div>
         </div>
                 <div class="col-lg-4 col-md-6">
             <div class="pricing-card-custom h-100 d-flex flex-column">
-                <div class="pricing-header-blue" style="background-color: #326bff;">
+                <div class="pricing-header-blue">
                     Paket Redesain
                 </div>
                 <div class="pricing-body flex-grow-1 d-flex flex-column">
@@ -892,7 +892,7 @@ document.addEventListener('DOMContentLoaded', function() {
                                                     <li class="mb-2">Desain lebih modern &amp; fresh</li>
                                             </ul>
                     <div class="text-center mt-auto">
-                        <a href="/contact" target="_blank" class="btn fw-bold w-100 rounded-pill py-2 text-white" style="background-color: #326bff; border-color: #326bff;">PESAN SEKARANG â†’</a>
+                        <a href="/contact" target="_blank" class="btn fw-bold w-100 rounded-pill py-2 text-white" style="background-color: #326bff; border-color: #326bff;">PESAN SEKARANG</a>
                     </div>
                 </div>
             </div>
@@ -1253,7 +1253,6 @@ document.addEventListener('DOMContentLoaded', function() {
 
 <!-- Mirrored from http://selicorp.com/services/detail/redesain-website by HTTrack Website Copier/3.x [XR&CO], Mon, 16 Nov 2026 08:06:54 GMT -->
 </html>
-
 
 
 

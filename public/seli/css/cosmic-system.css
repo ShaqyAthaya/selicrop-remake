@@ -93,6 +93,13 @@ img { max-width: 100%; }
 
 .section-layanan, .section-keunggulan, .section-proses, .section-faq, .company-profile-section, .vision-mission-section, .story-values-section, .tech-stack-section, .blogs-listing, .contact-listing, .products-section, .post-detail-section, .service-detail-section, .product-detail-section, .ref-listing { padding-block: var(--cosmic-section-space) !important; }
 .section-layanan, .section-faq, .company-profile-section, .story-values-section, .blogs-listing, .contact-listing, .products-section, .post-detail-section, .service-detail-section, .product-detail-section, .ref-listing, .bg-light { background-color: var(--soft-white) !important; }
+.web-programming-detail .service-wrapper, .web-programming-detail .sidebar-widget, .web-programming-detail .service-share { background: var(--soft-white) !important; }
+.pricing-card-custom .pricing-header-blue, .pricing-card-custom > .pricing-header-blue { background-color: var(--violet) !important; }
+.pricing-card-custom .pricing-body > .text-center div[style*="font-size"] { color: var(--violet) !important; }
+.pricing-card-custom a.btn, .pricing-card-custom a.btn:hover, .pricing-card-custom a.btn:focus, .pricing-card-custom a.btn:active { color: var(--soft-white) !important; background: var(--violet) !important; border-color: var(--violet) !important; }
+.price-mini-amount { color: var(--violet) !important; }
+.price-mini .price-mini-order, .price-mini .price-mini-order:hover, .price-mini .price-mini-order:focus, .price-mini .price-mini-order:active { color: var(--midnight) !important; background: var(--neon-lime) !important; border: 1px solid var(--neon-lime) !important; }
+.price-mini .price-mini-order:hover, .price-mini .price-mini-order:focus-visible { color: var(--midnight) !important; background: #b8f044 !important; border-color: #b8f044 !important; }
 .section-title { color: var(--midnight); }
 .section-layanan .section-title, .section-keunggulan .section-title, .section-proses .section-title { margin-inline: auto; text-align: center; }
 .section-sub { max-width: 60ch; margin: 1rem auto 0; color: #555b72; font-size: clamp(.98rem,1.35vw,1.075rem); line-height: 1.75; text-wrap: pretty; }
@@ -154,12 +161,12 @@ img { max-width: 100%; }
 .tech-stack-section .partners-title { color: var(--white); }
 .tech-stack-section .partners-divider { background: var(--electric-cyan); }
 .tech-stack-section .tech-item { border-radius: var(--radius-sm); background: var(--white); }
-.page-header-blog { background: radial-gradient(ellipse at 84% 25%,rgba(198,181,255,.3),transparent 34%),#f0edff !important; }
-.page-header-blog, .page-header-blog h1, .page-header-blog .text-white { color: var(--midnight) !important; }
-.page-header-blog .text-white-50 { color: #454960 !important; }
+.page-header-blog { background: radial-gradient(ellipse at 84% 25%,rgba(39,216,245,.2),transparent 34%),radial-gradient(ellipse at 12% 90%,rgba(118,87,255,.24),transparent 38%),var(--midnight) !important; }
+.page-header-blog, .page-header-blog h1, .page-header-blog .text-white { color: var(--soft-white) !important; }
+.page-header-blog .text-white-50, .page-header-blog p { color: rgba(247,248,255,.82) !important; }
 .page-header-about p, .page-header-contact p, .svc-hero p, .ref-hero p, .product-hero p { color: rgba(247,248,255,.84) !important; }
-.page-header-blog p { color: #454960 !important; }
-.page-header-blog h1 { color: var(--midnight) !important; }
+.page-header-blog p { color: rgba(247,248,255,.82) !important; }
+.page-header-blog h1 { color: var(--soft-white) !important; }
 .services-listing > .container > .text-center > .section-title { display: block; width: 100%; max-width: none; margin-inline: auto; text-align: center !important; }
 .svc-hero .container, .ref-hero .container { position: relative; z-index: 1; }
 .svc-hero h1, .ref-hero h1 { max-width: 30ch; margin-inline: auto; text-wrap: balance; }

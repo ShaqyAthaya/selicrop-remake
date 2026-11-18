@@ -765,7 +765,7 @@ document.addEventListener('DOMContentLoaded', function() {
                                                     <li class="mb-2">Cocok untuk promosi budget terbatas.</li>
                                             </ul>
                     <div class="text-center mt-auto">
-                        <a href="/contact" target="_blank" class="btn fw-bold w-100 rounded-pill py-2 text-white" style="background-color: #7657ff; border-color: #7657ff;">PESAN SEKARANG â†’</a>
+                        <a href="/contact" target="_blank" class="btn fw-bold w-100 rounded-pill py-2 text-white" style="background-color: #7657ff; border-color: #7657ff;">PESAN SEKARANG</a>
                     </div>
                 </div>
             </div>
@@ -799,7 +799,7 @@ document.addEventListener('DOMContentLoaded', function() {
                                                     <li class="mb-2">Cocok untuk promosi budget terbatas.</li>
                                             </ul>
                     <div class="text-center mt-auto">
-                        <a href="/contact" target="_blank" class="btn fw-bold w-100 rounded-pill py-2 text-white" style="background-color: #7657ff; border-color: #7657ff;">PESAN SEKARANG â†’</a>
+                        <a href="/contact" target="_blank" class="btn fw-bold w-100 rounded-pill py-2 text-white" style="background-color: #7657ff; border-color: #7657ff;">PESAN SEKARANG</a>
                     </div>
                 </div>
             </div>
@@ -833,7 +833,7 @@ document.addEventListener('DOMContentLoaded', function() {
                                                     <li class="mb-2">Cocok untuk promosi budget terbatas.</li>
                                             </ul>
                     <div class="text-center mt-auto">
-                        <a href="/contact" target="_blank" class="btn fw-bold w-100 rounded-pill py-2 text-white" style="background-color: #7657ff; border-color: #7657ff;">PESAN SEKARANG â†’</a>
+                        <a href="/contact" target="_blank" class="btn fw-bold w-100 rounded-pill py-2 text-white" style="background-color: #7657ff; border-color: #7657ff;">PESAN SEKARANG</a>
                     </div>
                 </div>
             </div>

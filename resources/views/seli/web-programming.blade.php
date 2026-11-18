@@ -749,7 +749,7 @@ document.addEventListener('DOMContentLoaded', function() {
 </section>
 
 <!-- Service Detail Section -->
-<section class="service-detail-section py-5">
+<section class="service-detail-section web-programming-detail py-5">
     <div class="container">
         <!-- Alert Container (Global) - positioned below header -->
         <div id="alert-container-global" class="mb-4"></div>

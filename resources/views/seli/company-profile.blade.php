@@ -756,7 +756,7 @@ document.addEventListener('DOMContentLoaded', function() {
                                                     <li class="mb-2">Optimasi Dasar</li>
                                             </ul>
                     <div class="text-center mt-auto">
-                        <a href="/contact" target="_blank" class="btn fw-bold w-100 rounded-pill py-2 text-white" style="background-color: #7657ff; border-color: #7657ff;">PESAN SEKARANG â†’</a>
+                        <a href="/contact" target="_blank" class="btn fw-bold w-100 rounded-pill py-2 text-white" style="background-color: #7657ff; border-color: #7657ff;">PESAN SEKARANG</a>
                     </div>
                 </div>
             </div>
@@ -781,7 +781,7 @@ document.addEventListener('DOMContentLoaded', function() {
                                                     <li class="mb-2">Optimasi Dasar</li>
                                             </ul>
                     <div class="text-center mt-auto">
-                        <a href="/contact" target="_blank" class="btn fw-bold w-100 rounded-pill py-2 text-white" style="background-color: #7657ff; border-color: #7657ff;">PESAN SEKARANG â†’</a>
+                        <a href="/contact" target="_blank" class="btn fw-bold w-100 rounded-pill py-2 text-white" style="background-color: #7657ff; border-color: #7657ff;">PESAN SEKARANG</a>
                     </div>
                 </div>
             </div>
@@ -806,7 +806,7 @@ document.addEventListener('DOMContentLoaded', function() {
                                                     <li class="mb-2">Akses Admin Panel</li>
                                             </ul>
                     <div class="text-center mt-auto">
-                        <a href="/contact" target="_blank" class="btn fw-bold w-100 rounded-pill py-2 text-white" style="background-color: #7657ff; border-color: #7657ff;">PESAN SEKARANG â†’</a>
+                        <a href="/contact" target="_blank" class="btn fw-bold w-100 rounded-pill py-2 text-white" style="background-color: #7657ff; border-color: #7657ff;">PESAN SEKARANG</a>
                     </div>
                 </div>
             </div>
@@ -831,7 +831,7 @@ document.addEventListener('DOMContentLoaded', function() {
                                                     <li class="mb-2">Akses Admin Panel</li>
                                             </ul>
                     <div class="text-center mt-auto">
-                        <a href="/contact" target="_blank" class="btn fw-bold w-100 rounded-pill py-2 text-white" style="background-color: #7657ff; border-color: #7657ff;">PESAN SEKARANG â†’</a>
+                        <a href="/contact" target="_blank" class="btn fw-bold w-100 rounded-pill py-2 text-white" style="background-color: #7657ff; border-color: #7657ff;">PESAN SEKARANG</a>
                     </div>
                 </div>
             </div>
@@ -856,7 +856,7 @@ document.addEventListener('DOMContentLoaded', function() {
                                                     <li class="mb-2">Prioritas Support</li>
                                             </ul>
                     <div class="text-center mt-auto">
-                        <a href="/contact" target="_blank" class="btn fw-bold w-100 rounded-pill py-2 text-white" style="background-color: #7657ff; border-color: #7657ff;">PESAN SEKARANG â†’</a>
+                        <a href="/contact" target="_blank" class="btn fw-bold w-100 rounded-pill py-2 text-white" style="background-color: #7657ff; border-color: #7657ff;">PESAN SEKARANG</a>
                     </div>
                 </div>
             </div>
@@ -872,42 +872,42 @@ document.addEventListener('DOMContentLoaded', function() {
             <div class="price-mini">
                 <div class="price-mini-name">WP Hemat</div>
                 <div class="price-mini-amount mb-3">Rp 1.900.000</div>
-                <a href="/contact" target="_blank" class="btn btn-sm btn-outline-success w-100 rounded-pill">Pesan</a>
+                <a href="/contact" target="_blank" class="btn btn-sm w-100 rounded-pill price-mini-order">Pesan</a>
             </div>
         </div>
                 <div class="col-lg-3 col-md-4 col-6">
             <div class="price-mini">
                 <div class="price-mini-name">WP Basic</div>
                 <div class="price-mini-amount mb-3">Rp 3.200.000</div>
-                <a href="/contact" target="_blank" class="btn btn-sm btn-outline-success w-100 rounded-pill">Pesan</a>
+                <a href="/contact" target="_blank" class="btn btn-sm w-100 rounded-pill price-mini-order">Pesan</a>
             </div>
         </div>
                 <div class="col-lg-3 col-md-4 col-6">
             <div class="price-mini">
                 <div class="price-mini-name">WP Advanced</div>
                 <div class="price-mini-amount mb-3">Rp 4.200.000</div>
-                <a href="/contact" target="_blank" class="btn btn-sm btn-outline-success w-100 rounded-pill">Pesan</a>
+                <a href="/contact" target="_blank" class="btn btn-sm w-100 rounded-pill price-mini-order">Pesan</a>
             </div>
         </div>
                 <div class="col-lg-3 col-md-4 col-6">
             <div class="price-mini">
                 <div class="price-mini-name">WP Business</div>
                 <div class="price-mini-amount mb-3">Rp 7.600.000</div>
-                <a href="/contact" target="_blank" class="btn btn-sm btn-outline-success w-100 rounded-pill">Pesan</a>
+                <a href="/contact" target="_blank" class="btn btn-sm w-100 rounded-pill price-mini-order">Pesan</a>
             </div>
         </div>
                 <div class="col-lg-3 col-md-4 col-6">
             <div class="price-mini">
                 <div class="price-mini-name">WP Ultimate</div>
                 <div class="price-mini-amount mb-3">Rp 14.000.000</div>
-                <a href="/contact" target="_blank" class="btn btn-sm btn-outline-success w-100 rounded-pill">Pesan</a>
+                <a href="/contact" target="_blank" class="btn btn-sm w-100 rounded-pill price-mini-order">Pesan</a>
             </div>
         </div>
                 <div class="col-lg-3 col-md-4 col-6">
             <div class="price-mini">
                 <div class="price-mini-name">WP Supreme</div>
                 <div class="price-mini-amount mb-3">Rp 19.000.000</div>
-                <a href="/contact" target="_blank" class="btn btn-sm btn-outline-success w-100 rounded-pill">Pesan</a>
+                <a href="/contact" target="_blank" class="btn btn-sm w-100 rounded-pill price-mini-order">Pesan</a>
             </div>
         </div>
             </div>
@@ -1266,7 +1266,6 @@ document.addEventListener('DOMContentLoaded', function() {
 
 <!-- Mirrored from http://selicorp.com/services/detail/company-profile by HTTrack Website Copier/3.x [XR&CO], Mon, 16 Nov 2026 08:06:54 GMT -->
 </html>
-
 
 
 

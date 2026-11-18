@@ -707,14 +707,14 @@ body {
 <section class="hero-section">
     <div class="hero-bg-mesh"></div>
     <div class="container hero-container">
-        <div class="row align-items-center min-vh-hero">
-            <div class="col-lg-6 hero-text">
+        <div class="row align-items-center justify-content-center min-vh-hero">
+            <div class="col-lg-10 col-xl-9 hero-text hero-text-centered">
                 <div class="section-badge reveal"><i class="fas fa-bolt"></i>Software House Indonesia</div>
                 <h1 class="hero-title reveal">
                     Wujudkan Gagasan <span>Digital</span> Anda.
                 </h1>
                 <p class="hero-sub reveal">
-                    PT Semanggi Lentera Indonesia menyediakan pengembangan website, aplikasi, dan sistem enterprise untuk kebutuhan bisnis.
+                    PT Semanggi Lentera Indonesia mengembangkan website, aplikasi, dan sistem enterprise yang disesuaikan dengan kebutuhan bisnis Anda.
                 </p>
                 <div class="hero-cta reveal">
                     <a href="/contact" class="btn-seli-primary">
@@ -723,32 +723,6 @@ body {
                     <a href="/services" class="btn-seli-outline">
                         Lihat Layanan <i class="fas fa-arrow-right"></i>
                     </a>
-                </div>
-            </div>
-            <div class="col-lg-6 d-flex align-items-center justify-content-center hero-visual-col reveal-right">
-                <div class="hero-visual-wrap">
-
-                    <div class="hero-orbit-scene" role="img" aria-label="Layanan SELICORP: pengembangan website, aplikasi mobile, dan sistem enterprise">
-                        <div class="hero-orbit hero-orbit-one"></div>
-                        <div class="hero-orbit hero-orbit-two"></div>
-                        <div class="hero-scene-core">
-                            <span class="hero-scene-mark"><i class="fas fa-code"></i></span>
-                            <span class="hero-scene-label">SELICORP</span>
-                            <strong>Solusi digital<br>untuk bisnis</strong>
-                        </div>
-                        <div class="hero-scene-card hero-scene-web">
-                            <i class="fas fa-globe"></i><span>Website</span>
-                        </div>
-                        <div class="hero-scene-card hero-scene-app">
-                            <i class="fas fa-mobile-alt"></i><span>Aplikasi</span>
-                        </div>
-                        <div class="hero-scene-card hero-scene-system">
-                            <i class="fas fa-layer-group"></i><span>Sistem enterprise</span>
-                        </div>
-                        <span class="hero-scene-spark hero-scene-spark-one"></span>
-                        <span class="hero-scene-spark hero-scene-spark-two"></span>
-                    </div>
-
                 </div>
             </div>
         </div>
@@ -981,17 +955,18 @@ body {
 .hero-orb-2 { width:300px;height:300px;background:rgba(198,181,255,.25);bottom:0;left:-50px; }
 .hero-container { flex: 1; }
 .min-vh-hero { min-height: calc(100vh - 88px); padding: 80px 0 60px; }
-.hero-text { padding-right: 2rem; }
+.hero-text { padding: 0 1rem; text-align: center; }
+.hero-text-centered { max-width: 960px; }
 .hero-title {
-    font-size: clamp(2.2rem, 5vw, 3.5rem);
+    font-size: clamp(2.5rem, 6vw, 4.5rem);
     font-weight: 900;
     line-height: 1.15;
     color: var(--clr-primary-dk);
     margin: 1rem 0 1.25rem;
 }
 .hero-title span { color: var(--clr-primary); }
-.hero-sub { font-size: 1.1rem; color: var(--clr-text-muted); line-height: 1.7; max-width: 480px; margin-bottom: 2rem; }
-.hero-cta { display: flex; gap: 14px; flex-wrap: wrap; margin-bottom: 2.5rem; }
+.hero-sub { font-size: 1.1rem; color: var(--clr-text-muted); line-height: 1.7; max-width: 680px; margin: 0 auto 2rem; }
+.hero-cta { display: flex; justify-content: center; gap: 14px; flex-wrap: wrap; margin-bottom: 2.5rem; }
 .hero-stats { display: flex; align-items: center; gap: 1.5rem; flex-wrap: wrap; }
 .stat-item { text-align: center; }
 .stat-num { display: block; font-size: 1.6rem; font-weight: 800; color: var(--clr-primary); line-height: 1; }
@@ -1284,7 +1259,7 @@ body {
 /* ====== RESPONSIVE ====== */
 @media (max-width: 991px) {
     .min-vh-hero { min-height: auto; padding: 50px 0 40px; }
-    .hero-text { padding-right: 0; text-align: center; }
+    .hero-text { padding: 0 1rem; }
     .hero-cta { justify-content: center; }
     .hero-stats { justify-content: center; }
     .hero-visual { margin-top: 2.5rem; }

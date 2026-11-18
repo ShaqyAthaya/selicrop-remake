@@ -394,26 +394,26 @@
                                     <i class="fas fa-caret-right" style="font-size: .8rem; opacity: .7;"></i>
                                 </a>
                                 <ul class="dropdown-submenu-seli">
-                                    <li><a class="dropdown-item-seli" href="detail/company-profile.html">Company Profile & UMKM</a></li>
-                                    <li><a class="dropdown-item-seli" href="detail/landing-page.html">Landing Page</a></li>
-                                    <li><a class="dropdown-item-seli" href="detail/custom-development.html">Custom Development</a></li>
-                                    <li><a class="dropdown-item-seli" href="detail/redesain-website.html">Redesain Website</a></li>
-                                    <li><a class="dropdown-item-seli" href="detail/perbaikan-website.html">Perbaikan Website</a></li>
+                                    <li><a class="dropdown-item-seli" href="/services/detail/company-profile">Company Profile & UMKM</a></li>
+                                    <li><a class="dropdown-item-seli" href="/services/detail/landing-page">Landing Page</a></li>
+                                    <li><a class="dropdown-item-seli" href="/services/detail/custom-development">Custom Development</a></li>
+                                    <li><a class="dropdown-item-seli" href="/services/detail/redesain-website">Redesain Website</a></li>
+                                    <li><a class="dropdown-item-seli" href="/services/detail/perbaikan-website">Perbaikan Website</a></li>
                                 </ul>
                             </li>
                             
                             
                             <li class="dropdown-submenu-hover">
-                                <a class="dropdown-item-seli d-flex justify-content-between align-items-center" href="detail/software-development.html">
+                                <a class="dropdown-item-seli d-flex justify-content-between align-items-center" href="/services/software-development">
                                     <span><i class="fas fa-laptop-code me-2 text-muted"></i> Software Dev</span> 
                                     <i class="fas fa-caret-right" style="font-size: .8rem; opacity: .7;"></i>
                                 </a>
                                 <ul class="dropdown-submenu-seli">
-                                    <li><a class="dropdown-item-seli" href="detail/software-development.html">Aplikasi Mobile</a></li>
-                                    <li><a class="dropdown-item-seli" href="detail/software-development.html">Sistem Enterprise (ERP)</a></li>
-                                    <li><a class="dropdown-item-seli" href="detail/software-development.html">E-Commerce & Marketplace</a></li>
-                                    <li><a class="dropdown-item-seli" href="detail/software-development.html">Edutech & LMS</a></li>
-                                    <li><a class="dropdown-item-seli" href="detail/software-development.html">Integrasi API</a></li>
+                                    <li><a class="dropdown-item-seli" href="/services/software-development#mobile-app">Aplikasi Mobile</a></li>
+                                    <li><a class="dropdown-item-seli" href="/services/software-development#erp">Sistem Enterprise (ERP)</a></li>
+                                    <li><a class="dropdown-item-seli" href="/services/software-development#e-commerce">E-Commerce &amp; Marketplace</a></li>
+                                    <li><a class="dropdown-item-seli" href="/services/software-development#edutech">Edutech &amp; LMS</a></li>
+                                    <li><a class="dropdown-item-seli" href="/services/software-development#integrasi-api">Integrasi API</a></li>
                                 </ul>
                             </li>
                             

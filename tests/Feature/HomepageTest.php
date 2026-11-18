@@ -111,6 +111,62 @@ class HomepageTest extends TestCase
         }
     }
 
+    public function test_service_detail_dropdown_links_use_registered_laravel_routes(): void
+    {
+        foreach ([
+            '/services/software-development',
+            '/services/web-programming',
+        ] as $path) {
+            $this->get($path)
+                ->assertOk()
+                ->assertSee('href="/services/detail/company-profile"', false)
+                ->assertSee('href="/services/detail/landing-page"', false)
+                ->assertSee('href="/services/detail/custom-development"', false)
+                ->assertSee('href="/services/detail/redesain-website"', false)
+                ->assertSee('href="/services/detail/perbaikan-website"', false)
+                ->assertSee('href="/services/software-development"', false)
+                ->assertDontSee('detail/software-development.html', false)
+                ->assertDontSee('detail/company-profile.html', false);
+        }
+
+        foreach ([
+            'company-profile',
+            'landing-page',
+            'custom-development',
+            'redesain-website',
+            'perbaikan-website',
+        ] as $service) {
+            $this->get('/services/detail/'.$service)->assertOk();
+        }
+
+        $this->get('/services/detail/software-development')
+            ->assertRedirect('/services/software-development');
+
+        $this->get('/services/software-development')->assertOk();
+    }
+
+    public function test_software_development_page_lists_its_services_and_consultation_action(): void
+    {
+        $response = $this->get('/services/software-development')->assertOk();
+
+        foreach ([
+            'mobile-app' => 'Aplikasi Mobile',
+            'erp' => 'Sistem Enterprise (ERP)',
+            'e-commerce' => 'E-Commerce &amp; Marketplace',
+            'edutech' => 'Edutech &amp; LMS',
+            'integrasi-api' => 'Integrasi API',
+        ] as $sectionId => $heading) {
+            $response
+                ->assertSee('id="'.$sectionId.'"', false)
+                ->assertSee($heading, false)
+                ->assertSee('href="/services/software-development#'.$sectionId.'"', false);
+        }
+
+        $response
+            ->assertSee('Konsultasi Kebutuhan')
+            ->assertSee('href="/contact"', false);
+    }
+
     public function test_legacy_software_development_link_redirects_to_the_service_page(): void
     {
         $this->get('/services/detail/software-development')

@@ -394,26 +394,26 @@
                                     <i class="fas fa-caret-right" style="font-size: .8rem; opacity: .7;"></i>
                                 </a>
                                 <ul class="dropdown-submenu-seli">
-                                    <li><a class="dropdown-item-seli" href="detail/company-profile.html">Company Profile & UMKM</a></li>
-                                    <li><a class="dropdown-item-seli" href="detail/landing-page.html">Landing Page</a></li>
-                                    <li><a class="dropdown-item-seli" href="detail/custom-development.html">Custom Development</a></li>
-                                    <li><a class="dropdown-item-seli" href="detail/redesain-website.html">Redesain Website</a></li>
-                                    <li><a class="dropdown-item-seli" href="detail/perbaikan-website.html">Perbaikan Website</a></li>
+                                    <li><a class="dropdown-item-seli" href="/services/detail/company-profile">Company Profile & UMKM</a></li>
+                                    <li><a class="dropdown-item-seli" href="/services/detail/landing-page">Landing Page</a></li>
+                                    <li><a class="dropdown-item-seli" href="/services/detail/custom-development">Custom Development</a></li>
+                                    <li><a class="dropdown-item-seli" href="/services/detail/redesain-website">Redesain Website</a></li>
+                                    <li><a class="dropdown-item-seli" href="/services/detail/perbaikan-website">Perbaikan Website</a></li>
                                 </ul>
                             </li>
                             
                             
                             <li class="dropdown-submenu-hover">
-                                <a class="dropdown-item-seli d-flex justify-content-between align-items-center" href="detail/software-development.html">
+                                <a class="dropdown-item-seli d-flex justify-content-between align-items-center" href="/services/software-development">
                                     <span><i class="fas fa-laptop-code me-2 text-muted"></i> Software Dev</span> 
                                     <i class="fas fa-caret-right" style="font-size: .8rem; opacity: .7;"></i>
                                 </a>
                                 <ul class="dropdown-submenu-seli">
-                                    <li><a class="dropdown-item-seli" href="detail/software-development.html">Aplikasi Mobile</a></li>
-                                    <li><a class="dropdown-item-seli" href="detail/software-development.html">Sistem Enterprise (ERP)</a></li>
-                                    <li><a class="dropdown-item-seli" href="detail/software-development.html">E-Commerce & Marketplace</a></li>
-                                    <li><a class="dropdown-item-seli" href="detail/software-development.html">Edutech & LMS</a></li>
-                                    <li><a class="dropdown-item-seli" href="detail/software-development.html">Integrasi API</a></li>
+                                    <li><a class="dropdown-item-seli" href="/services/software-development#mobile-app">Aplikasi Mobile</a></li>
+                                    <li><a class="dropdown-item-seli" href="/services/software-development#erp">Sistem Enterprise (ERP)</a></li>
+                                    <li><a class="dropdown-item-seli" href="/services/software-development#e-commerce">E-Commerce &amp; Marketplace</a></li>
+                                    <li><a class="dropdown-item-seli" href="/services/software-development#edutech">Edutech &amp; LMS</a></li>
+                                    <li><a class="dropdown-item-seli" href="/services/software-development#integrasi-api">Integrasi API</a></li>
                                 </ul>
                             </li>
                             
@@ -748,112 +748,80 @@ document.addEventListener('DOMContentLoaded', function() {
     </div>
 </section>
 
-<!-- Service Detail Section -->
-<section class="service-detail-section py-5">
+<section class="softdev-hero">
     <div class="container">
-        <!-- Alert Container (Global) - positioned below header -->
-        <div id="alert-container-global" class="mb-4"></div>
-        
-        <div class="row">
-            <!-- Service Content -->
-            <div class="col-lg-8">
-                <div class="service-wrapper">
-                    <!-- Service Title -->
-                    <h1 class="service-title mb-4">Software Development</h1>
+        <span class="section-badge"><i class="fas fa-laptop-code"></i> Software Development</span>
+        <h1 class="softdev-title">Aplikasi digital yang <span>menggerakkan bisnis.</span></h1>
+        <p class="softdev-intro">Dari aplikasi mobile hingga integrasi sistem, kami rancang dan bangun solusi sesuai kebutuhan operasional dan tujuan bisnis Anda.</p>
+        <a href="/contact" class="btn-seli-primary"><i class="fas fa-comments"></i> Konsultasi Kebutuhan</a>
+    </div>
+</section>
 
-                    <!-- Service Image -->
-                                        <div class="service-main-image mb-4">
-                        <img src="/seli/images/no-image.jpg" 
-                             alt="Software Development" 
-                             class="img-fluid rounded"
-                             onerror="this.src='/seli/images/no-image.jpg'">
-                    </div>
-                    
-                    <!-- Short Description -->
-                                        <div class="service-short-desc mb-4">
-                        <p class="lead text-muted">Sistem aplikasi kustom untuk mendukung dan meningkatkan efisiensi proses bisnis Anda secara menyeluruh.</p>
-                    </div>
-                    
-                    <!-- Service Description -->
-                                        <div class="service-description mb-5">
-                        <h4 class="fw-bold mb-3">Detail Layanan</h4>
-                        <div class="description-content">
-                            <p>Kami menyediakan layanan <strong>Software Development</strong> untuk menciptakan sistem aplikasi kustom yang sesuai dengan alur bisnis Anda. Mulai dari perancangan arsitektur, pengembangan fitur inti, integrasi API, hingga maintenance jangka panjang.</p><ul><li>Pembuatan Sistem Informasi (ERP, CRM)</li><li>Aplikasi Manajemen Inventory & POS</li><li>Aplikasi Desktop & Cloud-based</li><li>Maintenance & Optimasi Database</li></ul>
-                        </div>
-                    </div>
-                    
-                    <!-- Share Section -->
-                    <div class="service-share mb-5 p-4 bg-light rounded">
-                        <h6 class="fw-bold mb-3">
-                            <i class="fas fa-share-alt text-primary-custom me-2"></i>Bagikan Layanan:
-                        </h6>
-                        <div class="d-flex gap-2 flex-wrap">
-                            <a href="https://www.facebook.com/sharer/sharer.php?u=http%3A%2F%2Fselicorp.com%2Fservices%2Fsoftware-development" 
-                               target="_blank" 
-                               class="btn btn-primary btn-sm">
-                                <i class="fab fa-facebook-f me-2"></i>Facebook
-                            </a>
-                            <a href="https://wa.me/?text=Software+Development+-+http%3A%2F%2Fselicorp.com%2Fservices%2Fsoftware-development" 
-                               target="_blank" 
-                               class="btn btn-success btn-sm">
-                                <i class="fab fa-whatsapp me-2"></i>WhatsApp
-                            </a>
-                            <button onclick="copyToClipboard('software-development.html')" 
-                                    class="btn btn-secondary btn-sm">
-                                <i class="fas fa-link me-2"></i>Copy Link
-                            </button>
-                        </div>
-                    </div>
-
-                    <!-- Navigation -->
-                    <div class="service-navigation d-flex justify-content-between gap-3">
-                        <a href="/services" class="btn btn-outline-primary-custom">
-                            <i class="fas fa-arrow-left me-2"></i>Kembali ke Layanan
-                        </a>
-                    </div>
-                </div>
+<section class="softdev-services" aria-labelledby="softdev-services-title">
+    <div class="container">
+        <header class="softdev-section-heading">
+            <span class="section-badge">Solusi Kami</span>
+            <h2 id="softdev-services-title" class="section-title">Layanan Software Development</h2>
+            <p class="section-sub">Pilih layanan yang sesuai, atau konsultasikan kebutuhan khusus bersama tim kami.</p>
+        </header>
+        <div class="softdev-grid">
+            <article id="mobile-app" class="softdev-card">
+                <span class="softdev-icon"><i class="fas fa-mobile-alt" aria-hidden="true"></i></span>
+                <h3>Aplikasi Mobile</h3>
+                <p>Aplikasi Android dan iOS untuk mendekatkan layanan, produk, dan pengalaman bisnis Anda kepada pelanggan.</p>
+            </article>
+            <article id="erp" class="softdev-card">
+                <span class="softdev-icon"><i class="fas fa-chart-line" aria-hidden="true"></i></span>
+                <h3>Sistem Enterprise (ERP)</h3>
+                <p>Satukan proses operasional seperti inventori, keuangan, SDM, dan penjualan dalam sistem yang terintegrasi.</p>
+            </article>
+            <article id="e-commerce" class="softdev-card">
+                <span class="softdev-icon"><i class="fas fa-shopping-cart" aria-hidden="true"></i></span>
+                <h3>E-Commerce &amp; Marketplace</h3>
+                <p>Platform jual-beli dengan katalog, pengelolaan pesanan, pembayaran, dan kebutuhan operasional toko online.</p>
+            </article>
+            <article id="edutech" class="softdev-card">
+                <span class="softdev-icon"><i class="fas fa-graduation-cap" aria-hidden="true"></i></span>
+                <h3>Edutech &amp; LMS</h3>
+                <p>Solusi pembelajaran digital untuk mengelola materi, kelas, peserta, evaluasi, dan progres belajar.</p>
+            </article>
+            <article id="integrasi-api" class="softdev-card">
+                <span class="softdev-icon"><i class="fas fa-plug" aria-hidden="true"></i></span>
+                <h3>Integrasi API</h3>
+                <p>Hubungkan aplikasi dan layanan pihak ketiga agar data mengalir lebih konsisten dan pekerjaan lebih efisien.</p>
+            </article>
+        </div>
+        <div class="softdev-bottom-cta">
+            <div>
+                <h2>Punya kebutuhan aplikasi khusus?</h2>
+                <p>Ceritakan tantangan bisnis Anda. Kami bantu petakan solusi dan langkah pengembangannya.</p>
             </div>
-
-            <!-- Sidebar -->
-            <div class="col-lg-4">
-                <aside class="service-sidebar">
-                    <!-- CTA Widget -->
-                    <div class="sidebar-widget cta-widget p-4 text-center mb-4">
-                        <i class="fas fa-phone-alt fa-3x text-primary-custom mb-3"></i>
-                        <h5 class="fw-bold mb-3">Tertarik dengan Layanan Ini?</h5>
-                        <p class="mb-4">Hubungi kami untuk informasi lebih lanjut</p>
-                        <a href="/contact"
-                           target="_blank" 
-                           class="btn btn-primary-custom w-100">
-                            <i class="fab fa-whatsapp me-2"></i>Hubungi Kami
-                        </a>
-                    </div>
-
-                    <!-- Other Services Widget -->
-                                        <div class="sidebar-widget mb-4">
-                        <h5 class="widget-title fw-bold mb-4">
-                            <i class="fas fa-concierge-bell text-primary-custom me-2"></i>Layanan Lainnya
-                        </h5>
-                        <div class="related-services">
-                                                        <div class="service-item mb-3 pb-3 border-bottom">
-                                <h6 class="service-item-title mb-2">
-                                    <a href="/services/web-programming">
-                                        Web Programming
-                                    </a>
-                                </h6>
-                                                                <p class="text-muted small mb-0">
-                                    Pembuatan website responsif dan modern untuk memperkuat eksistensi online perusa...
-                                </p>
-                                                            </div>
-                                                    </div>
-                    </div>
-                                    </aside>
-            </div>
+            <a href="/contact" class="btn-seli-primary"><i class="fas fa-comments"></i> Konsultasi Kebutuhan</a>
         </div>
     </div>
 </section>
 
 <style>
+.softdev-hero { padding: clamp(8rem, 14vw, 11rem) 0 5rem; color: var(--soft-white); background: radial-gradient(ellipse at 85% 20%, rgba(39,216,245,.22), transparent 32%), linear-gradient(135deg, var(--midnight), var(--deep-space)); }
+.softdev-hero .container { max-width: 900px; }
+.softdev-hero .section-badge { color: var(--electric-cyan); border-color: rgba(39,216,245,.3); background: rgba(39,216,245,.08); }
+.softdev-title { max-width: 850px; margin: 1.25rem 0; color: var(--soft-white); font-size: clamp(2.6rem, 7vw, 5.5rem); font-weight: 800; line-height: 1.02; letter-spacing: -.045em; }
+.softdev-title span { color: var(--electric-cyan); }
+.softdev-intro { max-width: 650px; margin-bottom: 2rem; color: rgba(247,248,255,.8); font-size: clamp(1rem, 1.5vw, 1.2rem); line-height: 1.75; }
+.softdev-services { padding: var(--cosmic-section-space) 0; background: var(--soft-white); }
+.softdev-section-heading { max-width: 720px; margin: 0 auto 2.5rem; text-align: center; }
+.softdev-section-heading .section-title { margin: .75rem 0; }
+.softdev-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; }
+.softdev-card { scroll-margin-top: 7rem; padding: clamp(1.25rem, 3vw, 2rem); border: 1px solid var(--cosmic-line); border-radius: var(--radius-md); background: #fff; transition: transform .24s ease, border-color .24s ease, box-shadow .24s ease; }
+.softdev-card:hover { transform: translateY(-4px); border-color: rgba(118,87,255,.42); box-shadow: 0 18px 42px rgba(23,29,60,.1); }
+.softdev-icon { display: grid; width: 3rem; height: 3rem; margin-bottom: 1rem; place-items: center; border-radius: 12px; color: var(--midnight); background: var(--electric-cyan); font-size: 1.2rem; }
+.softdev-card h3 { margin-bottom: .65rem; color: var(--midnight); font-size: 1.2rem; font-weight: 750; }
+.softdev-card p { margin: 0; color: #54596d; line-height: 1.7; }
+.softdev-bottom-cta { display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; margin-top: 2rem; padding: clamp(1.5rem, 4vw, 2.5rem); border-radius: var(--radius-md); color: var(--soft-white); background: var(--deep-space); }
+.softdev-bottom-cta h2 { margin-bottom: .5rem; color: var(--soft-white); font-size: clamp(1.3rem, 3vw, 1.8rem); }
+.softdev-bottom-cta p { margin: 0; color: rgba(247,248,255,.76); }
+@media (max-width: 640px) { .softdev-grid { grid-template-columns: 1fr; } .softdev-bottom-cta { align-items: flex-start; flex-direction: column; } }
+
 /* Custom Color Variables */
 :root {
     --color-primary: #7657ff;

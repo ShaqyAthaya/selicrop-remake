@@ -361,7 +361,7 @@
 
             <!-- Mobile Toggle -->
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
-                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Buka atau tutup menu">
                 <span class="toggler-bar"></span>
                 <span class="toggler-bar"></span>
                 <span class="toggler-bar"></span>
@@ -394,7 +394,7 @@
                                     <i class="fas fa-caret-right" style="font-size: .8rem; opacity: .7;"></i>
                                 </a>
                                 <ul class="dropdown-submenu-seli">
-                                    <li><a class="dropdown-item-seli" href="/services/detail/company-profile">Company Profile & UMKM</a></li>
+                                    <li><a class="dropdown-item-seli" href="/services/detail/company-profile">Profil Perusahaan & UMKM</a></li>
                                     <li><a class="dropdown-item-seli" href="/services/detail/landing-page">Landing Page</a></li>
                                     <li><a class="dropdown-item-seli" href="/services/detail/custom-development">Custom Development</a></li>
                                     <li><a class="dropdown-item-seli" href="/services/detail/redesain-website">Redesain Website</a></li>
@@ -720,9 +720,9 @@ document.addEventListener('DOMContentLoaded', function() {
     <div class="container">
         <nav aria-label="breadcrumb">
             <ol class="breadcrumb mb-0">
-                <li class="breadcrumb-item"><a href="/">Home</a></li>
+                                <li class="breadcrumb-item"><a href="/">Beranda</a></li>
                 <li class="breadcrumb-item"><a href="/products">Produk</a></li>
-                                <li class="breadcrumb-item"><a href="/products/cat-mobile-app">Mobile App</a></li>
+                                <li class="breadcrumb-item"><a href="/products/cat-mobile-app">Aplikasi Mobile</a></li>
                                 <li class="breadcrumb-item active" aria-current="page">Aplikasi Kasir (POS) Berbasis Cloud</li>
             </ol>
         </nav>
@@ -760,7 +760,7 @@ document.addEventListener('DOMContentLoaded', function() {
                         <h6 class="fw-bold mb-2">Kategori:</h6>
                         <div class="d-flex flex-wrap gap-2">
                                                         <a href="/products/cat-mobile-app" class="category-link">
-                                Mobile App
+                                Aplikasi Mobile
                             </a>
                                                     </div>
                     </div>
@@ -1405,7 +1405,7 @@ function showAlert(type, title, message) {
         <div id="${alertId}" class="alert alert-${type} alert-dismissible fade show shadow-sm" role="alert" style="z-index: 9999;">
             <i class="fas fa-${iconClass} me-2"></i>
             <strong>${title}</strong> ${message ? '<br><small>' + message + '</small>' : ''}
-            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Tutup"></button>
         </div>
     `;
     
@@ -1794,8 +1794,6 @@ document.addEventListener('DOMContentLoaded', function() {
 
 <!-- Mirrored from http://selicorp.com/products/aplikasi-kasir-pos-berbasis-cloud by HTTrack Website Copier/3.x [XR&CO], Mon, 16 Nov 2026 08:12:17 GMT -->
 </html>
-
-
 
 
 

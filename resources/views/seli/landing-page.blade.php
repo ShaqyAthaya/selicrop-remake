@@ -361,7 +361,7 @@
 
             <!-- Mobile Toggle -->
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
-                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Buka atau tutup menu">
                 <span class="toggler-bar"></span>
                 <span class="toggler-bar"></span>
                 <span class="toggler-bar"></span>
@@ -394,7 +394,7 @@
                                     <i class="fas fa-caret-right" style="font-size: .8rem; opacity: .7;"></i>
                                 </a>
                                 <ul class="dropdown-submenu-seli">
-                                    <li><a class="dropdown-item-seli" href="/services/detail/company-profile">Company Profile & UMKM</a></li>
+                                    <li><a class="dropdown-item-seli" href="/services/detail/company-profile">Profil Perusahaan & UMKM</a></li>
                                     <li><a class="dropdown-item-seli" href="/services/detail/landing-page">Landing Page</a></li>
                                     <li><a class="dropdown-item-seli" href="/services/detail/custom-development">Custom Development</a></li>
                                     <li><a class="dropdown-item-seli" href="/services/detail/redesain-website">Redesain Website</a></li>
@@ -738,10 +738,10 @@ document.addEventListener('DOMContentLoaded', function() {
     <div class="row g-4 justify-content-center mt-2">
                         <div class="col-lg-4">
             <div class="pricing-card-custom h-100 d-flex flex-column">
-                <div class="pricing-header-blue">Diskon 300.000</div>
+                <div class="pricing-header-blue">Potongan Rp 300.000</div>
                 <div class="pricing-body flex-grow-1 d-flex flex-column">
                     <h5 class="pricing-title text-center mt-3 mb-4" style="color: #7657ff; font-weight: 700; font-size: 1.1rem; height: 40px;">
-                        Landingpage Non Hosting
+                        Landing Page Tanpa Hosting
                     </h5>
                     <div class="text-center mb-4">
                         <div class="text-muted" style="text-decoration: line-through; font-size: .9rem;">Rp 1,2jt</div>
@@ -749,20 +749,20 @@ document.addEventListener('DOMContentLoaded', function() {
                         <div class="text-muted mt-1" style="font-size: .75rem;">*Rp 0 / Tahun</div>
                     </div>
                     <ul class="pricing-features list-unstyled text-center mb-4 flex-grow-1" style="font-size: .85rem; color: #555;">
-                                                    <li class="mb-2">GARANSI Selamanya</li>
-                                                    <li class="mb-2">Pengerjaan 7 - 14 Hari</li>
+                                                    <li class="mb-2">Garansi seumur hidup</li>
+                                                    <li class="mb-2">Waktu pengerjaan 7–14 hari</li>
                                                     <li class="mb-2">Tanpa Domain</li>
                                                     <li class="mb-2">Tanpa Email Bisnis</li>
                                                     <li class="mb-2">Tanpa Hosting</li>
-                                                    <li class="mb-2">Custom Elementor Template</li>
-                                                    <li class="mb-2">Mobile Friendly</li>
-                                                    <li class="mb-2">Dibantu Pembuatan 1 Halaman</li>
+                                                    <li class="mb-2">Templat Elementor khusus</li>
+                                                    <li class="mb-2">Ramah perangkat seluler</li>
+                                                    <li class="mb-2">Bantuan pembuatan 1 halaman</li>
                                                     <li class="mb-2">Halaman Tambahan Rp 150.000 / Halaman</li>
-                                                    <li class="mb-2">Tidak Bisa Menambahkan Halaman Sendiri</li>
-                                                    <li class="mb-2">Menggunakan Wordpress</li>
-                                                    <li class="mb-2">Bonus Click to Whatsapp</li>
-                                                    <li class="mb-2">Tanpa Akses Admin Panel</li>
-                                                    <li class="mb-2">Cocok untuk promosi budget terbatas.</li>
+                                                    <li class="mb-2">Tidak dapat menambahkan halaman sendiri</li>
+                                                    <li class="mb-2">Menggunakan WordPress</li>
+                                                    <li class="mb-2">Bonus tombol WhatsApp</li>
+                                                    <li class="mb-2">Tanpa akses panel admin</li>
+                                                    <li class="mb-2">Cocok untuk promosi dengan anggaran terbatas.</li>
                                             </ul>
                     <div class="text-center mt-auto">
                         <a href="/contact" target="_blank" class="btn fw-bold w-100 rounded-pill py-2 text-white" style="background-color: #7657ff; border-color: #7657ff;">PESAN SEKARANG</a>
@@ -772,7 +772,7 @@ document.addEventListener('DOMContentLoaded', function() {
         </div>
                 <div class="col-lg-4">
             <div class="pricing-card-custom h-100 d-flex flex-column">
-                <div class="pricing-header-blue">Diskon 300.000</div>
+                <div class="pricing-header-blue">Potongan Rp 300.000</div>
                 <div class="pricing-body flex-grow-1 d-flex flex-column">
                     <h5 class="pricing-title text-center mt-3 mb-4" style="color: #7657ff; font-weight: 700; font-size: 1.1rem; height: 40px;">
                         WP Landing Page
@@ -783,20 +783,20 @@ document.addEventListener('DOMContentLoaded', function() {
                         <div class="text-muted mt-1" style="font-size: .75rem;">*Rp 500rb / Tahun</div>
                     </div>
                     <ul class="pricing-features list-unstyled text-center mb-4 flex-grow-1" style="font-size: .85rem; color: #555;">
-                                                    <li class="mb-2">GARANSI Selamanya</li>
-                                                    <li class="mb-2">Pengerjaan 7 - 14 Hari</li>
+                                                    <li class="mb-2">Garansi seumur hidup</li>
+                                                    <li class="mb-2">Waktu pengerjaan 7–14 hari</li>
                                                     <li class="mb-2">Gratis Domain .com</li>
                                                     <li class="mb-2">Tanpa Email Bisnis</li>
-                                                    <li class="mb-2">Shared Storage</li>
-                                                    <li class="mb-2">Custom Elementor Template</li>
-                                                    <li class="mb-2">Mobile Friendly</li>
-                                                    <li class="mb-2">Dibantu Pembuatan 1 Halaman</li>
+                                                    <li class="mb-2">Penyimpanan Bersama</li>
+                                                    <li class="mb-2">Templat Elementor khusus</li>
+                                                    <li class="mb-2">Ramah perangkat seluler</li>
+                                                    <li class="mb-2">Bantuan pembuatan 1 halaman</li>
                                                     <li class="mb-2">Halaman Tambahan Rp 150.000 / Halaman</li>
-                                                    <li class="mb-2">Tidak Bisa Menambahkan Halaman Sendiri</li>
-                                                    <li class="mb-2">Menggunakan Wordpress</li>
-                                                    <li class="mb-2">Bonus Click to Whatsapp</li>
-                                                    <li class="mb-2">Tanpa Akses Admin Panel</li>
-                                                    <li class="mb-2">Cocok untuk promosi budget terbatas.</li>
+                                                    <li class="mb-2">Tidak dapat menambahkan halaman sendiri</li>
+                                                    <li class="mb-2">Menggunakan WordPress</li>
+                                                    <li class="mb-2">Bonus tombol WhatsApp</li>
+                                                    <li class="mb-2">Tanpa akses panel admin</li>
+                                                    <li class="mb-2">Cocok untuk promosi dengan anggaran terbatas.</li>
                                             </ul>
                     <div class="text-center mt-auto">
                         <a href="/contact" target="_blank" class="btn fw-bold w-100 rounded-pill py-2 text-white" style="background-color: #7657ff; border-color: #7657ff;">PESAN SEKARANG</a>
@@ -817,20 +817,20 @@ document.addEventListener('DOMContentLoaded', function() {
                         <div class="text-muted mt-1" style="font-size: .75rem;">*Rp 850rb / Tahun</div>
                     </div>
                     <ul class="pricing-features list-unstyled text-center mb-4 flex-grow-1" style="font-size: .85rem; color: #555;">
-                                                    <li class="mb-2">GARANSI Selamanya</li>
-                                                    <li class="mb-2">Pengerjaan 7 - 14 Hari</li>
+                                                    <li class="mb-2">Garansi seumur hidup</li>
+                                                    <li class="mb-2">Waktu pengerjaan 7–14 hari</li>
                                                     <li class="mb-2">Gratis Domain .com</li>
-                                                    <li class="mb-2">1 Email Bisnis</li>
+                                                    <li class="mb-2">1 Akun Email Bisnis</li>
                                                     <li class="mb-2">SSD Diskspace 10GB</li>
-                                                    <li class="mb-2">Custom Elementor Template</li>
-                                                    <li class="mb-2">Mobile Friendly</li>
-                                                    <li class="mb-2">Dibantu Pembuatan 1 Halaman</li>
+                                                    <li class="mb-2">Templat Elementor khusus</li>
+                                                    <li class="mb-2">Ramah perangkat seluler</li>
+                                                    <li class="mb-2">Bantuan pembuatan 1 halaman</li>
                                                     <li class="mb-2">Halaman Tambahan Rp 150.000 / Halaman</li>
-                                                    <li class="mb-2">Bisa Menambahkan Halaman Sendiri</li>
-                                                    <li class="mb-2">Menggunakan Wordpress</li>
-                                                    <li class="mb-2">Bonus Click to Whatsapp</li>
-                                                    <li class="mb-2">Full Akses Admin Panel</li>
-                                                    <li class="mb-2">Cocok untuk promosi budget terbatas.</li>
+                                                    <li class="mb-2">Dapat menambahkan halaman sendiri</li>
+                                                    <li class="mb-2">Menggunakan WordPress</li>
+                                                    <li class="mb-2">Bonus tombol WhatsApp</li>
+                                                    <li class="mb-2">Akses penuh ke panel admin</li>
+                                                    <li class="mb-2">Cocok untuk promosi dengan anggaran terbatas.</li>
                                             </ul>
                     <div class="text-center mt-auto">
                         <a href="/contact" target="_blank" class="btn fw-bold w-100 rounded-pill py-2 text-white" style="background-color: #7657ff; border-color: #7657ff;">PESAN SEKARANG</a>
@@ -1194,7 +1194,6 @@ document.addEventListener('DOMContentLoaded', function() {
 
 <!-- Mirrored from http://selicorp.com/services/detail/landing-page by HTTrack Website Copier/3.x [XR&CO], Mon, 16 Nov 2026 08:06:54 GMT -->
 </html>
-
 
 
 

@@ -361,7 +361,7 @@
 
             <!-- Mobile Toggle -->
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
-                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Buka atau tutup menu">
                 <span class="toggler-bar"></span>
                 <span class="toggler-bar"></span>
                 <span class="toggler-bar"></span>
@@ -394,7 +394,7 @@
                                     <i class="fas fa-caret-right" style="font-size: .8rem; opacity: .7;"></i>
                                 </a>
                                 <ul class="dropdown-submenu-seli">
-                                    <li><a class="dropdown-item-seli" href="/services/detail/company-profile">Company Profile & UMKM</a></li>
+                                    <li><a class="dropdown-item-seli" href="/services/detail/company-profile">Profil Perusahaan & UMKM</a></li>
                                     <li><a class="dropdown-item-seli" href="/services/detail/landing-page">Landing Page</a></li>
                                     <li><a class="dropdown-item-seli" href="/services/detail/custom-development">Custom Development</a></li>
                                     <li><a class="dropdown-item-seli" href="/services/detail/redesain-website">Redesain Website</a></li>
@@ -722,7 +722,7 @@ document.addEventListener('DOMContentLoaded', function() {
             <a href="/services" class="text-white text-decoration-none"><i class="fas fa-arrow-left me-2"></i> Kembali ke Layanan</a>
         </div>
         <h1 class="section-title text-white mb-3">
-             Jasa Perbaikan Website
+             Layanan Perbaikan Website
                     </h1>
         <p class="lead text-white-50 mb-0">Solusi terbaik untuk kebutuhan transformasi digital bisnis Anda.</p>
     </div>
@@ -733,7 +733,7 @@ document.addEventListener('DOMContentLoaded', function() {
 <div class="container">
 
     <div class="text-center mb-5">
-        <p class="section-sub mx-auto" style="max-width: 800px;">Solusi teknis untuk mengatasi berbagai permasalahan pada website yang terkena retas (hack), tidak bisa diakses, blank white page, internal server error, hingga kendala database.</p>
+        <p class="section-sub mx-auto" style="max-width: 800px;">Kami membantu menangani website yang diretas, tidak dapat diakses, menampilkan halaman kosong atau server error, serta mengalami kendala database.</p>
     </div>
     <div class="row g-4 justify-content-center">
                         <div class="col-lg-4">
@@ -743,7 +743,7 @@ document.addEventListener('DOMContentLoaded', function() {
                 </div>
                 <div class="pricing-body flex-grow-1 d-flex flex-column">
                     <h5 class="pricing-title text-center mt-2 mb-4" style="color: #171d3c; font-weight: 700; font-size: 1.1rem; height: 40px;">
-                        Perbaikan Website Wordpress
+                        Perbaikan Website WordPress
                     </h5>
                     <div class="text-center mb-4">
                         <div style="font-size: 2.2rem; font-weight: 900; color: #7657ff; line-height: 1;">
@@ -751,9 +751,9 @@ document.addEventListener('DOMContentLoaded', function() {
                                                     </div>
                     </div>
                     <ul class="pricing-features list-unstyled text-center mb-4 flex-grow-1" style="font-size: .85rem; color: #555;">
-                                                    <li class="mb-2">Solusi website hack</li>
-                                                    <li class="mb-2">Atasi blank white page</li>
-                                                    <li class="mb-2">Perbaiki error CMS</li>
+                                                    <li class="mb-2">Penanganan website yang diretas</li>
+                                                    <li class="mb-2">Perbaikan halaman kosong</li>
+                                                    <li class="mb-2">Perbaikan error CMS</li>
                                             </ul>
                     <div class="text-center mt-auto">
                         <a href="/contact" target="_blank" class="btn fw-bold w-100 rounded-pill py-2 text-white" style="background-color: #7657ff; border-color: #7657ff;">KONSULTASI</a>
@@ -778,7 +778,7 @@ document.addEventListener('DOMContentLoaded', function() {
                     <ul class="pricing-features list-unstyled text-center mb-4 flex-grow-1" style="font-size: .85rem; color: #555;">
                                                     <li class="mb-2">Solusi tidak bisa diakses</li>
                                                     <li class="mb-2">Perbaikan struktur HTML</li>
-                                                    <li class="mb-2">Upload ulang ke hosting</li>
+                                                    <li class="mb-2">Unggah ulang ke hosting</li>
                                             </ul>
                     <div class="text-center mt-auto">
                         <a href="/contact" target="_blank" class="btn fw-bold w-100 rounded-pill py-2 text-white" style="background-color: #7657ff; border-color: #7657ff;">KONSULTASI</a>
@@ -1168,7 +1168,6 @@ document.addEventListener('DOMContentLoaded', function() {
 
 <!-- Mirrored from http://selicorp.com/services/detail/perbaikan-website by HTTrack Website Copier/3.x [XR&CO], Mon, 16 Nov 2026 08:06:55 GMT -->
 </html>
-
 
 
 

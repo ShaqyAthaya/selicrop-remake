@@ -361,7 +361,7 @@
 
             <!-- Mobile Toggle -->
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
-                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Buka atau tutup menu">
                 <span class="toggler-bar"></span>
                 <span class="toggler-bar"></span>
                 <span class="toggler-bar"></span>
@@ -394,7 +394,7 @@
                                     <i class="fas fa-caret-right" style="font-size: .8rem; opacity: .7;"></i>
                                 </a>
                                 <ul class="dropdown-submenu-seli">
-                                    <li><a class="dropdown-item-seli" href="/services/detail/company-profile">Company Profile & UMKM</a></li>
+                                    <li><a class="dropdown-item-seli" href="/services/detail/company-profile">Profil Perusahaan & UMKM</a></li>
                                     <li><a class="dropdown-item-seli" href="/services/detail/landing-page">Landing Page</a></li>
                                     <li><a class="dropdown-item-seli" href="/services/detail/custom-development">Custom Development</a></li>
                                     <li><a class="dropdown-item-seli" href="/services/detail/redesain-website">Redesain Website</a></li>
@@ -720,7 +720,7 @@ document.addEventListener('DOMContentLoaded', function() {
     <div class="container">
         <nav aria-label="breadcrumb">
             <ol class="breadcrumb mb-0">
-                <li class="breadcrumb-item"><a href="/">Home</a></li>
+                                <li class="breadcrumb-item"><a href="/">Beranda</a></li>
                 <li class="breadcrumb-item"><a href="/blogs">Blog</a></li>
                                 <li class="breadcrumb-item">
                     <a href="category/teknologi">
@@ -809,7 +809,7 @@ document.addEventListener('DOMContentLoaded', function() {
                             </a>
                             <button onclick="copyToClipboard('pentingnya-website-responsif-di-tahun-ini.html')" 
                                     class="btn btn-secondary btn-sm">
-                                <i class="fas fa-link me-2"></i>Copy Link
+                                <i class="fas fa-link me-2"></i>Salin Tautan
                             </button>
                         </div>
                     </div>
@@ -1376,7 +1376,7 @@ function showAlert(type, title, message) {
         <div id="${alertId}" class="alert alert-${type} alert-dismissible fade show shadow-sm" role="alert" style="z-index: 9999;">
             <i class="fas fa-${iconClass} me-2"></i>
             <strong>${title}</strong> ${message ? '<br><small>' + message + '</small>' : ''}
-            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Tutup"></button>
         </div>
     `;
     
@@ -1733,8 +1733,6 @@ document.addEventListener('DOMContentLoaded', function() {
 
 <!-- Mirrored from http://selicorp.com/blogs/pentingnya-website-responsif-di-tahun-ini by HTTrack Website Copier/3.x [XR&CO], Mon, 16 Nov 2026 08:12:16 GMT -->
 </html>
-
-
 
 
 

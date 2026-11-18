@@ -361,7 +361,7 @@
 
             <!-- Mobile Toggle -->
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
-                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Buka atau tutup menu">
                 <span class="toggler-bar"></span>
                 <span class="toggler-bar"></span>
                 <span class="toggler-bar"></span>
@@ -394,7 +394,7 @@
                                     <i class="fas fa-caret-right" style="font-size: .8rem; opacity: .7;"></i>
                                 </a>
                                 <ul class="dropdown-submenu-seli">
-                                    <li><a class="dropdown-item-seli" href="/services/detail/company-profile">Company Profile & UMKM</a></li>
+                                    <li><a class="dropdown-item-seli" href="/services/detail/company-profile">Profil Perusahaan & UMKM</a></li>
                                     <li><a class="dropdown-item-seli" href="/services/detail/landing-page">Landing Page</a></li>
                                     <li><a class="dropdown-item-seli" href="/services/detail/custom-development">Custom Development</a></li>
                                     <li><a class="dropdown-item-seli" href="/services/detail/redesain-website">Redesain Website</a></li>
@@ -722,7 +722,7 @@ document.addEventListener('DOMContentLoaded', function() {
             <a href="/services" class="text-white text-decoration-none"><i class="fas fa-arrow-left me-2"></i> Kembali ke Layanan</a>
         </div>
         <h1 class="section-title text-white mb-3">
-             Jasa Pembuatan Website Company Profile & UMKM
+             Jasa Pembuatan Website Profil Perusahaan & UMKM
                     </h1>
         <p class="lead text-white-50 mb-0">Solusi terbaik untuk kebutuhan transformasi digital bisnis Anda.</p>
     </div>
@@ -733,7 +733,7 @@ document.addEventListener('DOMContentLoaded', function() {
 <div class="container">
 
     <div class="text-center mb-5">
-        <p class="section-sub mx-auto" style="max-width: 800px;">Layanan ini ditujukan untuk membuat website profil perusahaan, bisnis, maupun UMKM yang bertindak sebagai media promosi online. Pembuatan website ini bertujuan untuk memperluas pangsa pasar dan meningkatkan citra perusahaan di dunia digital.</p>
+        <p class="section-sub mx-auto" style="max-width: 800px;">Layanan ini membantu perusahaan, bisnis, dan UMKM membangun website profil sebagai media promosi digital, memperluas jangkauan pasar, serta memperkuat citra usaha.</p>
     </div>
     <div class="row g-4 justify-content-center">
                         <div class="col-lg-4 col-md-6">
@@ -751,7 +751,7 @@ document.addEventListener('DOMContentLoaded', function() {
                     <ul class="pricing-features list-unstyled text-center mb-4 flex-grow-1" style="font-size: .85rem; color: #555;">
                                                     <li class="mb-2">Pembuatan berbasis HTML</li>
                                                     <li class="mb-2">1 Halaman</li>
-                                                    <li class="mb-2">Share Hosting</li>
+                                                    <li class="mb-2">Hosting Bersama</li>
                                                     <li class="mb-2">Desain Responsif</li>
                                                     <li class="mb-2">Optimasi Dasar</li>
                                             </ul>
@@ -776,7 +776,7 @@ document.addEventListener('DOMContentLoaded', function() {
                     <ul class="pricing-features list-unstyled text-center mb-4 flex-grow-1" style="font-size: .85rem; color: #555;">
                                                     <li class="mb-2">Pembuatan berbasis HTML</li>
                                                     <li class="mb-2">3 Halaman</li>
-                                                    <li class="mb-2">Share Hosting</li>
+                                                    <li class="mb-2">Hosting Bersama</li>
                                                     <li class="mb-2">Desain Responsif</li>
                                                     <li class="mb-2">Optimasi Dasar</li>
                                             </ul>
@@ -853,7 +853,7 @@ document.addEventListener('DOMContentLoaded', function() {
                                                     <li class="mb-2">Dedicated Server</li>
                                                     <li class="mb-2">Template Premium</li>
                                                     <li class="mb-2">Desain Eksklusif</li>
-                                                    <li class="mb-2">Prioritas Support</li>
+                                                    <li class="mb-2">Dukungan Prioritas</li>
                                             </ul>
                     <div class="text-center mt-auto">
                         <a href="/contact" target="_blank" class="btn fw-bold w-100 rounded-pill py-2 text-white" style="background-color: #7657ff; border-color: #7657ff;">PESAN SEKARANG</a>

@@ -6,15 +6,15 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Jasa Pembuatan Website Profesional &amp; Software House Indonesia - SELI</title>
-    <meta name="description" content="PT Semanggi Lentera Indonesia adalah software house Indonesia yang menyediakan jasa pembuatan website profesional, aplikasi custom, dan sistem informasi untuk bisnis Anda.">
+    <title>Jasa Pengembangan Website dan Software - SELICORP</title>
+    <meta name="description" content="PT Semanggi Lentera Indonesia menyediakan layanan pengembangan website, aplikasi, dan sistem informasi untuk mendukung kebutuhan bisnis Anda.">
     <link rel="icon" href="/seli/favicon.ico" type="image/x-icon">
     <link rel="canonical" href="/">
 
     <!-- Open Graph / Social Sharing -->
     <meta property="og:type" content="website">
-    <meta property="og:title" content="Jasa Pembuatan Website Profesional &amp; Software House Indonesia - SELI">
-    <meta property="og:description" content="PT Semanggi Lentera Indonesia adalah software house Indonesia yang menyediakan jasa pembuatan website profesional, aplikasi custom, dan sistem informasi untuk bisnis Anda.">
+    <meta property="og:title" content="Jasa Pengembangan Website dan Software - SELICORP">
+    <meta property="og:description" content="PT Semanggi Lentera Indonesia menyediakan layanan pengembangan website, aplikasi, dan sistem informasi untuk mendukung kebutuhan bisnis Anda.">
     <meta property="og:url" content="index.html">
     <meta property="og:image" content="images/logo.png">
     <meta name="twitter:card" content="summary_large_image">
@@ -361,7 +361,7 @@
 
             <!-- Mobile Toggle -->
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
-                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Buka atau tutup menu">
                 <span class="toggler-bar"></span>
                 <span class="toggler-bar"></span>
                 <span class="toggler-bar"></span>
@@ -394,7 +394,7 @@
                                     <i class="fas fa-caret-right" style="font-size: .8rem; opacity: .7;"></i>
                                 </a>
                                 <ul class="dropdown-submenu-seli">
-                                    <li><a class="dropdown-item-seli" href="/services/detail/company-profile">Company Profile & UMKM</a></li>
+                                    <li><a class="dropdown-item-seli" href="/services/detail/company-profile">Profil Perusahaan & UMKM</a></li>
                                     <li><a class="dropdown-item-seli" href="/services/detail/landing-page">Landing Page</a></li>
                                     <li><a class="dropdown-item-seli" href="/services/detail/custom-development">Custom Development</a></li>
                                     <li><a class="dropdown-item-seli" href="/services/detail/redesain-website">Redesain Website</a></li>
@@ -709,9 +709,9 @@ body {
     <div class="container hero-container">
         <div class="row align-items-center min-vh-hero">
             <div class="col-lg-6 hero-text">
-                <div class="section-badge reveal"><i class="fas fa-bolt"></i> Software House Indonesia</div>
+                <div class="section-badge reveal"><i class="fas fa-bolt"></i>Software House Indonesia</div>
                 <h1 class="hero-title reveal">
-                    We Build Your <span>Digital</span> Universe.
+                    Wujudkan Gagasan <span>Digital</span> Anda.
                 </h1>
                 <p class="hero-sub reveal">
                     PT Semanggi Lentera Indonesia menyediakan pengembangan website, aplikasi, dan sistem enterprise untuk kebutuhan bisnis.
@@ -759,9 +759,9 @@ body {
 <section id="layanan" class="section-layanan">
     <div class="container">
         <div class="text-center mb-5">
-                <div class="section-badge reveal"><i class="fas fa-cogs"></i> What We Build</div>
-                <h2 class="section-title reveal text-center">One Partner. Endless <span>Digital Possibilities.</span></h2>
-            <p class="section-sub reveal">Kami membantu bisnis berkembang melalui layanan pembuatan website company profile, aplikasi berbasis web, dan sistem custom sesuai kebutuhan.</p>
+                <div class="section-badge reveal"><i class="fas fa-cogs"></i> Solusi yang Kami Kembangkan</div>
+                <h2 class="section-title reveal text-center">Satu Mitra, Beragam <span>Solusi Digital.</span></h2>
+            <p class="section-sub reveal">Kami mendukung pertumbuhan bisnis melalui pembuatan website profil perusahaan, aplikasi web, dan sistem khusus sesuai kebutuhan.</p>
         </div>
         <div class="row g-4 justify-content-center">
             <div class="col-lg-6 col-md-6 reveal">
@@ -789,8 +789,8 @@ body {
 <section class="section-keunggulan">
     <div class="container">
         <div class="text-center mb-5">
-            <div class="section-badge reveal"><i class="fas fa-trophy"></i> Why SELICORP</div>
-            <h2 class="section-title reveal">Dibangun untuk kebutuhan <span>bisnis Anda.</span></h2>
+                <div class="section-badge reveal"><i class="fas fa-trophy"></i> Mengapa Memilih SELICORP</div>
+            <h2 class="section-title reveal">Keunggulan <span>Web Developer </span>Kami.</h2>
         </div>
         <div class="row g-4">
                                     <div class="col-lg-3 col-md-6 reveal" data-delay="0">
@@ -806,14 +806,14 @@ body {
                     <div class="advantage-number">02</div>
                     <div class="advantage-icon"><i class="fas fa-shield-alt"></i></div>
                     <h5 class="advantage-title">Kode Berkualitas</h5>
-                    <p class="advantage-desc">Standar tinggi dalam setiap baris kode untuk performa, keamanan, dan skalabilitas.</p>
+                    <p class="advantage-desc">Standar tinggi dalam setiap baris kode untuk kinerja, keamanan, dan kemudahan pengembangan.</p>
                 </div>
             </div>
                         <div class="col-lg-3 col-md-6 reveal" data-delay="200">
                 <div class="advantage-card">
                     <div class="advantage-number">03</div>
                     <div class="advantage-icon"><i class="fas fa-headset"></i></div>
-                    <h5 class="advantage-title">Support 24/7</h5>
+                <h5 class="advantage-title">Dukungan 24/7</h5>
                     <p class="advantage-desc">Tim kami siap membantu kapan saja setelah sistem diluncurkan.</p>
                 </div>
             </div>
@@ -833,7 +833,7 @@ body {
 <section class="section-proses">
     <div class="container">
         <div class="text-center mb-5">
-            <div class="section-badge reveal"><i class="fas fa-map-signs"></i> Our Process</div>
+            <div class="section-badge reveal"><i class="fas fa-map-signs"></i> Tahapan Kerja Kami</div>
             <h2 class="section-title reveal">Dari konsultasi hingga <span>peluncuran.</span></h2>
         </div>
         <div class="proses-steps">
@@ -844,7 +844,7 @@ body {
                 </div>
                 <div class="step-num">01</div>
                 <h6 class="step-title">Konsultasi</h6>
-                <p class="step-desc">Ceritakan kebutuhan Anda. Kami dengarkan dan analisa dengan seksama.</p>
+                <p class="step-desc">Sampaikan kebutuhan Anda. Kami akan mendengarkan dan menganalisisnya dengan saksama.</p>
             </div>
                         <div class="proses-step reveal" data-delay="120">
                 <div class="step-connector show"></div>
@@ -853,7 +853,7 @@ body {
                 </div>
                 <div class="step-num">02</div>
                 <h6 class="step-title">Penawaran</h6>
-                <p class="step-desc">Proposal dan estimasi biaya yang transparan dan kompetitif.</p>
+                <p class="step-desc">Kami menyusun proposal dan perkiraan biaya secara transparan dan kompetitif.</p>
             </div>
                         <div class="proses-step reveal" data-delay="240">
                 <div class="step-connector show"></div>
@@ -871,7 +871,7 @@ body {
                 </div>
                 <div class="step-num">04</div>
                 <h6 class="step-title">Peluncuran</h6>
-                <p class="step-desc">Testing, penyerahan, dan dukungan purna jual yang berkelanjutan.</p>
+                <p class="step-desc">Pengujian, serah terima, dan dukungan purnajual berkelanjutan.</p>
             </div>
                     </div>
     </div>
@@ -882,7 +882,7 @@ body {
     <div class="container">
         <div class="row align-items-center g-5">
             <div class="col-lg-4 reveal-left">
-                <div class="section-badge"><i class="fas fa-question-circle"></i> FAQ</div>
+                <div class="section-badge"><i class="fas fa-question-circle"></i> Pertanyaan Umum</div>
                 <h2 class="section-title mt-2">Pertanyaan Seputar <span>Pembuatan Website</span></h2>
                 <p class="section-sub text-start mt-3">Temukan jawaban atas pertanyaan yang sering diajukan seputar layanan jasa pembuatan website dan aplikasi kami.</p>
                 <a href="/contact" class="btn-seli-primary mt-4 d-inline-flex">
@@ -898,7 +898,7 @@ body {
                             <span class="faq-icon"><i class="fas fa-plus"></i></span>
                         </button>
                         <div id="faq0" class="collapse show">
-                            <div class="faq-answer">Tergantung kompleksitasnya. Website umumnya 2-4 minggu, sedangkan sistem enterprise bisa 1-3 bulan.</div>
+                            <div class="faq-answer">Durasi pengerjaan bergantung pada kompleksitas. Website umumnya selesai dalam 2–4 minggu, sedangkan sistem enterprise dapat memerlukan 1–3 bulan.</div>
                         </div>
                     </div>
                                         <div class="faq-item">
@@ -908,17 +908,17 @@ body {
                             <span class="faq-icon"><i class="fas fa-plus"></i></span>
                         </button>
                         <div id="faq1" class="collapse ">
-                            <div class="faq-answer">Biaya utama adalah pembuatan. Untuk hosting dan domain ada biaya perpanjangan tahunan, serta maintenance jika diperlukan.</div>
+                            <div class="faq-answer">Biaya utama mencakup pembuatan. Hosting dan domain memiliki biaya perpanjangan tahunan. Pemeliharaan dapat dikenakan biaya terpisah sesuai kebutuhan.</div>
                         </div>
                     </div>
                                         <div class="faq-item">
                         <button class="faq-question collapsed" type="button"
                                 data-bs-toggle="collapse" data-bs-target="#faq2">
-                            Apakah sistem bisa di-custom sepenuhnya?
+                            Apakah sistem dapat disesuaikan sepenuhnya?
                             <span class="faq-icon"><i class="fas fa-plus"></i></span>
                         </button>
                         <div id="faq2" class="collapse ">
-                            <div class="faq-answer">Tentu! Kami spesialis custom software. Sistem kami buat 100% mengikuti alur kerja bisnis Anda dari awal.</div>
+                            <div class="faq-answer">Tentu. Kami mengembangkan software khusus yang disesuaikan dengan alur kerja bisnis Anda.</div>
                         </div>
                     </div>
                                         <div class="faq-item">
@@ -928,7 +928,7 @@ body {
                             <span class="faq-icon"><i class="fas fa-plus"></i></span>
                         </button>
                         <div id="faq3" class="collapse ">
-                            <div class="faq-answer">Kami menggunakan teknologi modern: Laravel, React, Vue.js, Flutter, dan berbagai stack lain sesuai kebutuhan proyek.</div>
+                            <div class="faq-answer">Kami menggunakan teknologi seperti Laravel, React, Vue.js, dan Flutter sesuai kebutuhan proyek.</div>
                         </div>
                     </div>
                                     </div>
@@ -946,7 +946,7 @@ body {
             <i class="fas fa-rocket"></i> Mari Mulai
         </div>
         <h2 class="fw-800 text-white reveal" style="font-size:clamp(1.8rem,4vw,2.8rem);font-weight:800;">
-            Ready to Launch Your Next Big Idea?
+            Siap Mewujudkan Gagasan Besar Anda?
         </h2>
         <p class="reveal" style="color:rgba(255,255,255,.8);font-size:1.1rem;max-width:500px;margin:0 auto 2rem;">
             Konsultasikan kebutuhan IT Anda sekarang, gratis dan tanpa kewajiban.

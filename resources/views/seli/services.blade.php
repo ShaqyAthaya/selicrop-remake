@@ -361,7 +361,7 @@
 
             <!-- Mobile Toggle -->
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
-                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Buka atau tutup menu">
                 <span class="toggler-bar"></span>
                 <span class="toggler-bar"></span>
                 <span class="toggler-bar"></span>
@@ -394,7 +394,7 @@
                                     <i class="fas fa-caret-right" style="font-size: .8rem; opacity: .7;"></i>
                                 </a>
                                 <ul class="dropdown-submenu-seli">
-                                    <li><a class="dropdown-item-seli" href="/services/detail/company-profile">Company Profile & UMKM</a></li>
+                                    <li><a class="dropdown-item-seli" href="/services/detail/company-profile">Profil Perusahaan & UMKM</a></li>
                                     <li><a class="dropdown-item-seli" href="/services/detail/landing-page">Landing Page</a></li>
                                     <li><a class="dropdown-item-seli" href="/services/detail/custom-development">Custom Development</a></li>
                                     <li><a class="dropdown-item-seli" href="/services/detail/redesain-website">Redesain Website</a></li>
@@ -720,7 +720,7 @@ document.addEventListener('DOMContentLoaded', function() {
     <div class="container text-center">
         <div class="section-badge mb-3"><i class="fas fa-concierge-bell"></i> Layanan Kami</div>
         <h1 class="section-title text-white mb-3">Solusi Digital <span style="color:#c6b5ff;">Terpercaya</span></h1>
-        <p class="lead text-white-50 mb-0">Dua pilar keahlian kami sebagai software house: jasa pembuatan website SEO friendly dan jasa pembuatan aplikasi custom untuk bisnis Anda.</p>
+        <p class="lead text-white-50 mb-0">Kami menyediakan dua layanan utama: pembuatan website yang ramah SEO dan pengembangan aplikasi khusus untuk bisnis Anda.</p>
     </div>
     <div class="svc-hero-wave"><svg viewBox="0 0 1440 60" preserveAspectRatio="none"><path d="M0,60 C360,0 1080,0 1440,60 L1440,60 L0,60 Z" fill="#f7f8ff"/></svg></div>
 </section>
@@ -734,14 +734,14 @@ document.addEventListener('DOMContentLoaded', function() {
             <div class="pillar-card h-100" id="pillar-softdev">
                 <div class="pillar-icon" style="background:linear-gradient(135deg,#27d8f5,#326bff);"><i class="fas fa-laptop-code"></i></div>
                 <h3 class="pillar-title">Software Development</h3>
-                <p class="pillar-desc">Pembuatan aplikasi custom untuk memecahkan masalah bisnis â€” dari sistem HR, payroll, POS, hingga marketplace & edutech.</p>
+                <p class="pillar-desc">Pengembangan aplikasi khusus untuk mendukung kebutuhan bisnis, mulai dari sistem SDM, penggajian, POS, hingga marketplace dan edutech.</p>
                 <ul class="pillar-features">
                     <li><i class="fas fa-check-circle"></i> Aplikasi Mobile (Android/iOS)</li>
                     <li><i class="fas fa-check-circle"></i> Sistem ERP & HRM</li>
-                    <li><i class="fas fa-check-circle"></i> Integrasi API & Payment Gateway</li>
-                    <li><i class="fas fa-check-circle"></i> UI/UX Design dari Figma</li>
+                    <li><i class="fas fa-check-circle"></i> Integrasi API dan payment gateway</li>
+                    <li><i class="fas fa-check-circle"></i> Desain UI/UX dari Figma</li>
                 </ul>
-                <a href="#section-softdev" class="btn-seli-primary mt-auto"><i class="fas fa-arrow-down"></i> Lihat Detail</a>
+                <a href="#section-softdev" class="btn-seli-primary mt-auto"><i class="fas fa-arrow-down"></i> Lihat Rincian</a>
             </div>
         </div>
         
@@ -749,14 +749,14 @@ document.addEventListener('DOMContentLoaded', function() {
             <div class="pillar-card h-100" id="pillar-webprog">
                 <div class="pillar-icon" style="background:linear-gradient(135deg,#7657ff,#171d3c);"><i class="fas fa-globe"></i></div>
                 <h3 class="pillar-title">Web Programming</h3>
-                <p class="pillar-desc">Pembuatan website company profile, landing page, e-commerce, hingga custom web system dengan berbagai pilihan paket harga.</p>
+                <p class="pillar-desc">Pembuatan website profil perusahaan, landing page, e-commerce, dan sistem web khusus dengan pilihan paket yang beragam.</p>
                 <ul class="pillar-features">
-                    <li><i class="fas fa-check-circle"></i> Company Profile & UMKM</li>
-                    <li><i class="fas fa-check-circle"></i> Landing Page SEO & AI Friendly</li>
-                    <li><i class="fas fa-check-circle"></i> Custom Development (Laravel/React)</li>
-                    <li><i class="fas fa-check-circle"></i> Redesain & Perbaikan Website</li>
+                    <li><i class="fas fa-check-circle"></i> Profil Perusahaan & UMKM</li>
+                    <li><i class="fas fa-check-circle"></i> Landing page ramah SEO dan AI</li>
+                    <li><i class="fas fa-check-circle"></i> Pengembangan khusus (Laravel/React)</li>
+                    <li><i class="fas fa-check-circle"></i> Desain ulang dan perbaikan website</li>
                 </ul>
-                <a href="#section-webprog" class="btn-seli-primary mt-auto"><i class="fas fa-arrow-down"></i> Lihat Paket & Harga</a>
+                <a href="#section-webprog" class="btn-seli-primary mt-auto"><i class="fas fa-arrow-down"></i> Lihat Paket dan Harga</a>
             </div>
         </div>
     </div>
@@ -767,35 +767,35 @@ document.addEventListener('DOMContentLoaded', function() {
 <section class="py-5 services-listing">
 <div class="container">
     <div class="text-center mb-5">
-        <div class="section-badge"><i class="fas fa-briefcase"></i> Detail Layanan</div>
+        <div class="section-badge"><i class="fas fa-briefcase"></i> Rincian Layanan</div>
         <h2 class="section-title mt-2">Layanan <span>Tersedia</span></h2>
     </div>
     <div class="row g-4 mb-4 justify-content-center">
                 <div class="col-lg-4 col-md-6 reveal">
             <div class="service-card-list h-100">
                 <div class="service-image-list">
-                                            <div class="service-image-art service-image-art-software" role="img" aria-label="Ilustrasi Software Development"><i class="fas fa-laptop-code" aria-hidden="true"></i><span>SOFTWARE SYSTEMS</span></div>
+                                            <div class="service-image-art service-image-art-software" role="img" aria-label="Ilustrasi Software Development"><i class="fas fa-laptop-code" aria-hidden="true"></i><span>SISTEM SOFTWARE</span></div>
                                         <div class="service-overlay">
-                                                <a href="/services/software-development" class="btn btn-light rounded-pill px-4 "><i class="fas fa-eye me-2"></i>Detail</a>
+                                                <a href="/services/software-development" class="btn btn-light rounded-pill px-4 "><i class="fas fa-eye me-2"></i>Lihat Rincian</a>
                     </div>
                 </div>
                 <div class="p-4">
                     <h5 class="fw-bold mb-2"><a href="/services/software-development" style="color:#171d3c;text-decoration:none;">Software Development</a></h5>
-                    <p class="text-muted mb-3" style="font-size:.9rem;">Sistem aplikasi kustom untuk mendukung dan meningkatkan efisiensi proses bisnis Anda secara menyelur...</p>                    <a href="/services/software-development" class="btn-read-more">Selengkapnya <i class="fas fa-arrow-right ms-2"></i></a>
+                    <p class="text-muted mb-3" style="font-size:.9rem;">Sistem aplikasi khusus untuk mendukung kebutuhan dan meningkatkan efisiensi proses bisnis Anda.</p>                    <a href="/services/software-development" class="btn-read-more">Selengkapnya <i class="fas fa-arrow-right ms-2"></i></a>
                 </div>
             </div>
         </div>
                 <div class="col-lg-4 col-md-6 reveal">
             <div class="service-card-list h-100">
                 <div class="service-image-list">
-                                            <div class="service-image-art service-image-art-web" role="img" aria-label="Ilustrasi Web Programming"><i class="fas fa-globe" aria-hidden="true"></i><span>WEB EXPERIENCES</span></div>
+                                            <div class="service-image-art service-image-art-web" role="img" aria-label="Ilustrasi Web Programming"><i class="fas fa-globe" aria-hidden="true"></i><span>WEBSITE INTERAKTIF</span></div>
                                         <div class="service-overlay">
-                                                <a href="/services/web-programming" class="btn btn-light rounded-pill px-4 "><i class="fas fa-eye me-2"></i>Detail</a>
+                                                <a href="/services/web-programming" class="btn btn-light rounded-pill px-4 "><i class="fas fa-eye me-2"></i>Lihat Rincian</a>
                     </div>
                 </div>
                 <div class="p-4">
                     <h5 class="fw-bold mb-2"><a href="/services/web-programming" style="color:#171d3c;text-decoration:none;">Web Programming</a></h5>
-                    <p class="text-muted mb-3" style="font-size:.9rem;">Pembuatan website responsif dan modern untuk memperkuat eksistensi online perusahaan Anda.</p>                    <a href="/services/web-programming" class="btn-read-more">Selengkapnya <i class="fas fa-arrow-right ms-2"></i></a>
+                    <p class="text-muted mb-3" style="font-size:.9rem;">Pembuatan website modern dan responsif untuk memperkuat kehadiran perusahaan Anda di dunia digital.</p>                    <a href="/services/web-programming" class="btn-read-more">Selengkapnya <i class="fas fa-arrow-right ms-2"></i></a>
                 </div>
             </div>
         </div>
@@ -809,7 +809,7 @@ document.addEventListener('DOMContentLoaded', function() {
 <section class="cta-section py-5">
     <div class="container text-center">
         <h2 class="fw-bold mb-3 text-white">Butuh Konsultasi Layanan?</h2>
-        <p class="lead mb-4 text-white-50">Tim ahli kami siap membantu menemukan solusi terbaik untuk bisnis Anda!</p>
+        <p class="lead mb-4 text-white-50">Tim kami siap membantu menentukan solusi yang sesuai dengan kebutuhan bisnis Anda.</p>
         <a href="/contact" target="_blank" class="btn-seli-white btn-lg px-5"><i class="fab fa-whatsapp"></i> Hubungi Kami Sekarang</a>
     </div>
 </section>
@@ -1232,5 +1232,4 @@ document.querySelectorAll('a[href^="#section-"]').forEach(a => {
 
 <!-- Mirrored from http://selicorp.com/services by HTTrack Website Copier/3.x [XR&CO], Mon, 16 Nov 2026 08:06:54 GMT -->
 </html>
-
 

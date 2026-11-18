@@ -7,14 +7,14 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Blog - PT Semanggi Lentera Indonesia</title>
-    <meta name="description" content="Blog web developer: tips memilih jasa pembuatan website, harga pembuatan website company profile, dan insight teknologi dari software house Indonesia.">
+    <meta name="description" content="Artikel seputar pengembangan website, teknologi digital, dan tips untuk mendukung kebutuhan bisnis Anda.">
     <link rel="icon" href="/seli/favicon.ico" type="image/x-icon">
     <link rel="canonical" href="/blogs">
 
     <!-- Open Graph / Social Sharing -->
     <meta property="og:type" content="website">
     <meta property="og:title" content="Blog - PT Semanggi Lentera Indonesia">
-    <meta property="og:description" content="Blog web developer: tips memilih jasa pembuatan website, harga pembuatan website company profile, dan insight teknologi dari software house Indonesia.">
+    <meta property="og:description" content="Artikel seputar pengembangan website, teknologi digital, dan tips untuk mendukung kebutuhan bisnis Anda.">
     <meta property="og:url" content="blogs.html">
     <meta property="og:image" content="images/logo.png">
     <meta name="twitter:card" content="summary_large_image">
@@ -361,7 +361,7 @@
 
             <!-- Mobile Toggle -->
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
-                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Buka atau tutup menu">
                 <span class="toggler-bar"></span>
                 <span class="toggler-bar"></span>
                 <span class="toggler-bar"></span>
@@ -394,7 +394,7 @@
                                     <i class="fas fa-caret-right" style="font-size: .8rem; opacity: .7;"></i>
                                 </a>
                                 <ul class="dropdown-submenu-seli">
-                                    <li><a class="dropdown-item-seli" href="/services/detail/company-profile">Company Profile & UMKM</a></li>
+                                    <li><a class="dropdown-item-seli" href="/services/detail/company-profile">Profil Perusahaan & UMKM</a></li>
                                     <li><a class="dropdown-item-seli" href="/services/detail/landing-page">Landing Page</a></li>
                                     <li><a class="dropdown-item-seli" href="/services/detail/custom-development">Custom Development</a></li>
                                     <li><a class="dropdown-item-seli" href="/services/detail/redesain-website">Redesain Website</a></li>
@@ -722,7 +722,7 @@ document.addEventListener('DOMContentLoaded', function() {
             <div class="col-lg-8 text-center">
                 <h1 class="display-4 fw-bold text-white mb-3">Blog & Artikel</h1>
                 <p class="lead text-white mb-0">
-                    Tips memilih jasa pembuatan website profesional SEO friendly, berita web developer, dan wawasan digital dari software house Indonesia.
+                    Artikel dan wawasan seputar pengembangan website, teknologi digital, serta kebutuhan bisnis.
                 </p>
             </div>
         </div>
@@ -782,7 +782,7 @@ document.addEventListener('DOMContentLoaded', function() {
                                     </h3>
                                     
                                     <p class="blog-preview-horizontal mb-3 text-muted" style="font-size: 0.95rem; line-height: 1.6;">
-                                        Pengguna mobile semakin mendominasi. Pastikan website Anda mobile-friendly.
+                                        Pengguna perangkat seluler terus bertambah. Pastikan website Anda nyaman diakses dari berbagai ukuran layar.
                                     </p>
                                     
                                     <div class="blog-meta-horizontal mb-3">
@@ -1360,7 +1360,6 @@ document.addEventListener('DOMContentLoaded', function() {
 
 <!-- Mirrored from http://selicorp.com/blogs by HTTrack Website Copier/3.x [XR&CO], Mon, 16 Nov 2026 08:12:11 GMT -->
 </html>
-
 
 
 

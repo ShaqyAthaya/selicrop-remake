@@ -10,9 +10,9 @@ class HomepageTest extends TestCase
     {
         $this->get('/')
             ->assertOk()
-            ->assertSee('We Build Your')
+            ->assertSee('Wujudkan Gagasan')
             ->assertSee('Digital')
-            ->assertSee('Universe.')
+            ->assertSee('Anda.')
             ->assertSee('hero-orbit-scene', false)
             ->assertSee('PT Semanggi Lentera Indonesia menyediakan pengembangan website')
             ->assertSee('aria-label="Layanan SELICORP: pengembangan website, aplikasi mobile, dan sistem enterprise"', false)

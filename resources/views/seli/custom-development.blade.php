@@ -361,7 +361,7 @@
 
             <!-- Mobile Toggle -->
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
-                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Buka atau tutup menu">
                 <span class="toggler-bar"></span>
                 <span class="toggler-bar"></span>
                 <span class="toggler-bar"></span>
@@ -394,7 +394,7 @@
                                     <i class="fas fa-caret-right" style="font-size: .8rem; opacity: .7;"></i>
                                 </a>
                                 <ul class="dropdown-submenu-seli">
-                                    <li><a class="dropdown-item-seli" href="/services/detail/company-profile">Company Profile & UMKM</a></li>
+                                    <li><a class="dropdown-item-seli" href="/services/detail/company-profile">Profil Perusahaan & UMKM</a></li>
                                     <li><a class="dropdown-item-seli" href="/services/detail/landing-page">Landing Page</a></li>
                                     <li><a class="dropdown-item-seli" href="/services/detail/custom-development">Custom Development</a></li>
                                     <li><a class="dropdown-item-seli" href="/services/detail/redesain-website">Redesain Website</a></li>
@@ -722,7 +722,7 @@ document.addEventListener('DOMContentLoaded', function() {
             <a href="/services" class="text-white text-decoration-none"><i class="fas fa-arrow-left me-2"></i> Kembali ke Layanan</a>
         </div>
         <h1 class="section-title text-white mb-3">
-             Jasa Pembuatan Website Custom Development
+             Layanan Pengembangan Website Khusus
                     </h1>
         <p class="lead text-white-50 mb-0">Solusi terbaik untuk kebutuhan transformasi digital bisnis Anda.</p>
     </div>
@@ -733,10 +733,10 @@ document.addEventListener('DOMContentLoaded', function() {
 <div class="container">
 
     <div class="text-center mb-5">
-        <p class="section-sub mx-auto" style="max-width: 800px;">Layanan untuk klien yang tidak ingin menggunakan template dan membutuhkan desain antarmuka (UI/UX) elegan serta fitur spesifik menggunakan framework seperti CodeIgniter, Laravel, PHP, atau React.</p>
+        <p class="section-sub mx-auto" style="max-width: 800px;">Layanan ini ditujukan bagi bisnis yang membutuhkan desain antarmuka (UI/UX) dan fitur khusus, tanpa bergantung pada templat siap pakai. Pengembangan dapat menggunakan CodeIgniter, Laravel, PHP, atau React.</p>
     </div>
     
-    <h4 class="fw-bold mb-4 text-center">Kategori Custom Company Profile</h4>
+    <h4 class="fw-bold mb-4 text-center">Paket Website Profil Perusahaan</h4>
     <div class="row g-4 justify-content-center mb-5">
                         <div class="col-lg-4">
             <div class="pricing-card-custom h-100 d-flex flex-column">
@@ -1316,7 +1316,6 @@ document.addEventListener('DOMContentLoaded', function() {
 
 <!-- Mirrored from http://selicorp.com/services/detail/custom-development by HTTrack Website Copier/3.x [XR&CO], Mon, 16 Nov 2026 08:06:54 GMT -->
 </html>
-
 
 
 

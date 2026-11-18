@@ -7,14 +7,14 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Kontak Kami - PT Semanggi Lentera Indonesia</title>
-    <meta name="description" content="Hubungi software house Indonesia, PT Semanggi Lentera Indonesia, untuk konsultasi jasa pembuatan website murah, aplikasi Android, dan solusi IT bisnis Anda.">
+    <meta name="description" content="Hubungi PT Semanggi Lentera Indonesia untuk berkonsultasi mengenai website, aplikasi Android, dan solusi teknologi bagi bisnis Anda.">
     <link rel="icon" href="/seli/favicon.ico" type="image/x-icon">
     <link rel="canonical" href="/contact">
 
     <!-- Open Graph / Social Sharing -->
     <meta property="og:type" content="website">
     <meta property="og:title" content="Kontak Kami - PT Semanggi Lentera Indonesia">
-    <meta property="og:description" content="Hubungi software house Indonesia, PT Semanggi Lentera Indonesia, untuk konsultasi jasa pembuatan website murah, aplikasi Android, dan solusi IT bisnis Anda.">
+    <meta property="og:description" content="Hubungi PT Semanggi Lentera Indonesia untuk berkonsultasi mengenai website, aplikasi Android, dan solusi teknologi bagi bisnis Anda.">
     <meta property="og:url" content="contact.html">
     <meta property="og:image" content="images/logo.png">
     <meta name="twitter:card" content="summary_large_image">
@@ -361,7 +361,7 @@
 
             <!-- Mobile Toggle -->
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
-                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Buka atau tutup menu">
                 <span class="toggler-bar"></span>
                 <span class="toggler-bar"></span>
                 <span class="toggler-bar"></span>
@@ -394,7 +394,7 @@
                                     <i class="fas fa-caret-right" style="font-size: .8rem; opacity: .7;"></i>
                                 </a>
                                 <ul class="dropdown-submenu-seli">
-                                    <li><a class="dropdown-item-seli" href="/services/detail/company-profile">Company Profile & UMKM</a></li>
+                                    <li><a class="dropdown-item-seli" href="/services/detail/company-profile">Profil Perusahaan & UMKM</a></li>
                                     <li><a class="dropdown-item-seli" href="/services/detail/landing-page">Landing Page</a></li>
                                     <li><a class="dropdown-item-seli" href="/services/detail/custom-development">Custom Development</a></li>
                                     <li><a class="dropdown-item-seli" href="/services/detail/redesain-website">Redesain Website</a></li>
@@ -722,7 +722,7 @@ document.addEventListener('DOMContentLoaded', function() {
             <div class="col-lg-8 text-center">
                 <h1 class="display-4 fw-bold text-white mb-3">Kontak Kami</h1>
                 <p class="lead text-white mb-0">
-                    Hubungi web developer Indonesia kami untuk konsultasi jasa pembuatan website, pembuatan sistem informasi, atau penawaran proyek IT lainnya.
+                    Hubungi tim kami untuk berkonsultasi mengenai website, sistem informasi, atau kebutuhan teknologi bisnis lainnya.
                 </p>
             </div>
         </div>
@@ -736,7 +736,7 @@ document.addEventListener('DOMContentLoaded', function() {
             <div class="col-lg-8 text-center">
                 <h2 class="fw-bold mb-3">Butuh Bantuan Cepat?</h2>
                 <p class="text-muted">
-                    Pilih salah satu tombol di bawah ini untuk menghubungi kami melalui WhatsApp atau Email.
+                    Pilih salah satu tombol berikut untuk menghubungi kami melalui WhatsApp atau email.
                 </p>
             </div>
         </div>
@@ -1228,7 +1228,6 @@ document.addEventListener('DOMContentLoaded', function() {
 
 <!-- Mirrored from http://selicorp.com/contact by HTTrack Website Copier/3.x [XR&CO], Mon, 16 Nov 2026 08:12:11 GMT -->
 </html>
-
 
 
 

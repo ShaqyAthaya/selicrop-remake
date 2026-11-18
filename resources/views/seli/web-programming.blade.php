@@ -361,7 +361,7 @@
 
             <!-- Mobile Toggle -->
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
-                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Buka atau tutup menu">
                 <span class="toggler-bar"></span>
                 <span class="toggler-bar"></span>
                 <span class="toggler-bar"></span>
@@ -394,7 +394,7 @@
                                     <i class="fas fa-caret-right" style="font-size: .8rem; opacity: .7;"></i>
                                 </a>
                                 <ul class="dropdown-submenu-seli">
-                                    <li><a class="dropdown-item-seli" href="/services/detail/company-profile">Company Profile & UMKM</a></li>
+                                    <li><a class="dropdown-item-seli" href="/services/detail/company-profile">Profil Perusahaan & UMKM</a></li>
                                     <li><a class="dropdown-item-seli" href="/services/detail/landing-page">Landing Page</a></li>
                                     <li><a class="dropdown-item-seli" href="/services/detail/custom-development">Custom Development</a></li>
                                     <li><a class="dropdown-item-seli" href="/services/detail/redesain-website">Redesain Website</a></li>
@@ -740,7 +740,7 @@ document.addEventListener('DOMContentLoaded', function() {
     <div class="container">
         <nav aria-label="breadcrumb">
             <ol class="breadcrumb mb-0">
-                <li class="breadcrumb-item"><a href="/">Home</a></li>
+                <li class="breadcrumb-item"><a href="/">Beranda</a></li>
                 <li class="breadcrumb-item"><a href="/services">Layanan</a></li>
                 <li class="breadcrumb-item active" aria-current="page">Web Programming</li>
             </ol>
@@ -771,14 +771,14 @@ document.addEventListener('DOMContentLoaded', function() {
                     
                     <!-- Short Description -->
                                         <div class="service-short-desc mb-4">
-                        <p class="lead text-muted">Pembuatan website responsif dan modern untuk memperkuat eksistensi online perusahaan Anda.</p>
+                    <p class="lead text-muted">Pembuatan website modern dan responsif untuk memperkuat kehadiran perusahaan Anda di dunia digital.</p>
                     </div>
                     
                     <!-- Service Description -->
                                         <div class="service-description mb-5">
                         <h4 class="fw-bold mb-3">Detail Layanan</h4>
                         <div class="description-content">
-                            <p>Perkuat eksistensi online perusahaan Anda dengan layanan <strong>Web Programming</strong> dari PT Semanggi Lentera Indonesia. Kami membangun website yang responsif, cepat, dan aman.</p><ul><li>Company Profile & Landing Page</li><li>Aplikasi Web & E-Commerce</li><li>Portal Berita & Company Blog</li><li>SEO Friendly & Mobile Responsive</li></ul>
+                            <p>Perkuat kehadiran digital perusahaan Anda dengan layanan <strong>Web Programming</strong> dari PT Semanggi Lentera Indonesia. Kami membangun website yang responsif dan aman.</p><ul><li>Profil Perusahaan &amp; Landing Page</li><li>Aplikasi web dan E-Commerce</li><li>Portal berita dan blog perusahaan</li><li>Ramah SEO dan responsif di perangkat seluler</li></ul>
                         </div>
                     </div>
                     
@@ -800,7 +800,7 @@ document.addEventListener('DOMContentLoaded', function() {
                             </a>
                             <button onclick="copyToClipboard('web-programming.html')" 
                                     class="btn btn-secondary btn-sm">
-                                <i class="fas fa-link me-2"></i>Copy Link
+                                <i class="fas fa-link me-2"></i>Salin Tautan
                             </button>
                         </div>
                     </div>
@@ -821,7 +821,7 @@ document.addEventListener('DOMContentLoaded', function() {
                     <div class="sidebar-widget cta-widget p-4 text-center mb-4">
                         <i class="fas fa-phone-alt fa-3x text-primary-custom mb-3"></i>
                         <h5 class="fw-bold mb-3">Tertarik dengan Layanan Ini?</h5>
-                        <p class="mb-4">Hubungi kami untuk informasi lebih lanjut</p>
+                        <p class="mb-4">Hubungi kami untuk memperoleh informasi lebih lanjut.</p>
                         <a href="/contact"
                            target="_blank" 
                            class="btn btn-primary-custom w-100">
@@ -1100,7 +1100,7 @@ function showAlert(type, title, message) {
         <div id="${alertId}" class="alert alert-${type} alert-dismissible fade show shadow-sm" role="alert" style="z-index: 100;">
             <i class="fas fa-${iconClass} me-2"></i>
             <strong>${title}</strong> ${message ? '<br><small>' + message + '</small>' : ''}
-            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Tutup"></button>
         </div>
     `;
     

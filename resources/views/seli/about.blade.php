@@ -7,14 +7,14 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Tentang Kami - PT Semanggi Lentera Indonesia</title>
-    <meta name="description" content="Mengenal PT Semanggi Lentera Indonesia, software house profesional yang menyediakan jasa pembuatan website company profile dan aplikasi custom inovatif.">
+    <meta name="description" content="Kenali PT Semanggi Lentera Indonesia, penyedia layanan pengembangan website dan aplikasi khusus untuk mendukung kebutuhan bisnis.">
     <link rel="icon" href="/seli/favicon.ico" type="image/x-icon">
     <link rel="canonical" href="/about">
 
     <!-- Open Graph / Social Sharing -->
     <meta property="og:type" content="website">
     <meta property="og:title" content="Tentang Kami - PT Semanggi Lentera Indonesia">
-    <meta property="og:description" content="Mengenal PT Semanggi Lentera Indonesia, software house profesional yang menyediakan jasa pembuatan website company profile dan aplikasi custom inovatif.">
+    <meta property="og:description" content="Kenali PT Semanggi Lentera Indonesia, penyedia layanan pengembangan website dan aplikasi khusus untuk mendukung kebutuhan bisnis.">
     <meta property="og:url" content="about.html">
     <meta property="og:image" content="images/logo.png">
     <meta name="twitter:card" content="summary_large_image">
@@ -361,7 +361,7 @@
 
             <!-- Mobile Toggle -->
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
-                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Buka atau tutup menu">
                 <span class="toggler-bar"></span>
                 <span class="toggler-bar"></span>
                 <span class="toggler-bar"></span>
@@ -394,7 +394,7 @@
                                     <i class="fas fa-caret-right" style="font-size: .8rem; opacity: .7;"></i>
                                 </a>
                                 <ul class="dropdown-submenu-seli">
-                                    <li><a class="dropdown-item-seli" href="/services/detail/company-profile">Company Profile & UMKM</a></li>
+                                    <li><a class="dropdown-item-seli" href="/services/detail/company-profile">Profil Perusahaan & UMKM</a></li>
                                     <li><a class="dropdown-item-seli" href="/services/detail/landing-page">Landing Page</a></li>
                                     <li><a class="dropdown-item-seli" href="/services/detail/custom-development">Custom Development</a></li>
                                     <li><a class="dropdown-item-seli" href="/services/detail/redesain-website">Redesain Website</a></li>
@@ -722,7 +722,7 @@ document.addEventListener('DOMContentLoaded', function() {
             <div class="col-lg-8 text-center">
                 <h1 class="display-4 fw-bold text-white mb-3">Tentang Kami</h1>
                 <p class="lead text-white mb-0">
-                    Mengenal lebih dekat PT Semanggi Lentera Indonesia, software house Indonesia dengan komitmen memberikan solusi jasa pembuatan website profesional dan pengembangan aplikasi kustom untuk bisnis Anda.
+                    Kenali PT Semanggi Lentera Indonesia, penyedia layanan pengembangan website dan aplikasi khusus untuk mendukung kebutuhan bisnis Anda.
                 </p>
             </div>
         </div>
@@ -741,7 +741,7 @@ document.addEventListener('DOMContentLoaded', function() {
                     <div>
                         <h2 class="profile-title mb-3">PROFIL PERUSAHAAN</h2>
                         <p class="profile-description text-muted mb-4">
-                            Kami hadir sebagai mitra teknologi terpercaya untuk mendukung transformasi digital bisnis Anda. Sebagai software house profesional, PT Semanggi Lentera Indonesia menawarkan solusi lengkap mulai dari pengembangan website, aplikasi mobile, hingga sistem informasi perusahaan yang disesuaikan dengan kebutuhan spesifik Anda.
+                            Kami hadir sebagai mitra teknologi untuk mendukung transformasi digital bisnis Anda. PT Semanggi Lentera Indonesia menyediakan layanan pengembangan website, aplikasi mobile, dan sistem informasi perusahaan yang disesuaikan dengan kebutuhan Anda.
                         </p>
                         
                         <div class="row g-4">
@@ -781,7 +781,7 @@ document.addEventListener('DOMContentLoaded', function() {
                                     </li>
                                     <li class="mb-3">
                                         <i class="fas fa-chevron-right me-2" style="color:#7657ff;font-size:.8rem;"></i>
-                                        <span>SCALABLE & RELIABLE</span>
+                                        <span>MUDAH DIKEMBANGKAN & ANDAL</span>
                                     </li>
                                 </ul>
                             </div>
@@ -1582,7 +1582,6 @@ document.addEventListener('DOMContentLoaded', function() {
 
 <!-- Mirrored from http://selicorp.com/about by HTTrack Website Copier/3.x [XR&CO], Mon, 16 Nov 2026 08:06:53 GMT -->
 </html>
-
 
 
 

@@ -361,7 +361,7 @@
 
             <!-- Mobile Toggle -->
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
-                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Buka atau tutup menu">
                 <span class="toggler-bar"></span>
                 <span class="toggler-bar"></span>
                 <span class="toggler-bar"></span>
@@ -394,7 +394,7 @@
                                     <i class="fas fa-caret-right" style="font-size: .8rem; opacity: .7;"></i>
                                 </a>
                                 <ul class="dropdown-submenu-seli">
-                                    <li><a class="dropdown-item-seli" href="/services/detail/company-profile">Company Profile & UMKM</a></li>
+                                    <li><a class="dropdown-item-seli" href="/services/detail/company-profile">Profil Perusahaan & UMKM</a></li>
                                     <li><a class="dropdown-item-seli" href="/services/detail/landing-page">Landing Page</a></li>
                                     <li><a class="dropdown-item-seli" href="/services/detail/custom-development">Custom Development</a></li>
                                     <li><a class="dropdown-item-seli" href="/services/detail/redesain-website">Redesain Website</a></li>
@@ -720,8 +720,8 @@ document.addEventListener('DOMContentLoaded', function() {
     <div class="container">
         <div class="hero-content text-center text-white">
             <h1 class="display-4 fw-bold mb-3 text-white">Produk <span class="text-white">Kami</span></h1>
-            <p class="lead mb-4">Produk unggulan dari software house kami, mencakup jasa pembuatan website UMKM dan sistem kasir / POS siap pakai untuk bisnis Anda.</p>
-            <a href="#products" class="btn btn-white-custom btn-lg px-5 fw-bold">Lihat Produk</a>
+            <p class="lead mb-4">Produk dari PT Semanggi Lentera Indonesia, termasuk sistem kasir atau POS siap pakai untuk mendukung kebutuhan bisnis Anda.</p>
+            <a href="#products" class="btn btn-white-custom btn-lg px-5 fw-bold">Jelajahi Produk</a>
         </div>
     </div>
 </section>
@@ -744,7 +744,7 @@ document.addEventListener('DOMContentLoaded', function() {
                         <div class="category-icon-wrapper">
                                                             <i class="fas fa-box"></i>
                                                     </div>
-                        <span>Web App</span>
+                        <span>Aplikasi Web</span>
                     </button>
                 </div>
                                 <div class="col-6 col-md-3 col-lg-2">
@@ -752,7 +752,7 @@ document.addEventListener('DOMContentLoaded', function() {
                         <div class="category-icon-wrapper">
                                                             <i class="fas fa-box"></i>
                                                     </div>
-                        <span>Mobile App</span>
+                        <span>Aplikasi Mobile</span>
                     </button>
                 </div>
                             </div>
@@ -770,7 +770,7 @@ document.addEventListener('DOMContentLoaded', function() {
                                     <img src="/seli/images/no-image.jpg" alt="Aplikasi Kasir (POS) Berbasis Cloud">
                                 
                                 <div class="product-badge-home" style="background: #7657ff">
-                    Mobile App
+                    Aplikasi Mobile
                 </div>
                             </div>
             <div class="product-info-home">
@@ -779,7 +779,7 @@ document.addEventListener('DOMContentLoaded', function() {
                 
                 
                 <a href="/products/aplikasi-kasir-pos-berbasis-cloud" class="btn-detail-home">
-                    <i class="fas fa-info-circle me-2"></i>Detail Produk
+                    <i class="fas fa-info-circle me-2"></i>Lihat Rincian Produk
                 </a>
             </div>
         </div>
@@ -796,7 +796,7 @@ document.addEventListener('DOMContentLoaded', function() {
 <section class="cta-section py-5">
     <div class="container text-center">
         <h2 class="fw-bold mb-3 text-white">Butuh Konsultasi Produk?</h2>
-        <p class="lead mb-4 text-white">Hubungi kami sekarang untuk konsultasi gratis dan penawaran terbaik untuk proyek Anda</p>
+        <p class="lead mb-4 text-white">Hubungi kami untuk membahas kebutuhan dan memperoleh informasi penawaran proyek Anda.</p>
         <a href="/contact" target="_blank" class="btn btn-white-custom btn-lg px-5 fw-bold">
             <i class="fab fa-whatsapp me-2"></i>Hubungi Kami
         </a>
@@ -1638,7 +1638,6 @@ document.addEventListener('DOMContentLoaded', function() {
 
 <!-- Mirrored from http://selicorp.com/products/cat-mobile-app by HTTrack Website Copier/3.x [XR&CO], Mon, 16 Nov 2026 08:12:17 GMT -->
 </html>
-
 
 
 

@@ -361,7 +361,7 @@
 
             <!-- Mobile Toggle -->
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
-                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Buka atau tutup menu">
                 <span class="toggler-bar"></span>
                 <span class="toggler-bar"></span>
                 <span class="toggler-bar"></span>
@@ -394,7 +394,7 @@
                                     <i class="fas fa-caret-right" style="font-size: .8rem; opacity: .7;"></i>
                                 </a>
                                 <ul class="dropdown-submenu-seli">
-                                    <li><a class="dropdown-item-seli" href="/services/detail/company-profile">Company Profile & UMKM</a></li>
+                                    <li><a class="dropdown-item-seli" href="/services/detail/company-profile">Profil Perusahaan & UMKM</a></li>
                                     <li><a class="dropdown-item-seli" href="/services/detail/landing-page">Landing Page</a></li>
                                     <li><a class="dropdown-item-seli" href="/services/detail/custom-development">Custom Development</a></li>
                                     <li><a class="dropdown-item-seli" href="/services/detail/redesain-website">Redesain Website</a></li>
@@ -740,7 +740,7 @@ document.addEventListener('DOMContentLoaded', function() {
     <div class="container">
         <nav aria-label="breadcrumb">
             <ol class="breadcrumb mb-0">
-                <li class="breadcrumb-item"><a href="/">Home</a></li>
+                <li class="breadcrumb-item"><a href="/">Beranda</a></li>
                 <li class="breadcrumb-item"><a href="/services">Layanan</a></li>
                 <li class="breadcrumb-item active" aria-current="page">Software Development</li>
             </ol>
@@ -778,7 +778,7 @@ document.addEventListener('DOMContentLoaded', function() {
             <article id="e-commerce" class="softdev-card">
                 <span class="softdev-icon"><i class="fas fa-shopping-cart" aria-hidden="true"></i></span>
                 <h3>E-Commerce &amp; Marketplace</h3>
-                <p>Platform jual-beli dengan katalog, pengelolaan pesanan, pembayaran, dan kebutuhan operasional toko online.</p>
+                <p>Platform jual-beli dengan katalog, pengelolaan pesanan, pembayaran, dan kebutuhan operasional toko daring.</p>
             </article>
             <article id="edutech" class="softdev-card">
                 <span class="softdev-icon"><i class="fas fa-graduation-cap" aria-hidden="true"></i></span>
@@ -1068,7 +1068,7 @@ function showAlert(type, title, message) {
         <div id="${alertId}" class="alert alert-${type} alert-dismissible fade show shadow-sm" role="alert" style="z-index: 100;">
             <i class="fas fa-${iconClass} me-2"></i>
             <strong>${title}</strong> ${message ? '<br><small>' + message + '</small>' : ''}
-            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Tutup"></button>
         </div>
     `;
     

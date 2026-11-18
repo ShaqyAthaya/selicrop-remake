@@ -1664,7 +1664,7 @@ window.addEventListener('load', function() {
     gap: 6px;
 }
 .footer-links a::before {
-    content: 'â€º';
+    content: '\203A';
     opacity: 0;
     transform: translateX(-5px);
     transition: all .25s ease;

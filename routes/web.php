@@ -1,5 +1,7 @@
 <?php
 
+use App\Http\Controllers\Admin\Auth\AuthenticatedSessionController;
+use App\Http\Controllers\Admin\DashboardController;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Route;
 
@@ -14,6 +16,19 @@ Route::get('/blogs', function (Request $request) {
     ]);
 })->name('blogs');
 Route::view('/contact', 'seli.contact')->name('contact');
+
+Route::prefix('admin')->name('admin.')->group(function () {
+    Route::middleware('guest:admin')->group(function () {
+        Route::get('/login', [AuthenticatedSessionController::class, 'create'])->name('login');
+        Route::post('/login', [AuthenticatedSessionController::class, 'store'])
+            ->name('login.store');
+    });
+
+    Route::middleware('auth:admin')->group(function () {
+        Route::get('/', DashboardController::class)->name('dashboard');
+        Route::post('/logout', [AuthenticatedSessionController::class, 'destroy'])->name('logout');
+    });
+});
 
 Route::view('/services/software-development', 'seli.software-development')->name('services.software-development');
 Route::view('/services/web-programming', 'seli.web-programming')->name('services.web-programming');

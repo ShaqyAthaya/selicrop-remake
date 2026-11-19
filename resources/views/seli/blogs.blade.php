@@ -6,7 +6,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Blog - PT Semanggi Lentera Indonesia</title>
+    <title>{{ $siteSettings['seo_blog_title'] ?? 'Blog - PT Semanggi Lentera Indonesia' }}</title>
+    <meta name="description" content="{{ $siteSettings['seo_blog_description'] ?? 'Artikel dan wawasan teknologi dari PT Semanggi Lentera Indonesia.' }}">
     <meta name="description" content="Artikel seputar pengembangan website, teknologi digital, dan tips untuk mendukung kebutuhan bisnis Anda.">
     <link rel="icon" href="/seli/favicon.ico" type="image/x-icon">
     <link rel="canonical" href="/blogs">
@@ -1383,7 +1384,5 @@ document.addEventListener('DOMContentLoaded', function() {
 
 <!-- Mirrored from http://selicorp.com/blogs by HTTrack Website Copier/3.x [XR&CO], Mon, 16 Nov 2026 08:12:11 GMT -->
 </html>
-
-
 
 

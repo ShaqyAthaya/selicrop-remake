@@ -6,8 +6,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Jasa Pengembangan Website dan Software - SELICORP</title>
-    <meta name="description" content="PT Semanggi Lentera Indonesia menyediakan layanan pengembangan website, aplikasi, dan sistem informasi untuk mendukung kebutuhan bisnis Anda.">
+    <title>{{ $siteSettings['seo_home_title'] ?? 'Jasa Pengembangan Website dan Software - SELICORP' }}</title>
+    <meta name="description" content="{{ $siteSettings['seo_home_description'] ?? 'PT Semanggi Lentera Indonesia menyediakan layanan pengembangan website, aplikasi, dan sistem informasi untuk mendukung kebutuhan bisnis Anda.' }}">
     <link rel="icon" href="/seli/favicon.ico" type="image/x-icon">
     <link rel="canonical" href="/">
 
@@ -711,14 +711,14 @@ body {
             <div class="col-lg-10 col-xl-9 hero-text hero-text-centered">
                 <div class="section-badge reveal"><i class="fas fa-bolt"></i>Software House Indonesia</div>
                 <h1 class="hero-title reveal">
-                    Wujudkan Gagasan <span>Digital</span> Anda.
+                    {{ $siteSettings['home_title'] ?? 'Wujudkan Gagasan Digital Anda.' }}
                 </h1>
                 <p class="hero-sub reveal">
-                    PT Semanggi Lentera Indonesia mengembangkan website, aplikasi, dan sistem enterprise yang disesuaikan dengan kebutuhan bisnis Anda.
+                    {{ $siteSettings['home_description'] ?? 'PT Semanggi Lentera Indonesia mengembangkan website, aplikasi, dan sistem enterprise yang disesuaikan dengan kebutuhan bisnis Anda.' }}
                 </p>
                 <div class="hero-cta reveal">
-                    <a href="/contact" class="btn-seli-primary">
-                        <i class="fas fa-arrow-up-right-from-square"></i> Mulai Proyek
+                    <a href="{{ $siteSettings['home_button_url'] ?? '/contact' }}" class="btn-seli-primary">
+                        <i class="fas fa-arrow-up-right-from-square"></i> {{ $siteSettings['home_button_text'] ?? 'Mulai Proyek' }}
                     </a>
                     <a href="/services" class="btn-seli-outline">
                         Lihat Layanan <i class="fas fa-arrow-right"></i>
@@ -738,23 +738,14 @@ body {
             <p class="section-sub reveal">Kami mendukung pertumbuhan bisnis melalui pembuatan website profil perusahaan, aplikasi web, dan sistem khusus sesuai kebutuhan.</p>
         </div>
         <div class="row g-4 justify-content-center">
-            <div class="col-lg-6 col-md-6 reveal">
-                <div class="service-card">
-                    <div class="service-icon-wrap"><i class="fas fa-laptop-code"></i></div>
-                    <h5 class="service-title">Software Development</h5>
-                    <p class="service-desc">Sistem aplikasi kustom yang dirancang khusus untuk mengotomatisasi dan meningkatkan efisiensi proses bisnis Anda.</p>
-                    <a href="/services" class="service-link">Selengkapnya <i class="fas fa-arrow-right"></i></a>
-                </div>
-            </div>
-            <div class="col-lg-6 col-md-6 reveal">
-                <div class="service-card service-card-featured">
-                    <div class="service-badge-top">Populer</div>
-                    <div class="service-icon-wrap"><i class="fas fa-globe"></i></div>
-                    <h5 class="service-title">Web Programming</h5>
-                    <p class="service-desc">Website responsif, cepat, dan modern untuk memperkuat identitas digital dan kredibilitas perusahaan Anda.</p>
-                    <a href="/services" class="service-link">Selengkapnya <i class="fas fa-arrow-right"></i></a>
-                </div>
-            </div>
+            @if (($homeServices ?? collect())->isEmpty())
+                <div class="col-lg-6 col-md-6 reveal"><div class="service-card"><div class="service-icon-wrap"><i class="fas fa-laptop-code"></i></div><h5 class="service-title">Software Development</h5><p class="service-desc">Sistem aplikasi kustom yang dirancang khusus untuk mengotomatisasi dan meningkatkan efisiensi proses bisnis Anda.</p><a href="/services" class="service-link">Selengkapnya <i class="fas fa-arrow-right"></i></a></div></div>
+                <div class="col-lg-6 col-md-6 reveal"><div class="service-card service-card-featured"><div class="service-badge-top">Populer</div><div class="service-icon-wrap"><i class="fas fa-globe"></i></div><h5 class="service-title">Web Programming</h5><p class="service-desc">Website responsif, cepat, dan modern untuk memperkuat identitas digital dan kredibilitas perusahaan Anda.</p><a href="/services" class="service-link">Selengkapnya <i class="fas fa-arrow-right"></i></a></div></div>
+            @else
+                @foreach ($homeServices as $service)
+                    <div class="col-lg-6 col-md-6 reveal"><div class="service-card"><div class="service-icon-wrap">{{ $service->icon ?? '' }}</div><h5 class="service-title">{{ $service->name }}</h5><p class="service-desc">{{ $service->description }}</p><a href="{{ $service->slug ? route('services.show', $service->slug) : route('services') }}" class="service-link">Selengkapnya <i class="fas fa-arrow-right"></i></a></div></div>
+                @endforeach
+            @endif
         </div>
     </div>
 </section>
@@ -767,6 +758,11 @@ body {
             <h2 class="section-title reveal">Keunggulan <span>Web Developer </span>Kami.</h2>
         </div>
         <div class="row g-4">
+            @if (($homeAdvantages ?? collect())->isNotEmpty())
+                @foreach ($homeAdvantages as $index => $advantage)
+                    <div class="col-lg-3 col-md-6 reveal"><div class="advantage-card"><div class="advantage-number">{{ str_pad((string) ($index + 1), 2, '0', STR_PAD_LEFT) }}</div><div class="advantage-icon"><i class="fas fa-star"></i></div><h5 class="advantage-title">{{ $advantage['title'] }}</h5><p class="advantage-desc">{{ $advantage['description'] }}</p></div></div>
+                @endforeach
+            @else
                                     <div class="col-lg-3 col-md-6 reveal" data-delay="0">
                 <div class="advantage-card">
                     <div class="advantage-number">01</div>
@@ -799,6 +795,7 @@ body {
                     <p class="advantage-desc">Tidak ada biaya tersembunyi. Semua disampaikan jelas dari awal proyek.</p>
                 </div>
             </div>
+            @endif
                     </div>
     </div>
 </section>
@@ -865,6 +862,11 @@ body {
             </div>
             <div class="col-lg-8 reveal-right">
                 <div class="accordion faq-accordion" id="accordionFAQ">
+                    @if (($homeFaq ?? collect())->isNotEmpty())
+                        @foreach ($homeFaq as $index => $faq)
+                            <div class="faq-item"><button class="faq-question {{ $index ? 'collapsed' : '' }}" type="button" data-bs-toggle="collapse" data-bs-target="#managed-faq{{ $index }}">{{ $faq['title'] }}<span class="faq-icon"><i class="fas fa-plus"></i></span></button><div id="managed-faq{{ $index }}" class="collapse {{ $index ? '' : 'show' }}"><div class="faq-answer">{{ $faq['description'] }}</div></div></div>
+                        @endforeach
+                    @else
                                                             <div class="faq-item">
                         <button class="faq-question " type="button"
                                 data-bs-toggle="collapse" data-bs-target="#faq0">
@@ -905,6 +907,7 @@ body {
                             <div class="faq-answer">Kami menggunakan teknologi seperti Laravel, React, Vue.js, dan Flutter sesuai kebutuhan proyek.</div>
                         </div>
                     </div>
+                    @endif
                                     </div>
             </div>
         </div>

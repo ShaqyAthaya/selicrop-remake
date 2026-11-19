@@ -32,6 +32,50 @@ class AdminAuthenticationTest extends TestCase
         $this->get('/admin')->assertOk()->assertSee('Dashboard');
     }
 
+    public function test_dashboard_links_to_every_content_management_module(): void
+    {
+        $admin = Admin::create([
+            'name' => 'Admin',
+            'username' => 'seli-admin',
+            'password' => Hash::make('correct-password'),
+        ]);
+
+        $this->actingAs($admin, 'admin')
+            ->get(route('admin.dashboard'))
+            ->assertOk()
+            ->assertSee(route('admin.blog-posts.index'))
+            ->assertSee(route('admin.products.index'))
+            ->assertSee(route('admin.services.index'))
+            ->assertSee(route('admin.portfolio.index'))
+            ->assertSee(route('admin.site-content.edit'));
+    }
+
+    public function test_authenticated_admin_content_screens_render_with_the_shared_workspace_shell(): void
+    {
+        $admin = Admin::create([
+            'name' => 'Admin',
+            'username' => 'seli-admin',
+            'password' => Hash::make('correct-password'),
+        ]);
+
+        $this->actingAs($admin, 'admin');
+
+        foreach ([
+            route('admin.dashboard'),
+            route('admin.blog-posts.index'),
+            route('admin.blog-posts.create'),
+            route('admin.products.index'),
+            route('admin.products.create'),
+            route('admin.services.index'),
+            route('admin.services.create'),
+            route('admin.portfolio.index'),
+            route('admin.portfolio.create'),
+            route('admin.site-content.edit'),
+        ] as $url) {
+            $this->get($url)->assertOk()->assertSee('admin-cosmic.css')->assertSee('Navigasi admin');
+        }
+    }
+
     public function test_invalid_password_is_rejected(): void
     {
         Admin::create([

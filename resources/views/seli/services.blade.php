@@ -6,7 +6,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Layanan Kami - PT Semanggi Lentera Indonesia</title>
+    <title>{{ $siteSettings['seo_services_title'] ?? 'Layanan Kami - PT Semanggi Lentera Indonesia' }}</title>
+    <meta name="description" content="{{ $siteSettings['seo_services_description'] ?? 'Layanan pengembangan website dan software dari PT Semanggi Lentera Indonesia.' }}">
     <meta name="description" content="Layanan jasa pembuatan website profesional, aplikasi berbasis web, dan sistem enterprise dari PT Semanggi Lentera Indonesia, software house terpercaya.">
     <link rel="icon" href="/seli/favicon.ico" type="image/x-icon">
     <link rel="canonical" href="/services">
@@ -771,35 +772,20 @@ document.addEventListener('DOMContentLoaded', function() {
         <h2 class="section-title mt-2">Layanan <span>Tersedia</span></h2>
     </div>
     <div class="row g-4 mb-4 justify-content-center">
-                <div class="col-lg-4 col-md-6 reveal">
-            <div class="service-card-list h-100">
-                <div class="service-image-list">
-                                            <div class="service-image-art service-image-art-software" role="img" aria-label="Ilustrasi Software Development"><i class="fas fa-laptop-code" aria-hidden="true"></i><span>SISTEM SOFTWARE</span></div>
-                                        <div class="service-overlay">
-                                                <a href="/services/software-development" class="btn btn-light rounded-pill px-4 "><i class="fas fa-eye me-2"></i>Lihat Rincian</a>
-                    </div>
-                </div>
-                <div class="p-4">
-                    <h5 class="fw-bold mb-2"><a href="/services/software-development" style="color:#171d3c;text-decoration:none;">Software Development</a></h5>
-                    <p class="text-muted mb-3" style="font-size:.9rem;">Sistem aplikasi khusus untuk mendukung kebutuhan dan meningkatkan efisiensi proses bisnis Anda.</p>                    <a href="/services/software-development" class="btn-read-more">Selengkapnya <i class="fas fa-arrow-right ms-2"></i></a>
-                </div>
-            </div>
-        </div>
-                <div class="col-lg-4 col-md-6 reveal">
-            <div class="service-card-list h-100">
-                <div class="service-image-list">
-                                            <div class="service-image-art service-image-art-web" role="img" aria-label="Ilustrasi Web Programming"><i class="fas fa-globe" aria-hidden="true"></i><span>WEBSITE INTERAKTIF</span></div>
-                                        <div class="service-overlay">
-                                                <a href="/services/web-programming" class="btn btn-light rounded-pill px-4 "><i class="fas fa-eye me-2"></i>Lihat Rincian</a>
-                    </div>
-                </div>
-                <div class="p-4">
-                    <h5 class="fw-bold mb-2"><a href="/services/web-programming" style="color:#171d3c;text-decoration:none;">Web Programming</a></h5>
-                    <p class="text-muted mb-3" style="font-size:.9rem;">Pembuatan website modern dan responsif untuk memperkuat kehadiran perusahaan Anda di dunia digital.</p>                    <a href="/services/web-programming" class="btn-read-more">Selengkapnya <i class="fas fa-arrow-right ms-2"></i></a>
-                </div>
-            </div>
-        </div>
-            </div>
+        @if (! ($hasManagedServices ?? false))
+            @foreach ([['Software Development', 'Sistem aplikasi khusus untuk mendukung kebutuhan dan meningkatkan efisiensi proses bisnis Anda.', '/services/software-development', 'service-image-art-software'], ['Web Programming', 'Pembuatan website modern dan responsif untuk memperkuat kehadiran perusahaan Anda di dunia digital.', '/services/web-programming', 'service-image-art-web']] as [$name, $description, $url, $illustration])
+                <div class="col-lg-4 col-md-6 reveal"><div class="service-card-list h-100">
+                    <div class="service-image-list"><div class="service-image-art {{ $illustration }}" role="img" aria-label="Ilustrasi {{ $name }}">{{ $name }}</div><div class="service-overlay"><a href="{{ $url }}" class="btn btn-light rounded-pill px-4">Lihat Rincian</a></div></div>
+                    <div class="p-4"><h5 class="fw-bold mb-2"><a href="{{ $url }}" style="color:#171d3c;text-decoration:none">{{ $name }}</a></h5><p class="text-muted mb-3" style="font-size:.9rem">{{ $description }}</p><a href="{{ $url }}" class="btn-read-more">Selengkapnya <i class="fas fa-arrow-right ms-2"></i></a></div>
+                </div></div>
+            @endforeach
+        @endif
+        @foreach (($services ?? collect()) as $service)
+            <div class="col-lg-4 col-md-6 reveal"><div class="service-card-list h-100">
+                <div class="service-image-list">@if ($service->image_path)<img src="{{ asset('storage/'.$service->image_path) }}" alt="{{ $service->name }}">@else<div class="service-image-art" role="img" aria-label="{{ $service->name }}">{{ $service->icon }}</div>@endif</div>
+                <div class="p-4"><h5 class="fw-bold mb-2">{{ $service->name }}</h5><p class="text-muted">{{ $service->description }}</p><a href="{{ route('services.show', $service->slug) }}" class="btn-read-more">Selengkapnya</a></div>
+            </div></div>
+        @endforeach
     </div>
 </section>
 
@@ -1232,4 +1218,3 @@ document.querySelectorAll('a[href^="#section-"]').forEach(a => {
 
 <!-- Mirrored from http://selicorp.com/services by HTTrack Website Copier/3.x [XR&CO], Mon, 16 Nov 2026 08:06:54 GMT -->
 </html>
-

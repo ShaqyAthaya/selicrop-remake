@@ -6,8 +6,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Produk Kami - PT Semanggi Lentera Indonesia</title>
-    <meta name="description" content="Jasa pembuatan sistem kasir / POS, aplikasi custom, dan produk software house unggulan dari PT Semanggi Lentera Indonesia.">
+    <title>{{ $siteSettings['seo_products_title'] ?? 'Produk Kami - PT Semanggi Lentera Indonesia' }}</title>
+    <meta name="description" content="{{ $siteSettings['seo_products_description'] ?? 'Jasa pembuatan sistem kasir / POS, aplikasi custom, dan produk software house unggulan dari PT Semanggi Lentera Indonesia.' }}">
     <link rel="icon" href="/seli/favicon.ico" type="image/x-icon">
     <link rel="canonical" href="/products">
 
@@ -1656,7 +1656,6 @@ document.addEventListener('DOMContentLoaded', function() {
 
 <!-- Mirrored from http://selicorp.com/products by HTTrack Website Copier/3.x [XR&CO], Mon, 16 Nov 2026 08:12:11 GMT -->
 </html>
-
 
 
 

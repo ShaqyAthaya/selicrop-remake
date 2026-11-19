@@ -779,13 +779,11 @@ document.addEventListener('DOMContentLoaded', function() {
                     <ul class="list-unstyled mb-0">
                         <li class="mb-3 d-flex align-items-start">
                             <i class="fas fa-map-marker-alt text-primary-custom me-3 mt-1"></i>
-                            <span>
-                                Jln. Ngadinegaran MJ III No. 144, Mantrijeron, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55143
-                            </span>
+                            <span>{{ $siteSettings['contact_address'] ?? 'Jln. Ngadinegaran MJ III No. 144, Mantrijeron, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55143' }}</span>
                         </li>
                         <li class="mb-3 d-flex align-items-center">
                             <i class="fas fa-phone text-primary-custom me-3"></i>
-                            <span class="text-dark">Nomor telepon tersedia melalui konsultasi</span>
+                            <span class="text-dark">{{ $siteSettings['contact_phone'] ?? 'Nomor telepon tersedia melalui konsultasi' }}</span>
                         </li>
                         <li class="mb-3 d-flex align-items-center">
                             <i class="fab fa-whatsapp text-success me-3"></i>
@@ -793,8 +791,8 @@ document.addEventListener('DOMContentLoaded', function() {
                         </li>
                         <li class="mb-0 d-flex align-items-center">
                             <i class="fas fa-envelope text-primary-custom me-3"></i>
-                            <a href="mailto:selicorp@selicorp.com" class="text-decoration-none text-dark">
-                                selicorp@selicorp.com
+                            <a href="mailto:{{ $siteSettings['contact_email'] ?? 'selicorp@selicorp.com' }}" class="text-decoration-none text-dark">
+                                {{ $siteSettings['contact_email'] ?? 'selicorp@selicorp.com' }}
                             </a>
                         </li>
                     </ul>
@@ -807,7 +805,7 @@ document.addEventListener('DOMContentLoaded', function() {
                     <ul class="list-unstyled mb-0">
                         <li class="mb-2 d-flex justify-content-between">
                             <span>Senin - Sabtu</span>
-                            <span class="fw-semibold">07.30 - 17.00</span>
+                            <span class="fw-semibold">{{ $siteSettings['working_hours'] ?? '07.30 - 17.00' }}</span>
                         </li>
                         <li class="mb-2 d-flex justify-content-between">
                             <span>Minggu & Hari Libur</span>
@@ -1228,7 +1226,6 @@ document.addEventListener('DOMContentLoaded', function() {
 
 <!-- Mirrored from http://selicorp.com/contact by HTTrack Website Copier/3.x [XR&CO], Mon, 16 Nov 2026 08:12:11 GMT -->
 </html>
-
 
 
 

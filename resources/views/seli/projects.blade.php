@@ -6,8 +6,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Referensi Website - PT Semanggi Lentera Indonesia</title>
-    <meta name="description" content="Referensi tema jasa pembuatan website profesional dari software house Indonesia, PT Semanggi Lentera Indonesia.">
+    <title>{{ $siteSettings['seo_projects_title'] ?? 'Referensi Website - PT Semanggi Lentera Indonesia' }}</title>
+    <meta name="description" content="{{ $siteSettings['seo_projects_description'] ?? 'Referensi tema jasa pembuatan website profesional dari software house Indonesia, PT Semanggi Lentera Indonesia.' }}">
     <link rel="icon" href="/seli/favicon.ico" type="image/x-icon">
     <link rel="canonical" href="/projects">
 
@@ -725,6 +725,19 @@ document.addEventListener('DOMContentLoaded', function() {
 </section>
 
 <div class="ref-main">
+
+    @if (($portfolioProjects ?? collect())->isNotEmpty())
+        <section class="container py-4" aria-label="Referensi proyek terbit">
+            <div class="row g-4">
+                @foreach ($portfolioProjects as $project)
+                    <div class="col-lg-4 col-md-6"><article class="ref-card">
+                        @if ($project->image_path)<div class="ref-card-img"><img src="{{ asset('storage/'.$project->image_path) }}" alt="{{ $project->name }}"></div>@endif
+                        <div class="ref-card-foot"><span class="ref-card-name">{{ $project->name }}</span><p>{{ $project->summary }}</p><a href="{{ route('projects.show', $project->slug) }}">Detail proyek</a>@if ($project->url)<a href="{{ $project->url }}" target="_blank" rel="noopener">Lihat proyek</a>@endif</div>
+                    </article></div>
+                @endforeach
+            </div>
+        </section>
+    @endif
 
     
     <div class="ref-pillar-bar">

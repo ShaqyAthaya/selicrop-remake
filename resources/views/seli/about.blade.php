@@ -870,7 +870,7 @@ document.addEventListener('DOMContentLoaded', function() {
             <div class="col-lg-6">
                 <h2 class="fw-bold mb-4"><span style="color: #7657ff;">Cerita</span> Kami</h2>
                 <p class="text-muted">
-                    PT Semanggi Lentera Indonesia adalah badan usaha resmi berbentuk Perseroan Terbatas yang didirikan dengan visi untuk menjembatani kesenjangan teknologi bagi pelaku bisnis di Indonesia. Berawal dari sebuah tim kecil yang bersemangat dalam dunia pengembangan perangkat lunak, kini kami telah berkembang menjadi mitra strategis bagi berbagai perusahaan berskala nasional.
+                    {{ $siteSettings['company_description'] ?? 'PT Semanggi Lentera Indonesia adalah badan usaha resmi berbentuk Perseroan Terbatas yang didirikan dengan visi untuk menjembatani kesenjangan teknologi bagi pelaku bisnis di Indonesia. Berawal dari sebuah tim kecil yang bersemangat dalam dunia pengembangan perangkat lunak, kini kami telah berkembang menjadi mitra strategis bagi berbagai perusahaan berskala nasional.' }}
                 </p>
                 <p class="text-muted">
                     Kami percaya bahwa teknologi seharusnya mempermudah, bukan mempersulit. Itulah mengapa setiap baris kode yang kami tulis dan setiap sistem yang kami rancang selalu mengutamakan kemudahan penggunaan dan efektivitas hasil.
@@ -1582,7 +1582,6 @@ document.addEventListener('DOMContentLoaded', function() {
 
 <!-- Mirrored from http://selicorp.com/about by HTTrack Website Copier/3.x [XR&CO], Mon, 16 Nov 2026 08:06:53 GMT -->
 </html>
-
 
 
 

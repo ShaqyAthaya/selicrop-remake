@@ -40,6 +40,10 @@
                     <p>Artikel, draft, publikasi, arsip.</p>
                     <p><a href="{{ route('admin.blog-posts.index') }}">Buka artikel blog</a></p>
                     <span class="status">Aktif</span>
+                @elseif ($module === 'Produk')
+                    <p>Kelola katalog dan harga.</p>
+                    <p><a href="{{ route('admin.products.index') }}">Buka produk</a></p>
+                    <span class="status">Aktif</span>
                 @else
                     <p>Modul ini belum tersedia.</p>
                     <span class="status">Tahap berikutnya</span>

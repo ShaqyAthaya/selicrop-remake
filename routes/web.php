@@ -3,8 +3,10 @@
 use App\Http\Controllers\Admin\Auth\AuthenticatedSessionController;
 use App\Http\Controllers\Admin\BlogPostController;
 use App\Http\Controllers\Admin\DashboardController;
+use App\Http\Controllers\Admin\ProductController;
 use App\Http\Controllers\BlogController;
 use App\Models\BlogPost;
+use App\Models\Product;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Route;
 use Illuminate\Support\Facades\Schema;
@@ -12,7 +14,12 @@ use Illuminate\Support\Facades\Schema;
 Route::view('/', 'seli.home')->name('home');
 Route::view('/about', 'seli.about')->name('about');
 Route::view('/services', 'seli.services')->name('services');
-Route::view('/products', 'seli.products')->name('products');
+Route::get('/products', function () {
+    $products = Schema::hasTable('products') ? Product::query()->where('is_visible', true)->get() : collect();
+
+    return view('seli.products', ['products' => $products, 'hasManagedProducts' => $products->isNotEmpty()]);
+})->name('products');
+Route::get('/products/item/{slug}', [ProductController::class, 'publicShow'])->name('products.show');
 Route::view('/projects', 'seli.projects')->name('projects');
 Route::get('/blogs', function (Request $request) {
     $search = $request->string('search')->trim()->toString();
@@ -53,6 +60,13 @@ Route::prefix('admin')->name('admin.')->group(function () {
         Route::post('/blog-posts/{blogPost}/restore', [BlogPostController::class, 'restore'])
             ->withTrashed()
             ->name('blog-posts.restore');
+        Route::resource('products', ProductController::class)
+            ->except(['show'])
+            ->parameters(['products' => 'product'])
+            ->withTrashed(['edit', 'update', 'destroy']);
+        Route::post('/products/{product}/restore', [ProductController::class, 'restore'])
+            ->withTrashed()
+            ->name('products.restore');
         Route::post('/logout', [AuthenticatedSessionController::class, 'destroy'])->name('logout');
     });
 });

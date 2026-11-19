@@ -13,6 +13,7 @@
 ## Modul
 - [x] Blog: CRUD, draft/terbit, pratinjau, arsip, gambar, kategori.
 - [ ] Produk dan layanan: CRUD, publikasi, gambar; harga produk dapat diedit.
+  - [x] Produk: katalog CRUD, harga, draft/tampil, gambar, arsip/pulihkan, riwayat.
 - [ ] Portofolio: CRUD, publikasi, kategori, gambar, tautan.
 - [ ] Informasi perusahaan/kontak, konten beranda, dan SEO.
 - [x] Unggah gambar blog validasi maksimal 5 MB.

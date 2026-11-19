@@ -720,7 +720,7 @@ document.addEventListener('DOMContentLoaded', function() {
     <div class="container">
         <div class="hero-content text-center text-white">
             <h1 class="display-4 fw-bold mb-3 text-white">Produk <span class="text-white">Kami</span></h1>
-            <p class="lead mb-4">Produk dari PT Semanggi Lentera Indonesia, termasuk sistem kasir atau POS siap pakai untuk mendukung kebutuhan bisnis Anda.</p>
+            <p class="lead mb-4">{{ $hasManagedProducts ?? false ? 'Temukan produk digital untuk mendukung operasional bisnis Anda.' : 'Produk dari PT Semanggi Lentera Indonesia, termasuk sistem kasir atau POS siap pakai untuk mendukung kebutuhan bisnis Anda.' }}</p>
             <a href="#products" class="btn btn-white-custom btn-lg px-5 fw-bold">Jelajahi Produk</a>
         </div>
     </div>
@@ -764,6 +764,7 @@ document.addEventListener('DOMContentLoaded', function() {
 <section id="products" class="products-section py-5">
     <div class="container">
         <div class="row g-3 products-grid-home" id="products-container">
+            @if (! ($hasManagedProducts ?? false))
             <div class="col-lg-3 col-md-4 col-sm-6">
         <div class="product-card-home h-100">
             <div class="product-image-home">
@@ -784,6 +785,23 @@ document.addEventListener('DOMContentLoaded', function() {
             </div>
         </div>
     </div>
+            @endif
+            @foreach (($products ?? collect()) as $product)
+                <div class="col-lg-3 col-md-4 col-sm-6">
+                    <div class="product-card-home h-100">
+                        <div class="product-image-home">
+                            <img src="{{ $product->image_path ? asset('storage/'.$product->image_path) : '/seli/images/no-image.jpg' }}" alt="{{ $product->name }}">
+                            @if ($product->category)<div class="product-badge-home" style="background:#7657ff">{{ $product->category }}</div>@endif
+                        </div>
+                        <div class="product-info-home">
+                            <h6 class="product-title-home">{{ $product->name }}</h6>
+                            <p>{{ $product->description }}</p>
+                            @if ($product->price !== null)<p class="fw-bold">Rp {{ number_format((float) $product->price, 0, ',', '.') }}</p>@endif
+                            <a href="{{ $product->detail_url ?: route('products.show', $product->slug) }}" class="btn-detail-home"><i class="fas fa-info-circle me-2"></i>Detail Produk</a>
+                        </div>
+                    </div>
+                </div>
+            @endforeach
             </div>
 
         <!-- Pagination -->
@@ -1638,8 +1656,6 @@ document.addEventListener('DOMContentLoaded', function() {
 
 <!-- Mirrored from http://selicorp.com/products by HTTrack Website Copier/3.x [XR&CO], Mon, 16 Nov 2026 08:12:11 GMT -->
 </html>
-
-
 
 
 

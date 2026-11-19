@@ -737,7 +737,7 @@ document.addEventListener('DOMContentLoaded', function() {
             <div class="col-lg-6 mb-3 mb-lg-0">
                 <h4 class="fw-bold mb-0">
                     <span style="color: #7657ff;">Semua</span> Artikel
-                    <span class="badge ms-2" style="background-color: #7657ff; color: #FFFFFF;">{{ $search === '' || str_contains(mb_strtolower('Pentingnya Website Responsif di Tahun Ini'), mb_strtolower($search)) ? 1 : 0 }}</span>
+                    <span class="badge ms-2" style="background-color: #7657ff; color: #FFFFFF;">{{ $posts->count() + ($hasLegacyResponsivePost && ($search === '' || str_contains(mb_strtolower('Pentingnya Website Responsif di Tahun Ini'), mb_strtolower($search))) ? 1 : 0) }}</span>
                 </h4>
             </div>
             <div class="col-lg-6">
@@ -758,7 +758,30 @@ document.addEventListener('DOMContentLoaded', function() {
 
         <!-- Blog List -->
         <div class="row g-4 mb-5">
-            @if ($search === '' || str_contains(mb_strtolower('Pentingnya Website Responsif di Tahun Ini'), mb_strtolower($search)))
+            @foreach ($posts as $post)
+                        <div class="col-12">
+                    <a href="{{ route('blogs.show', $post->slug) }}" class="blog-card-link">
+                        <div class="blog-card-horizontal">
+                            <div class="row g-0">
+                                <div class="col-md-5">
+                                    <div class="blog-image-horizontal">
+                                        <img src="{{ $post->image_path ? asset('storage/'.$post->image_path) : '/seli/images/no-image.jpg' }}" alt="{{ $post->title }}">
+                                    </div>
+                                </div>
+                                <div class="col-md-7">
+                                    <div class="blog-content-horizontal">
+                                        <h3 class="blog-title-horizontal mb-3">{{ $post->title }}</h3>
+                                        <p class="blog-preview-horizontal mb-3 text-muted" style="font-size: 0.95rem; line-height: 1.6;">{{ $post->excerpt }}</p>
+                                        <div class="blog-meta-horizontal mb-3"><span class="meta-time">{{ $post->published_at?->format('d M Y') }}</span></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+            @endforeach
+
+            @if ($hasLegacyResponsivePost && ($search === '' || str_contains(mb_strtolower('Pentingnya Website Responsif di Tahun Ini'), mb_strtolower($search))))
                         <div class="col-12">
                                 <a href="/blogs/pentingnya-website-responsif-di-tahun-ini" 
                    class="blog-card-link"
@@ -798,7 +821,7 @@ document.addEventListener('DOMContentLoaded', function() {
             </div>
                     </div>
 
-            @else
+            @elseif ($posts->isEmpty())
                 <div class="col-12">
                     <p class="text-muted">Tidak ada artikel yang cocok dengan pencarian Anda.</p>
                 </div>
@@ -1360,9 +1383,6 @@ document.addEventListener('DOMContentLoaded', function() {
 
 <!-- Mirrored from http://selicorp.com/blogs by HTTrack Website Copier/3.x [XR&CO], Mon, 16 Nov 2026 08:12:11 GMT -->
 </html>
-
-
-
 
 
 

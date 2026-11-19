@@ -31,13 +31,19 @@
 </header>
 <main>
     <h1>Dashboard</h1>
-    <p class="intro">Selamat datang, {{ auth('admin')->user()->name }}. Pengelolaan konten akan tersedia bertahap.</p>
+    <p class="intro">Selamat datang, {{ auth('admin')->user()->name }}.</p>
     <section class="modules" aria-label="Modul pengelolaan">
         @foreach (['Artikel blog', 'Produk', 'Layanan', 'Portofolio dan referensi', 'Informasi perusahaan dan kontak', 'Beranda dan SEO'] as $module)
             <article>
                 <h2>{{ $module }}</h2>
-                <p>Modul ini belum tersedia.</p>
-                <span class="status">Tahap berikutnya</span>
+                @if ($module === 'Artikel blog')
+                    <p>Artikel, draft, publikasi, arsip.</p>
+                    <p><a href="{{ route('admin.blog-posts.index') }}">Buka artikel blog</a></p>
+                    <span class="status">Aktif</span>
+                @else
+                    <p>Modul ini belum tersedia.</p>
+                    <span class="status">Tahap berikutnya</span>
+                @endif
             </article>
         @endforeach
     </section>

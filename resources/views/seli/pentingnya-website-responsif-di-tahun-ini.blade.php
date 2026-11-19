@@ -744,7 +744,7 @@ document.addEventListener('DOMContentLoaded', function() {
             <div class="col-lg-8">
                 <article class="post-wrapper">
                     <!-- Title -->
-                    <h1 class="post-title mb-3">Pentingnya Website Responsif di Tahun Ini</h1>
+                    <h1 class="post-title mb-3">{{ isset($post) ? $post->title : 'Pentingnya Website Responsif di Tahun Ini' }}</h1>
 
                     <!-- Meta Info -->
                     <div class="post-meta d-flex flex-wrap align-items-center gap-3 pb-3 mb-4 border-bottom">
@@ -757,7 +757,7 @@ document.addEventListener('DOMContentLoaded', function() {
                                                 
                                                 <div class="post-date">
                             <i class="fas fa-calendar-alt me-1" style="color: #7657ff;"></i>
-                            <span>30 Apr 2026</span>
+                            <span>{{ isset($post) ? $post->published_at?->format('d M Y') : '30 Apr 2026' }}</span>
                         </div>
                                                 
                         <div class="read-time">
@@ -776,6 +776,9 @@ document.addEventListener('DOMContentLoaded', function() {
                     
                     <!-- âœ… POST CONTENT DIPERBAIKI DI SINI -->
                     <div class="post-content mb-5">
+                        @if (isset($post))
+                            <div style="white-space: pre-wrap">{{ $post->body }}</div>
+                        @else
                         <p>Sebagian besar akses internet saat ini dilakukan melalui perangkat mobile. Oleh karena itu, memiliki website yang responsif bukan lagi pilihan, melainkan keharusan.</p>
 <p>Website responsif secara otomatis menyesuaikan tampilan sesuai ukuran layar perangkat pengunjung, baik desktop, tablet, maupun smartphone. Ini memastikan pengalaman pengguna yang optimal di semua perangkat.</p>
 <h3>Mengapa Website Responsif Penting?</h3>
@@ -786,6 +789,7 @@ document.addEventListener('DOMContentLoaded', function() {
 <li><strong>Biaya Maintenance Lebih Rendah</strong> &mdash; Satu website untuk semua perangkat, tidak perlu versi desktop dan mobile terpisah.</li>
 </ul>
 <p>Jika website bisnis Anda belum responsif, sekarang adalah waktu yang tepat untuk melakukan upgrade. Hubungi kami untuk konsultasi gratis!</p>
+                        @endif
                     </div>
 
                     <!-- Tags -->
@@ -1733,8 +1737,6 @@ document.addEventListener('DOMContentLoaded', function() {
 
 <!-- Mirrored from http://selicorp.com/blogs/pentingnya-website-responsif-di-tahun-ini by HTTrack Website Copier/3.x [XR&CO], Mon, 16 Nov 2026 08:12:16 GMT -->
 </html>
-
-
 
 
 

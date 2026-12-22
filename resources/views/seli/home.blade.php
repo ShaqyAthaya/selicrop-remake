@@ -1557,6 +1557,16 @@ body {
         });
     </script>
     <link rel="stylesheet" href="/seli/css/cosmic-system.css">
+    <style>
+        .hero-bg-mesh { opacity: .12; }
+        .hero-section { background-image: radial-gradient(ellipse at 78% 40%, rgba(50, 107, 255, .2), transparent 34%) !important; }
+        .section-layanan .service-card, .section-layanan .service-card-featured { box-shadow: none; }
+        .section-layanan .service-card:hover, .section-layanan .service-card-featured:hover { transform: translateY(-3px); box-shadow: 0 14px 32px rgba(11, 16, 38, .14); }
+        .section-layanan .service-card-featured { border-color: rgba(39, 216, 245, .35); }
+        @media (prefers-reduced-motion: reduce) {
+            .section-layanan .service-card:hover, .section-layanan .service-card-featured:hover { transform: none; }
+        }
+    </style>
 
 </body>
 

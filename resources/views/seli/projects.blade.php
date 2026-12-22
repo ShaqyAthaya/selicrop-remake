@@ -356,12 +356,12 @@
         <div class="container">
             <!-- Logo -->
             <a class="navbar-brand" href="/">
-                <img src="/seli/images/logo.png" alt="SELI Logo" height="50" class="logo-img">
+                <img src="/seli/images/logo.png" alt="Logo SELI" height="50" class="logo-img">
             </a>
 
             <!-- Mobile Toggle -->
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
-                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Buka atau tutup menu">
                 <span class="toggler-bar"></span>
                 <span class="toggler-bar"></span>
                 <span class="toggler-bar"></span>
@@ -394,7 +394,7 @@
                                     <i class="fas fa-caret-right" style="font-size: .8rem; opacity: .7;"></i>
                                 </a>
                                 <ul class="dropdown-submenu-seli">
-                                    <li><a class="dropdown-item-seli" href="/services/detail/company-profile">Company Profile & UMKM</a></li>
+                                    <li><a class="dropdown-item-seli" href="/services/detail/company-profile">Profil Perusahaan & UMKM</a></li>
                                     <li><a class="dropdown-item-seli" href="/services/detail/landing-page">Landing Page</a></li>
                                     <li><a class="dropdown-item-seli" href="/services/detail/custom-development">Custom Development</a></li>
                                     <li><a class="dropdown-item-seli" href="/services/detail/redesain-website">Redesain Website</a></li>
@@ -718,8 +718,8 @@ document.addEventListener('DOMContentLoaded', function() {
 <section class="ref-hero">
     <div class="container text-center">
         <div class="section-badge mb-3"><i class="fas fa-th-large"></i> Referensi</div>
-        <h1 class="section-title text-white mb-3">Pilih <span style="color:#c6b5ff;">Tema Website</span> Anda</h1>
-        <p class="text-white-50 mb-0" style="font-size:1rem;">Klik kategori untuk melihat contoh tampilan â€” konsultasi gratis dengan tim kami.</p>
+        <h1 class="section-title text-white mb-3">Pilih <span style="color:#c6b5ff;">Desain Website</span> yang Sesuai</h1>
+        <p class="text-white-50 mb-0" style="font-size:1rem;">Pilih kategori untuk melihat contoh desain. Hubungi tim kami untuk berkonsultasi.</p>
     </div>
     <div class="ref-hero-wave"><svg viewBox="0 0 1440 60" preserveAspectRatio="none"><path d="M0,60 C360,0 1080,0 1440,60 L1440,60 L0,60 Z" fill="#f7f8ff"/></svg></div>
 </section>
@@ -760,7 +760,7 @@ document.addEventListener('DOMContentLoaded', function() {
                                         <button class="ref-pill active"
                             data-target="grid-web-cp"
                             onclick="switchCat(this,'panel-web','grid-web')">
-                        <i class="fas fa-building"></i>Company Profile
+                        <i class="fas fa-building"></i>Profil Perusahaan
                     </button>
                                         <button class="ref-pill "
                             data-target="grid-web-lp"
@@ -775,7 +775,7 @@ document.addEventListener('DOMContentLoaded', function() {
                                         <button class="ref-pill "
                             data-target="grid-web-wa"
                             onclick="switchCat(this,'panel-web','grid-web')">
-                        <i class="fas fa-cogs"></i>Sistem / Web App
+                        <i class="fas fa-cogs"></i>Sistem / Aplikasi Web
                     </button>
                                         <button class="ref-pill "
                             data-target="grid-web-ed"
@@ -793,9 +793,9 @@ document.addEventListener('DOMContentLoaded', function() {
             
                         <div id="grid-web-cp" class="ref-grid active">
                 <div class="ref-grid-meta">
-                    <span class="ref-grid-title"><i class="fas fa-building me-2"></i>Company Profile</span>
+                    <span class="ref-grid-title"><i class="fas fa-building me-2"></i>Profil Perusahaan</span>
                     <a href="/contact" target="_blank" class="ref-btn-wa-sm">
-                        <i class="fab fa-whatsapp"></i> Konsultasi Gratis
+                        <i class="fab fa-whatsapp"></i> Konsultasikan Kebutuhan
                     </a>
                 </div>
                 <div class="row g-4">
@@ -803,11 +803,11 @@ document.addEventListener('DOMContentLoaded', function() {
                         <div class="ref-card">
                             <div class="ref-card-img">
                                 <img src="/seli/images/projects/kontraktor.png"
-                                     alt="Perusahaan Kontraktor"
+                                     alt="Perusahaan Jasa Konstruksi"
                                      >
                             </div>
                             <div class="ref-card-foot">
-                                <span class="ref-card-name">Perusahaan Kontraktor</span>
+                                <span class="ref-card-name">Perusahaan Jasa Konstruksi</span>
                             </div>
                         </div>
                     </div>
@@ -827,11 +827,11 @@ document.addEventListener('DOMContentLoaded', function() {
                         <div class="ref-card">
                             <div class="ref-card-img">
                                 <img src="/seli/images/projects/digital-marketing.png"
-                                     alt="Agency Digital Marketing"
+                                     alt="Agensi Pemasaran Digital"
                                      >
                             </div>
                             <div class="ref-card-foot">
-                                <span class="ref-card-name">Agency Digital Marketing</span>
+                                <span class="ref-card-name">Agensi Pemasaran Digital</span>
                             </div>
                         </div>
                     </div>
@@ -877,7 +877,7 @@ document.addEventListener('DOMContentLoaded', function() {
                 <div class="ref-grid-meta">
                     <span class="ref-grid-title"><i class="fas fa-bullseye me-2"></i>Landing Page</span>
                     <a href="/contact" target="_blank" class="ref-btn-wa-sm">
-                        <i class="fab fa-whatsapp"></i> Konsultasi Gratis
+                        <i class="fab fa-whatsapp"></i> Konsultasikan Kebutuhan
                     </a>
                 </div>
                 <div class="row g-4">
@@ -885,11 +885,11 @@ document.addEventListener('DOMContentLoaded', function() {
                         <div class="ref-card">
                             <div class="ref-card-img">
                                 <img src="/seli/images/projects/jasa%20-website.png"
-                                     alt="Landing Jasa Website"
+                                     alt="Landing Page Jasa Website"
                                      >
                             </div>
                             <div class="ref-card-foot">
-                                <span class="ref-card-name">Landing Jasa Website</span>
+                                <span class="ref-card-name">Landing Page Jasa Website</span>
                             </div>
                         </div>
                     </div>
@@ -897,11 +897,11 @@ document.addEventListener('DOMContentLoaded', function() {
                         <div class="ref-card">
                             <div class="ref-card-img">
                                 <img src="/seli/images/projects/online-kursus.png"
-                                     alt="Produk Digital / Course"
+                                     alt="Produk Digital / Kursus"
                                      >
                             </div>
                             <div class="ref-card-foot">
-                                <span class="ref-card-name">Produk Digital / Course</span>
+                                <span class="ref-card-name">Produk Digital / Kursus</span>
                             </div>
                         </div>
                     </div>
@@ -959,7 +959,7 @@ document.addEventListener('DOMContentLoaded', function() {
                 <div class="ref-grid-meta">
                     <span class="ref-grid-title"><i class="fas fa-shopping-cart me-2"></i>E-Commerce</span>
                     <a href="/contact" target="_blank" class="ref-btn-wa-sm">
-                        <i class="fab fa-whatsapp"></i> Konsultasi Gratis
+                        <i class="fab fa-whatsapp"></i> Konsultasikan Kebutuhan
                     </a>
                 </div>
                 <div class="row g-4">
@@ -967,11 +967,11 @@ document.addEventListener('DOMContentLoaded', function() {
                         <div class="ref-card">
                             <div class="ref-card-img">
                                 <img src="/seli/images/projects/toko-fashion.png"
-                                     alt="Toko Fashion Online"
+                                     alt="Toko Busana Daring"
                                      >
                             </div>
                             <div class="ref-card-foot">
-                                <span class="ref-card-name">Toko Fashion Online</span>
+                                <span class="ref-card-name">Toko Busana Daring</span>
                             </div>
                         </div>
                     </div>
@@ -1003,11 +1003,11 @@ document.addEventListener('DOMContentLoaded', function() {
                         <div class="ref-card">
                             <div class="ref-card-img">
                                 <img src="/seli/images/projects/frozen-food.png"
-                                     alt="Makanan &amp; Frozen Food"
+                                     alt="Makanan dan Produk Beku"
                                      >
                             </div>
                             <div class="ref-card-foot">
-                                <span class="ref-card-name">Makanan &amp; Frozen Food</span>
+                                <span class="ref-card-name">Makanan dan Produk Beku</span>
                             </div>
                         </div>
                     </div>
@@ -1039,9 +1039,9 @@ document.addEventListener('DOMContentLoaded', function() {
             </div>
                         <div id="grid-web-wa" class="ref-grid ">
                 <div class="ref-grid-meta">
-                    <span class="ref-grid-title"><i class="fas fa-cogs me-2"></i>Sistem / Web App</span>
+                    <span class="ref-grid-title"><i class="fas fa-cogs me-2"></i>Sistem / Aplikasi Web</span>
                     <a href="/contact" target="_blank" class="ref-btn-wa-sm">
-                        <i class="fab fa-whatsapp"></i> Konsultasi Gratis
+                        <i class="fab fa-whatsapp"></i> Konsultasikan Kebutuhan
                     </a>
                 </div>
                 <div class="row g-4">
@@ -1073,11 +1073,11 @@ document.addEventListener('DOMContentLoaded', function() {
                         <div class="ref-card">
                             <div class="ref-card-img">
                                 <img src="/seli/images/projects/Inventori-dash.png"
-                                     alt="Manajemen Inventory"
+                                     alt="Manajemen Inventaris"
                                      >
                             </div>
                             <div class="ref-card-foot">
-                                <span class="ref-card-name">Manajemen Inventory</span>
+                                <span class="ref-card-name">Manajemen Inventaris</span>
                             </div>
                         </div>
                     </div>
@@ -1123,7 +1123,7 @@ document.addEventListener('DOMContentLoaded', function() {
                 <div class="ref-grid-meta">
                     <span class="ref-grid-title"><i class="fas fa-graduation-cap me-2"></i>Pendidikan</span>
                     <a href="/contact" target="_blank" class="ref-btn-wa-sm">
-                        <i class="fab fa-whatsapp"></i> Konsultasi Gratis
+                        <i class="fab fa-whatsapp"></i> Konsultasikan Kebutuhan
                     </a>
                 </div>
                 <div class="row g-4">
@@ -1205,7 +1205,7 @@ document.addEventListener('DOMContentLoaded', function() {
                 <div class="ref-grid-meta">
                     <span class="ref-grid-title"><i class="fas fa-landmark me-2"></i>Pemerintahan</span>
                     <a href="/contact" target="_blank" class="ref-btn-wa-sm">
-                        <i class="fab fa-whatsapp"></i> Konsultasi Gratis
+                        <i class="fab fa-whatsapp"></i> Konsultasikan Kebutuhan
                     </a>
                 </div>
                 <div class="row g-4">
@@ -1699,7 +1699,7 @@ function switchCat(btn,panelId,gridPrefix){
     gap: 6px;
 }
 .footer-links a::before {
-    content: 'â€º';
+    content: '\203A';
     opacity: 0;
     transform: translateX(-5px);
     transition: all .25s ease;
@@ -1829,9 +1829,6 @@ document.addEventListener('DOMContentLoaded', function() {
 
 <!-- Mirrored from http://selicorp.com/projects by HTTrack Website Copier/3.x [XR&CO], Mon, 16 Nov 2026 08:12:09 GMT -->
 </html>
-
-
-
 
 
 

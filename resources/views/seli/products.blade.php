@@ -1652,10 +1652,18 @@ document.addEventListener('DOMContentLoaded', function() {
     });
     </script>
     <link rel="stylesheet" href="/seli/css/cosmic-system.css">
+    <style>
+        .product-hero { background: var(--midnight) !important; }
+        .category-filter-section { background: var(--soft-white) !important; }
+        .category-btn-home { border: 1px solid var(--cosmic-line); border-radius: var(--radius-md); box-shadow: none; }
+        .category-btn-home:focus-visible { outline: 3px solid var(--violet); outline-offset: 3px; }
+        .product-card-home { box-shadow: none; }
+        .product-card-home:hover { transform: translateY(-3px); box-shadow: 0 14px 32px rgba(23, 29, 60, .12); }
+        @media (prefers-reduced-motion: reduce) { .product-card-home:hover { transform: none; } }
+    </style>
 </body>
 
 <!-- Mirrored from http://selicorp.com/products by HTTrack Website Copier/3.x [XR&CO], Mon, 16 Nov 2026 08:12:11 GMT -->
 </html>
-
 
 

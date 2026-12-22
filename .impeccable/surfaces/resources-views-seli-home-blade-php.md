@@ -9,9 +9,9 @@ Persuade surface, primary route `/`; related routes: every public page and detai
 
 ## Direction contract
 
-THESIS: Digital work is an orbit of connected deliverables around a business need; make the service relationship legible, not a generic agency card grid.
-OWN-WORLD: Midnight and deep-space fields own the hero/footer; violet and blue distinguish service regions, cyan marks interface details, lime marks primary actions; coral/lavender are reserved to occasional content surfaces. Crisp orbital geometry frames real website and software previews. Space Grotesk headings, Manrope body, restrained radii, no cartoon rockets or astronaut.
-STORY: A business visitor recognizes website/software services, sees the existing offer and references, then follows existing service/contact routes. Replace fictional mission language and unreliable social proof with existing company copy.
-FIRST VIEWPORT: Floating centered dark capsule navigation sits 20px from the safe-area top. Midnight hero fills near one desktop viewport. Copy occupies the left half: compact service descriptor, large “We Build Your Digital Universe” treatment, truthful Indonesian explanation, existing consultation and services links. Right half: one CSS/SVG orbital diagram around the existing website preview, with small clearly illustrative interface panels. Mobile stacks copy first and simplifies orbit below; no overlap or horizontal scroll.
-FORM: Assigned sixth grounded direction, orbit as a digital-service diagram, as explicitly selected by the user; the user-pinned cosmic identity overrides generated directions. seed:fa70f36f0eabf0d9
+THESIS: Cosmic stays as SELICORP’s identity, but real services, products, and projects—not decorative effects or repeated promo sections—lead each page.
+OWN-WORLD: Keep the current midnight, violet, blue, cyan, and lime tokens, logo, Manrope body, and Space Grotesk headings. Reduce glow and ornament. Use cosmic geometry selectively; give real work stronger scale and room.
+STORY: Visitors identify a relevant offer, browse the existing catalog or published work, then use an existing contact path. Preserve all published copy and factual uncertainty; do not add proof or claims.
+FIRST VIEWPORT: Keep the existing header and hero content. Simplify decorative orbit effects, clarify service and portfolio entry points using existing links and assets. On mobile, keep headline and actions readable before secondary visuals; no horizontal overflow.
+FORM: User-selected extension of the existing cosmic direction: reduce decoration and foreground existing services and real work. No new layout concept round requested.
 FINISH: unreviewed and undocumented is unfinished; this build ends with the finish review, the verdict, DESIGN.md, and every shipping raster carrying its provenance

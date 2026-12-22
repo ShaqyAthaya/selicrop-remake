@@ -801,6 +801,11 @@ document.addEventListener('DOMContentLoaded', function() {
 </section>
 
 <style>
+/* Keep the service catalog's two entry points calm and easy to scan. */
+.svc-hero { background: var(--midnight); }
+.pillar-card { box-shadow: none; }
+.pillar-card:hover { transform: translateY(-3px); box-shadow: 0 14px 32px rgba(23, 29, 60, .12); }
+@media (prefers-reduced-motion: reduce) { .pillar-card:hover { transform: none; } }
 /* Hero */
 .svc-hero{background:linear-gradient(135deg,#7657ff,#171d3c);padding:110px 0 80px;position:relative;overflow:hidden;}
 .svc-hero-wave{position:absolute;bottom:0;left:0;right:0;}
@@ -1214,6 +1219,12 @@ document.querySelectorAll('a[href^="#section-"]').forEach(a => {
 });
 </script>
     <link rel="stylesheet" href="/seli/css/cosmic-system.css">
+    <style>
+        .svc-hero { background: var(--midnight) !important; }
+        .pillar-card { box-shadow: none; }
+        .pillar-card:hover { transform: translateY(-3px); box-shadow: 0 14px 32px rgba(23, 29, 60, .12); }
+        @media (prefers-reduced-motion: reduce) { .pillar-card:hover { transform: none; } }
+    </style>
 </body>
 
 <!-- Mirrored from http://selicorp.com/services by HTTrack Website Copier/3.x [XR&CO], Mon, 16 Nov 2026 08:06:54 GMT -->

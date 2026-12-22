@@ -88,6 +88,15 @@ class HomepageTest extends TestCase
             ->assertSee('href="/contact"', false);
     }
 
+    public function test_services_page_keeps_its_published_heading_and_uses_a_quieter_catalog_surface(): void
+    {
+        $this->get('/services')
+            ->assertOk()
+            ->assertSee('Solusi Digital')
+            ->assertSee('var(--midnight)', false)
+            ->assertSee('Lihat Rincian');
+    }
+
     public function test_contact_page_does_not_present_the_unverified_placeholder_number(): void
     {
         $this->get('/contact')
